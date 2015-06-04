@@ -1,24 +1,24 @@
 ## Settings
 
-#### Streamer_GetTickRate();
+##### Streamer_GetTickRate();
 Gets current tick rate
 
-#### Streamer_SetTickRate(rate);
+##### Streamer_SetTickRate(rate);
 Sets current tick rate
 * Default: 50
 * The tick rate does not represent any specific measurement of time and varies depending on the server's processing power. If items stream too slowly, lower the tick rate; if CPU usage gets too high, raise the tick rate.
 
-#### Streamer_GetMaxItems(type);
+##### Streamer_GetMaxItems(type);
 Gets current maximum item amount (number of items that can be created with the plugin natives) for specified type
 
-#### Streamer_SetMaxItems(type, items);
+##### Streamer_SetMaxItems(type, items);
 Sets current maximum item amount (number of items that can be created with the plugin natives) for specified type
 * By default, there is no imposed limit.
 
-#### Streamer_GetVisibleItems(type, playerid = -1);
+##### Streamer_GetVisibleItems(type, playerid = -1);
 Gets current visible item amount (number of items that can be streamed) for specified type and player
 
-#### Streamer_SetVisibleItems(type, items, playerid = -1);
+##### Streamer_SetVisibleItems(type, items, playerid = -1);
 Sets current visible item amount (number of items that can be streamed) for specified type and player
 * Defaults:
     * Objects: 500
@@ -27,25 +27,47 @@ Sets current visible item amount (number of items that can be streamed) for spec
     * 3D Text Labels: 1024
 * This native cannot be used with checkpoints, race checkpoints, or areas.
 
-#### Streamer_GetRadiusMultiplier(type, &Float:multiplier, playerid = -1);
+##### Streamer_GetRadiusMultiplier(type, &Float:multiplier, playerid = -1);
 Gets current streaming radius multiplier for specified type and player
 
-#### Streamer_SetRadiusMultiplier(type, Float:multiplier, playerid = -1);
+##### Streamer_SetRadiusMultiplier(type, Float:multiplier, playerid = -1);
 Gets current streaming radius multiplier for specified type and player
 * By default, the streaming radius multiplier is 1.0 for all players.
 * For example, a radius multiplier of 0.5 will reduce the streaming radius of all items of the type specified by half. This will require the player to be twice as close as normal before the item will begin to stream.
 
-#### Streamer_GetCellDistance(&Float:distance);
+##### Streamer_GetCellDistance(&Float:distance);
+Gets current cell distance
 
-#### Streamer_SetCellDistance(Float:distance);
+##### Streamer_SetCellDistance(Float:distance);
+Sets current cell distance
+* Default: 600.0
+* This value is used to determine whether or not an item needs to be put in a cell for spatial indexing purposes. If an item's streaming distance (or, in the case of areas, an item's size) exceeds that of the cell distance, it will be streamed from any point on the map.
+* For example, if a map icon's streaming distance is set to 100.0, it will only be visible if the player is in the same cell as the map icon or in an adjacent cell (assuming the default cell distance of 600.0 has not been changed). However, if the map icon's streaming distance is set to 1000.0, it will be visible no matter where the player is.
+* In most cases, this value should not be changed. A reason to increase the cell distance would be if there are large numbers of items with streaming distances that exceed 600.0, but the scripter still desires to keep them within cells to benefit from spatial indexing.
+* The cell size might need to be adjusted as well. See the documentation for `Streamer_SetCellSize` below.
+* This native rebuilds the grid, so use it only when necessary.
 
-#### Streamer_GetCellSize(&Float:size);
+##### Streamer_GetCellSize(&Float:size);
+Gets current cell size
 
-#### Streamer_SetCellSize(Float:size);
+##### Streamer_SetCellSize(Float:size);
+Sets current cell size
+* Default: 300.0
+* This value determines the size of each cell in the grid.
+* In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed.
+* A good cell size is approximately half of the cell distance.
+* The larger the cell size is, the less efficient the grid will become at spatial indexing.
+* This native rebuilds the grid, so use it only when necessary.
 
-#### Streamer_ToggleErrorCallback(toggle);
+##### Streamer_ToggleErrorCallback(toggle);
+Toggles the error callback (`Streamer_OnPluginError`)
+* If the error callback is enabled, the script will be able to handle all error messages as soon as they occur.
+* This could be particularly useful in combination with the `PrintAmxBacktrace` native provided by the CrashDetect plugin, which would allow the script to pinpoint exactly where the error occurred.
+* While the error callback is enabled, no messages will be printed by the plugin, but they will be passed to the callback.
 
-#### Streamer_IsToggleErrorCallback();
+##### Streamer_IsToggleErrorCallback();
+Returns whether the error callback (`Streamer_OnPluginError`) is enabled
+
 ## Updates
 
 ## Data Manipulation
