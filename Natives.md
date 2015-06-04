@@ -1,6 +1,6 @@
 ## Settings
 
-#### Streamer_GetTickRate()
+#### Streamer_GetTickRate
 >* **Parameters:**
 >    * None.
 >* **Returns:**
@@ -8,7 +8,7 @@
 
 Gets the current tick rate.
 
-#### Streamer_SetTickRate(rate)
+#### Streamer_SetTickRate
 >* **Parameters:**
 >    * `rate`: The tick rate.
 >* **Returns:**
@@ -18,7 +18,7 @@ Sets the current tick rate.
 * Default: 50.
 * The tick rate does not represent any specific measurement of time and varies depending on the server's processing power. If items stream too slowly, lower the tick rate; if CPU usage gets too high, raise the tick rate.
 
-#### Streamer_GetMaxItems(type)
+#### Streamer_GetMaxItems
 >* **Parameters:**
 >    * `type`: The item type.
 >* **Returns:**
@@ -26,7 +26,7 @@ Sets the current tick rate.
 
 Gets the current maximum item amount (number of items that can be created with the plugin natives) for specified type.
 
-#### Streamer_SetMaxItems(type, items)
+#### Streamer_SetMaxItems
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `items`: The maximum item amount.
