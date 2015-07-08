@@ -1,7 +1,17 @@
-|Contents
-:--------
-|[Streamer_GetTickRate](#Streamer_GetTickRate)
-|[Streamer_SetTickRate](#Streamer_SetTickRate)
+* [Streamer_GetTickRate](#Streamer_GetTickRate)
+* [Streamer_SetTickRate](#Streamer_SetTickRate)
+* [Streamer_GetMaxItems](#Streamer_GetMaxItems)
+* [Streamer_SetMaxItems](#Streamer_SetMaxItems)
+* [Streamer_GetVisibleItems](#Streamer_GetVisibleItems)
+* [Streamer_SetVisibleItems](#Streamer_SetVisibleItems)
+* [Streamer_GetRadiusMultiplier](#Streamer_GetRadiusMultiplier)
+* [Streamer_SetRadiusMultiplier](#Streamer_SetRadiusMultiplier)
+* [Streamer_GetCellDistance](#Streamer_GetCellDistance)
+* [Streamer_SetCellDistance](#Streamer_SetCellDistance)
+* [Streamer_GetCellSize](#Streamer_GetCellSize)
+* [Streamer_SetCellSize](#Streamer_SetCellSize)
+* [Streamer_ToggleErrorCallback](#Streamer_ToggleErrorCallback)
+* [Streamer_IsToggleErrorCallback](#Streamer_IsToggleErrorCallback)
 
 #### <a name="Streamer_GetTickRate">Streamer_GetTickRate()</a>
 >* **Parameters:**
@@ -23,7 +33,9 @@ Sets the current tick rate.
 * Default: 50.
 * The tick rate does not represent any specific measurement of time and varies depending on the server's processing power. If items stream too slowly, lower the tick rate; if CPU usage gets too high, raise the tick rate.
 
-#### Streamer_GetMaxItems(_type_)
+***
+
+#### <a name="Streamer_GetMaxItems">Streamer_GetMaxItems(_type_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >* **Returns:**
@@ -31,7 +43,9 @@ Sets the current tick rate.
 
 Gets the current maximum item amount (number of items that can be created with the plugin natives) for specified type.
 
-#### Streamer_SetMaxItems(_type, items_)
+***
+
+#### <a name="Streamer_SetMaxItems">Streamer_SetMaxItems(_type, items_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `items`: The maximum item amount.
@@ -41,7 +55,9 @@ Gets the current maximum item amount (number of items that can be created with t
 Sets the current maximum item amount (number of items that can be created with the plugin natives) for specified type.
 * By default, there is no imposed limit.
 
-#### Streamer_GetVisibleItems(_type, playerid = -1_)
+***
+
+#### <a name="Streamer_GetVisibleItems">Streamer_GetVisibleItems(_type, playerid = -1_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `playerid`: The player ID.
@@ -50,7 +66,9 @@ Sets the current maximum item amount (number of items that can be created with t
 
 Gets the current visible item amount (number of items that can be streamed) for specified type and player.
 
-#### Streamer_SetVisibleItems(_type, items, playerid = -1_)
+***
+
+#### <a name="Streamer_SetVisibleItems">Streamer_SetVisibleItems(_type, items, playerid = -1_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `items`: The visible item amount.
@@ -66,7 +84,9 @@ Sets the current visible item amount (number of items that can be streamed) for 
     * 3D Text Labels: 1024
 * This native cannot be used with checkpoints, race checkpoints, or areas.
 
-#### Streamer_GetRadiusMultiplier(_type, &Float:multiplier, playerid = -1_)
+***
+
+#### <a name="Streamer_GetRadiusMultiplier">Streamer_GetRadiusMultiplier(_type, &Float:multiplier, playerid = -1_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `multiplier`: The float multiplier.
@@ -76,7 +96,9 @@ Sets the current visible item amount (number of items that can be streamed) for 
 
 Gets the current streaming radius multiplier for specified type and player.
 
-#### Streamer_SetRadiusMultiplier(_type, Float:multiplier, playerid = -1_)
+***
+
+#### <a name="Streamer_SetRadiusMultiplier">Streamer_SetRadiusMultiplier(_type, Float:multiplier, playerid = -1_)</a>
 >* **Parameters:**
 >    * `type`: The item type.
 >    * `multiplier`: The float multiplier.
@@ -88,7 +110,9 @@ Gets the current streaming radius multiplier for specified type and player.
 * By default, the streaming radius multiplier is 1.0 for all players.
 * For example, a radius multiplier of 0.5 will reduce the streaming radius of all items of the type specified by half. This will require the player to be twice as close as normal before the item will begin to stream.
 
-#### Streamer_GetCellDistance(_&Float:distance_)
+***
+
+#### <a name="Streamer_GetCellDistance">Streamer_GetCellDistance(_&Float:distance_)</a>
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
@@ -96,7 +120,9 @@ Gets the current streaming radius multiplier for specified type and player.
 
 Gets the current cell distance.
 
-#### Streamer_SetCellDistance(_Float:distance_)
+***
+
+#### <a name="Streamer_SetCellDistance">Streamer_SetCellDistance(_Float:distance_)</a>
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
@@ -110,7 +136,9 @@ Sets the current cell distance.
 * The cell size might need to be adjusted as well. See the documentation for `Streamer_SetCellSize` below.
 * This native rebuilds the grid, so use it only when necessary.
 
-#### Streamer_GetCellSize(_&Float:size_)
+***
+
+#### <a name="Streamer_GetCellSize">Streamer_GetCellSize(_&Float:size_)</a>
 >* **Parameters:**
 >    * `distance`: The cell size.
 >* **Returns:**
@@ -118,7 +146,9 @@ Sets the current cell distance.
 
 Gets the current cell size.
 
-#### Streamer_SetCellSize(_Float:size_)
+***
+
+#### <a name="Streamer_SetCellSize">Streamer_SetCellSize(_Float:size_)</a>
 >* **Parameters:**
 >    * `distance`: The cell size.
 >* **Returns:**
@@ -132,7 +162,9 @@ Sets the current cell size.
 * The larger the cell size is, the less efficient the grid will become at spatial indexing.
 * This native rebuilds the grid, so use it only when necessary.
 
-#### Streamer_ToggleErrorCallback(_toggle_)
+***
+
+#### <a name="Streamer_ToggleErrorCallback">Streamer_ToggleErrorCallback(_toggle_)</a>
 >* **Parameters:**
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
@@ -143,7 +175,9 @@ Toggles the error callback (`Streamer_OnPluginError`).
 * This could be particularly useful in combination with the `PrintAmxBacktrace` native provided by the CrashDetect plugin, which would allow the script to pinpoint exactly where the error occurred.
 * While the error callback is enabled, no messages will be printed by the plugin, but they will be passed to the callback.
 
-#### Streamer_IsToggleErrorCallback()
+***
+
+#### <a name="Streamer_IsToggleErrorCallback">Streamer_IsToggleErrorCallback()</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
