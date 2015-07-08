@@ -1,4 +1,9 @@
-**[Streamer_GetTickRate()](#Streamer_GetTickRate)**
+|Contents
+:--------
+|[Streamer_GetTickRate](#Streamer_GetTickRate)
+|[Streamer_SetTickRate](#Streamer_SetTickRate)
+
+#### <a name="Streamer_GetTickRate">Streamer_GetTickRate()</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
@@ -8,7 +13,7 @@ Gets the current tick rate.
 
 ***
 
-**[Streamer_SetTickRate(_rate_)](#Streamer_SetTickRate)**
+#### <a name="Streamer_SetTickRate">Streamer_SetTickRate(_rate_)</a>
 >* **Parameters:**
 >    * `rate`: The tick rate.
 >* **Returns:**
