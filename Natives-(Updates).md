@@ -1,0 +1,109 @@
+[Home](Home) ▸ [Natives](Natives) ▸ **Updates**
+
+#### <a name="Streamer_ProcessActiveItems">Streamer_ProcessActiveItems()</a>
+>* **Parameters:**
+>    * None.
+>* **Returns:**
+>    * Always `1`.
+
+Updates any item that is currently _active_ (that is, moving or attached), including:
+* Moving and attached objects.
+* Attached areas and 3D text labels.
+
+***
+
+#### <a name="Streamer_ToggleIdleUpdate">Streamer_ToggleIdleUpdate(_playerid, toggle_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles whether updates are issued while the player is idle.
+* By default, this is turned off.
+
+***
+
+#### <a name="Streamer_IsToggleIdleUpdate">Streamer_IsToggleIdleUpdate(_playerid_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether `Streamer_ToggleIdleUpdate` is enabled for the player.
+
+***
+
+#### <a name="Streamer_ToggleCameraUpdate">Streamer_ToggleCameraUpdate(_playerid, toggle_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles whether updates are based on the player's current camera position rather than world position.
+* By default, this is turned off.
+
+***
+
+#### <a name="Streamer_IsToggleCameraUpdate">Streamer_IsToggleCameraUpdate(_playerid_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether `Streamer_ToggleCameraUpdate` is enabled for the player.
+
+***
+
+#### <a name="Streamer_ToggleItemUpdate">Streamer_ToggleItemUpdate(_playerid, type, toggle_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `type`: The item type.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles whether specific item types are updated for the player.
+* By default, all item types are turned on.
+
+***
+
+#### <a name="Streamer_IsToggleItemUpdate">Streamer_IsToggleItemUpdate(_playerid, type_)</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `type`: The item type.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether `Streamer_ToggleItemUpdate` is enabled for the player and item type.
+
+***
+
+#### <a name="Streamer_Update">Streamer_Update(_playerid, type = -1_);</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `type`: The item type.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Issues an update for a player.
+* Optionally, an item type may be specified.
+
+***
+
+#### <a name="Streamer_UpdateEx">Streamer_UpdateEx(_playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1_);</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `x`: The game world X coordinate.
+>    * `y`: The game world Y coordinate.
+>    * `z`: The game world Z coordinate.
+>    * `worldid`: The virtual world ID.
+>    * `worldid`: The interior world ID.
+>    * `type`: The item type.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Issues an update for a player at a specific position.
+* This can be used to preload items before setting a player's position or to stream items under `OnPlayerRequestClass`.
+* Optionally, a virtual world, interior, and item type may be specified.
