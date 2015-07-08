@@ -17,7 +17,17 @@
 * [Streamer_ToggleErrorCallback](Natives-(Settings)#Streamer_ToggleErrorCallback)
 * [Streamer_IsToggleErrorCallback](Natives-(Settings)#Streamer_IsToggleErrorCallback)
 
-## Updates
+## [Settings](Natives-(Updates))
+
+* [Streamer_ProcessActiveItems](Natives-(Updates)#Streamer_ProcessActiveItems)
+* [Streamer_ToggleIdleUpdate](Natives-(Updates)#Streamer_ToggleIdleUpdate)
+* [Streamer_IsToggleIdleUpdate](Natives-(Updates)#Streamer_IsToggleIdleUpdate)
+* [Streamer_ToggleCameraUpdate](Natives-(Updates)#Streamer_ToggleCameraUpdate)
+* [Streamer_IsToggleCameraUpdate](Natives-(Updates)#Streamer_IsToggleCameraUpdate)
+* [Streamer_ToggleItemUpdate](Natives-(Updates)#Streamer_ToggleItemUpdate)
+* [Streamer_IsToggleItemUpdate](Natives-(Updates)#Streamer_IsToggleItemUpdate)
+* [Streamer_Update](Natives-(Updates)#Streamer_Update)
+* [Streamer_UpdateEx](Natives-(Updates)#Streamer_UpdateEx)
 
 ## Data Manipulation
 
