@@ -87,7 +87,7 @@ Returns whether `Streamer_ToggleItemUpdate` is enabled for the player and item t
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Issues an update for a player.
+Issues an update for the player.
 * Optionally, an item type may be specified.
 
 ***
@@ -104,6 +104,6 @@ Issues an update for a player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Issues an update for a player at a specific position.
-* This can be used to preload items before setting a player's position or to stream items under `OnPlayerRequestClass`.
+Issues an update for the player at a specific position.
+* This can be used to preload items before setting the player's position or to stream items under `OnPlayerRequestClass`.
 * Optionally, a virtual world, interior, and item type may be specified.
