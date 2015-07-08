@@ -1,17 +1,4 @@
-* [Streamer_GetTickRate](#Streamer_GetTickRate)
-* [Streamer_SetTickRate](#Streamer_SetTickRate)
-* [Streamer_GetMaxItems](#Streamer_GetMaxItems)
-* [Streamer_SetMaxItems](#Streamer_SetMaxItems)
-* [Streamer_GetVisibleItems](#Streamer_GetVisibleItems)
-* [Streamer_SetVisibleItems](#Streamer_SetVisibleItems)
-* [Streamer_GetRadiusMultiplier](#Streamer_GetRadiusMultiplier)
-* [Streamer_SetRadiusMultiplier](#Streamer_SetRadiusMultiplier)
-* [Streamer_GetCellDistance](#Streamer_GetCellDistance)
-* [Streamer_SetCellDistance](#Streamer_SetCellDistance)
-* [Streamer_GetCellSize](#Streamer_GetCellSize)
-* [Streamer_SetCellSize](#Streamer_SetCellSize)
-* [Streamer_ToggleErrorCallback](#Streamer_ToggleErrorCallback)
-* [Streamer_IsToggleErrorCallback](#Streamer_IsToggleErrorCallback)
+> [Wiki](Home) ▸ [Natives](Natives) ▸ **Settings**
 
 #### <a name="Streamer_GetTickRate">Streamer_GetTickRate()</a>
 >* **Parameters:**
