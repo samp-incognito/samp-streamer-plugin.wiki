@@ -1,4 +1,4 @@
-## Settings
+## [Natives-(Settings)](Settings)
 
 * [Streamer_GetTickRate](Natives-(Settings)#Streamer_GetTickRate)
 * [Streamer_SetTickRate](Natives-(Settings)#Streamer_SetTickRate)
