@@ -6,7 +6,7 @@
 
 Gets the current tick rate.
 
-#### Streamer_SetTickRate(_rate_)
+#### Streamer_SetTickRate`(rate)`
 >* **Parameters:**
 >    * `rate`: The tick rate.
 >* **Returns:**
