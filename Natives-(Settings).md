@@ -1,4 +1,4 @@
-[Wiki](Home) ▸ [Natives](Natives) ▸ **Settings**
+[Home](Home) ▸ [Natives](Natives) ▸ **Settings**
 
 #### <a name="Streamer_GetTickRate">Streamer_GetTickRate()</a>
 >* **Parameters:**
