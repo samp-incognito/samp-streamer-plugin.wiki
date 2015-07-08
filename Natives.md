@@ -1,3 +1,5 @@
+[Home](Home) ▸ **Natives**
+
 ## [Settings](Natives-(Settings))
 
 * [Streamer_GetTickRate](Natives-(Settings)#Streamer_GetTickRate)
