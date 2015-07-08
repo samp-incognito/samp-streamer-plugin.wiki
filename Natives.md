@@ -17,7 +17,7 @@
 * [Streamer_ToggleErrorCallback](Natives-(Settings)#Streamer_ToggleErrorCallback)
 * [Streamer_IsToggleErrorCallback](Natives-(Settings)#Streamer_IsToggleErrorCallback)
 
-## [Settings](Natives-(Updates))
+## [Updates](Natives-(Updates))
 
 * [Streamer_ProcessActiveItems](Natives-(Updates)#Streamer_ProcessActiveItems)
 * [Streamer_ToggleIdleUpdate](Natives-(Updates)#Streamer_ToggleIdleUpdate)
