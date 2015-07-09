@@ -32,5 +32,5 @@
     #define STREAMER_MAP_ICON_SD 200.0
     #define STREAMER_3D_TEXT_LABEL_SD 200.0
 
-* If `STREAMER_OBJECT_DD` is set to `0.0`, each object's default draw distance will be used.
+* If `STREAMER_OBJECT_DD` is set to `0.0`, each object's default draw distance (as defined by the game) will be used.
 * These values can be reconfigured by defining them before `streamer.inc` is included in the script.
