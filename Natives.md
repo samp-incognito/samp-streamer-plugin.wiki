@@ -81,7 +81,19 @@
 
 ## [Pickups](Natives-(Pickups))
 
+* CreateDynamicPickup
+* DestroyDynamicPickup
+* IsValidDynamicPickup
+
 ## [Checkpoints](Natives-(Checkpoints))
+
+* CreateDynamicCP
+* DestroyDynamicCP
+* IsValidDynamicCP
+* TogglePlayerDynamicCP
+* TogglePlayerAllDynamicCPs
+* IsPlayerInDynamicCP
+* GetPlayerVisibleDynamicCP
 
 ## [Race Checkpoints](Natives-(Race-Checkpoints))
 
