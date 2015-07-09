@@ -99,7 +99,7 @@ Issues an update for the player.
 >    * `y`: The game world Y coordinate.
 >    * `z`: The game world Z coordinate.
 >    * `worldid`: The virtual world ID.
->    * `worldid`: The interior world ID.
+>    * `interiorid`: The interior ID.
 >    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
