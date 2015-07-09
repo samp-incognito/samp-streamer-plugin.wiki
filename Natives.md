@@ -79,16 +79,16 @@
 * GetDynamicObjectMaterialText
 * SetDynamicObjectMaterialText
 
-## Pickups
+## [Pickups](Natives-(Pickups))
 
-## Checkpoints
+## [Checkpoints](Natives-(Checkpoints))
 
-## Race Checkpoints
+## [Race Checkpoints](Natives-(Race-Checkpoints))
 
-## Map Icons
+## [Map Icons](Natives-(Map-Icons))
 
-## 3D Text Labels
+## [3D Text Labels](Natives-(3D-Text-Labels))
 
-## Areas
+## [Areas](Natives-(Areas))
 
-## Extended
+## [Extended](Natives-(Extended))
