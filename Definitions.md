@@ -22,3 +22,15 @@
 
 #### Miscellaneous
     #define INVALID_STREAMER_ID (0)
+
+#### Default Draw and Streaming Distances
+    #define STREAMER_OBJECT_SD 300.0
+    #define STREAMER_OBJECT_DD 0.0
+    #define STREAMER_PICKUP_SD 200.0
+    #define STREAMER_CP_SD 200.0
+    #define STREAMER_RACE_CP_SD 200.0
+    #define STREAMER_MAP_ICON_SD 200.0
+    #define STREAMER_3D_TEXT_LABEL_SD 200.0
+
+* If (`STREAMER_OBJECT_DD`) is set to `0.0`, the object's default draw distance will be used.
+* These values can be reconfigured by defining them before `streamer.inc` is included in the script.
