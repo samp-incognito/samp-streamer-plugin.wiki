@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Data Manipulation**
 
-#### <a name="Streamer_GetFloatData">Streamer_GetFloatData(_type, STREAMER_ALL_TAGS id, data, &Float:result_)</a>
+#### <a name="Streamer_GetFloatData">Streamer_GetFloatData(_type, id, data, &Float:result_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -13,7 +13,7 @@ Gets float data from an item.
 
 ***
 
-#### <a name="Streamer_SetFloatData">Streamer_SetFloatData(_type, STREAMER_ALL_TAGS id, data, Float:value_)</a>
+#### <a name="Streamer_SetFloatData">Streamer_SetFloatData(_type, id, data, Float:value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -26,7 +26,7 @@ Sets float data for an item.
 
 ***
 
-#### <a name="Streamer_GetIntData">Streamer_GetIntData(_type, STREAMER_ALL_TAGS id, data_)</a>
+#### <a name="Streamer_GetIntData">Streamer_GetIntData(_type, id, data_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -38,7 +38,7 @@ Gets integer data from an item.
 
 ***
 
-#### <a name="Streamer_SetIntData">Streamer_SetIntData(_type, STREAMER_ALL_TAGS id, data, value_)</a>
+#### <a name="Streamer_SetIntData">Streamer_SetIntData(_type, id, data, value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -51,7 +51,7 @@ Sets integer data for an item.
 
 ***
 
-#### <a name="Streamer_GetArrayData">Streamer_GetArrayData(_type, STREAMER_ALL_TAGS id, data, dest[], maxdest = sizeof dest_)</a>
+#### <a name="Streamer_GetArrayData">Streamer_GetArrayData(_type, id, data, dest[], maxdest = sizeof dest_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -65,7 +65,7 @@ Gets array data for an item.
 
 ***
 
-#### <a name="Streamer_SetArrayData">Streamer_SetArrayData(_type, STREAMER_ALL_TAGS id, data, dest[], maxdest = sizeof dest_)</a>
+#### <a name="Streamer_SetArrayData">Streamer_SetArrayData(_type, id, data, dest[], maxdest = sizeof dest_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -79,7 +79,7 @@ Sets array data for an item.
 
 ***
 
-#### <a name="Streamer_IsInArrayData">Streamer_IsInArrayData(_type, STREAMER_ALL_TAGS id, data, value_)</a>
+#### <a name="Streamer_IsInArrayData">Streamer_IsInArrayData(_type, id, data, value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -92,7 +92,7 @@ Returns whether a value is in an array for an item.
 
 ***
 
-#### <a name="Streamer_AppendArrayData">Streamer_AppendArrayData(_type, STREAMER_ALL_TAGS id, data, value_)</a>
+#### <a name="Streamer_AppendArrayData">Streamer_AppendArrayData(_type, id, data, value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -105,7 +105,7 @@ Appends a value to an array for an item.
 
 ***
 
-#### <a name="Streamer_RemoveArrayData">Streamer_RemoveArrayData(_type, STREAMER_ALL_TAGS id, data, value_)</a>
+#### <a name="Streamer_RemoveArrayData">Streamer_RemoveArrayData(_type, id, data, value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
