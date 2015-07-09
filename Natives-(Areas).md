@@ -4,7 +4,7 @@
 * `CreateDynamicCylinder(_Float:x, Float:y, Float:minz, Float:maxz, Float:size, worldid = -1, interiorid = -1, playerid = -1_)`
 * CreateDynamicSphere(`_Float:x, Float:y, Float:z, Float:size, worldid = -1, interiorid = -1, playerid = -1_`)
 * CreateDynamicRectangle(_Float:minx, Float:miny, Float:maxx, Float:maxy, worldid = -1, interiorid = -1, playerid = -1_)
-* CreateDynamicCuboid(_Float:minx, Float:miny, Float:minz, Float:maxx, Float:maxy, Float:maxz, worldid = -1, interiorid = -1, playerid = -1_)
+* **CreateDynamicCuboid**`(_Float:minx, Float:miny, Float:minz, Float:maxx, Float:maxy, Float:maxz, worldid = -1, interiorid = -1, playerid = -1_)`
 * **CreateDynamicPolygon**`(_Float:points[], Float:minz = -FLOAT_INFINITY, Float:maxz = FLOAT_INFINITY, maxpoints = sizeof points, worldid = -1, interiorid = -1, playerid = -1_)`
 * DestroyDynamicArea(_areaid_)
 * IsValidDynamicArea(_areaid_)
