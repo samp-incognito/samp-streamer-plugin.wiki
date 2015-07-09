@@ -25,5 +25,3 @@
 * **IsDynamicObjectMaterialTextUsed**`(STREAMER_TAG_OBJECT objectid, materialindex)`
 * **GetDynamicObjectMaterialText**`(STREAMER_TAG_OBJECT objectid, materialindex, text[], &materialsize, fontface[], &fontsize, &bold, &fontcolor, &backcolor, &textalignment, maxtext = sizeof text, maxfontface = sizeof fontface)`
 * **SetDynamicObjectMaterialText**`(STREAMER_TAG_OBJECT objectid, materialindex, const text[], materialsize = OBJECT_MATERIAL_SIZE_256x128, const fontface[] = "Arial", fontsize = 24, bold = 1, fontcolor = 0xFFFFFFFF, backcolor = 0, textalignment = 0)`
-
-> * AttachDynamicObjectToObject and AttachDynamicObjectToPlayer require the YSF plugin (kurta999's version) to be loaded.
