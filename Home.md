@@ -18,4 +18,4 @@ Install the GNU Compiler Collection and GNU Make. Type `make` in the top directo
 To generate the GNU makefiles again, download Premake 4.x (or higher), and type `premake4 gmake` in the top directory.
 
 ## Download
-The latest binaries for Windows and Linux can be found [here](/samp-incognito/samp-streamer-plugin/releases).
+The latest binaries for Windows and Linux can be found on the [releases page](/samp-incognito/samp-streamer-plugin/releases).
