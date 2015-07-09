@@ -125,5 +125,5 @@ Removes a value from an array for an item.
 >    * The upper bound.
 
 Gets the upper bound (highest ID) for an item type.
-* This differs from `[Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)` in that it returns the highest ID and not just the number of items that have been created.
+* This differs from [`Streamer_CountItems`](Natives-(Miscellaneous)#Streamer_CountItems) in that it returns the highest ID and not just the number of items that have been created.
 * This native is useful for iterating across all items.
