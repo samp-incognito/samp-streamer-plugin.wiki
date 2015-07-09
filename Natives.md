@@ -97,6 +97,14 @@
 
 ## [Race Checkpoints](Natives-(Race-Checkpoints))
 
+* CreateDynamicRaceCP
+* DestroyDynamicRaceCP
+* IsValidDynamicRaceCP
+* TogglePlayerDynamicRaceCP
+* TogglePlayerAllDynamicRaceCPs
+* IsPlayerInDynamicRaceCP
+* GetPlayerVisibleDynamicRaceCP
+
 ## [Map Icons](Natives-(Map-Icons))
 
 ## [3D Text Labels](Natives-(3D-Text-Labels))
