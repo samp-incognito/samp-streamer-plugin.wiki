@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Miscellaneous**
 
-#### <a name="Streamer_GetDistanceToItem">Streamer_GetDistanceToItem(_Float:x, Float:y, Float:z, type, id, &Float:distance, dimensions = 3_)</a>
+#### <a name="Streamer_GetDistanceToItem">Streamer_GetDistanceToItem`(Float:x, Float:y, Float:z, type, STREAMER_ALL_TAGS id, &Float:distance, dimensions = 3)`</a>
 >* **Parameters:**
 >    * `x`: The game world X coordinate.
 >    * `y`: The game world Y coordinate.
@@ -16,7 +16,7 @@ Gets the distance from a game world point to an item.
 
 ***
 
-#### <a name="Streamer_ToggleStaticItem">Streamer_ToggleStaticItem(_type, id, toggle_)</a>
+#### <a name="Streamer_ToggleStaticItem">Streamer_ToggleStaticItem`(type, STREAMER_ALL_TAGS id, toggle)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -30,7 +30,7 @@ Toggles whether an item is _static_.
 
 ***
 
-#### <a name="Streamer_IsToggleStaticItem">Streamer_IsToggleStaticItem(_type, id_)</a>
+#### <a name="Streamer_IsToggleStaticItem">Streamer_IsToggleStaticItem`(type, STREAMER_ALL_TAGS id)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -41,7 +41,7 @@ Returns whether [`Streamer_ToggleStaticItem`](#Streamer_ToggleStaticItem) is tur
 
 ***
 
-#### <a name="Streamer_GetItemInternalID">Streamer_GetItemInternalID(_playerid, type, streamerid_)</a>
+#### <a name="Streamer_GetItemInternalID">Streamer_GetItemInternalID`(playerid, type, STREAMER_ALL_TAGS streamerid)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -53,7 +53,7 @@ Returns the internal ID (assigned by the SA-MP server) from the specified player
 
 ***
 
-#### <a name="Streamer_GetItemStreamerID">Streamer_GetItemStreamerID(_playerid, type, internalid_)</a>
+#### <a name="Streamer_GetItemStreamerID">Streamer_GetItemStreamerID`(playerid, type, internalid)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -65,7 +65,7 @@ Returns the streamer ID (assigned by the server plugin) from the specified playe
 
 ***
 
-#### <a name="Streamer_IsItemVisible">Streamer_IsItemVisible(_playerid, type, id_)</a>
+#### <a name="Streamer_IsItemVisible">Streamer_IsItemVisible`(playerid, type, STREAMER_ALL_TAGS id)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -77,7 +77,7 @@ Returns whether an item is currently streamed in for the specified player and it
 
 ***
 
-#### <a name="Streamer_DestroyAllVisibleItems">Streamer_DestroyAllVisibleItems(_playerid, type, serverwide = 1_)</a>
+#### <a name="Streamer_DestroyAllVisibleItems">Streamer_DestroyAllVisibleItems`(playerid, type, serverwide = 1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -89,7 +89,7 @@ Destroys all items streamed in for the specified player and item type.
 
 ***
 
-#### <a name="Streamer_CountVisibleItems">Streamer_CountVisibleItems(_playerid, type, serverwide = 1_)</a>
+#### <a name="Streamer_CountVisibleItems">Streamer_CountVisibleItems`(playerid, type, serverwide = 1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -101,7 +101,7 @@ Counts all items streamed in for the specified player and item type.
 
 ***
 
-#### <a name="Streamer_DestroyAllItems">Streamer_DestroyAllItems(_type, serverwide = 1_)</a>
+#### <a name="Streamer_DestroyAllItems">Streamer_DestroyAllItems`(type, serverwide = 1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `serverwide`: `0` for the current script, `1` for all scripts.
@@ -112,7 +112,7 @@ Destroys all created items of the specified item type.
 
 ***
 
-#### <a name="Streamer_CountItems">Streamer_CountItems(_type, serverwide = 1_)</a>
+#### <a name="Streamer_CountItems">Streamer_CountItems`(type, serverwide = 1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `serverwide`: `0` for the current script, `1` for all scripts.
