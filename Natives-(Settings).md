@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Settings**
 
-#### <a name="Streamer_GetTickRate">Streamer_GetTickRate()</a>
+#### <a name="Streamer_GetTickRate">Streamer_GetTickRate`()`</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
@@ -10,7 +10,7 @@ Gets the current tick rate.
 
 ***
 
-#### <a name="Streamer_SetTickRate">Streamer_SetTickRate(_rate_)</a>
+#### <a name="Streamer_SetTickRate">Streamer_SetTickRate`(rate)`</a>
 >* **Parameters:**
 >    * `rate`: The tick rate.
 >* **Returns:**
@@ -22,7 +22,7 @@ Sets the current tick rate.
 
 ***
 
-#### <a name="Streamer_GetMaxItems">Streamer_GetMaxItems(_type_)</a>
+#### <a name="Streamer_GetMaxItems">Streamer_GetMaxItems`(type)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
@@ -32,7 +32,7 @@ Gets the current maximum item amount (number of items that can be created with t
 
 ***
 
-#### <a name="Streamer_SetMaxItems">Streamer_SetMaxItems(_type, items_)</a>
+#### <a name="Streamer_SetMaxItems">Streamer_SetMaxItems`(type, items)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `items`: The maximum item amount.
@@ -44,7 +44,7 @@ Sets the current maximum item amount (number of items that can be created with t
 
 ***
 
-#### <a name="Streamer_GetVisibleItems">Streamer_GetVisibleItems(_type, playerid = -1_)</a>
+#### <a name="Streamer_GetVisibleItems">Streamer_GetVisibleItems`(type, playerid = -1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `playerid`: The player ID.
@@ -55,7 +55,7 @@ Gets the current visible item amount (number of items that can be streamed) for 
 
 ***
 
-#### <a name="Streamer_SetVisibleItems">Streamer_SetVisibleItems(_type, items, playerid = -1_)</a>
+#### <a name="Streamer_SetVisibleItems">Streamer_SetVisibleItems`(type, items, playerid = -1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `items`: The visible item amount.
@@ -73,7 +73,7 @@ Sets the current visible item amount (number of items that can be streamed) for 
 
 ***
 
-#### <a name="Streamer_GetRadiusMultiplier">Streamer_GetRadiusMultiplier(_type, &Float:multiplier, playerid = -1_)</a>
+#### <a name="Streamer_GetRadiusMultiplier">Streamer_GetRadiusMultiplier`(type, &Float:multiplier, playerid = -1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `multiplier`: The float multiplier.
@@ -85,7 +85,7 @@ Gets the current streaming radius multiplier for the specified type and player.
 
 ***
 
-#### <a name="Streamer_SetRadiusMultiplier">Streamer_SetRadiusMultiplier(_type, Float:multiplier, playerid = -1_)</a>
+#### <a name="Streamer_SetRadiusMultiplier">Streamer_SetRadiusMultiplier`(type, Float:multiplier, playerid = -1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `multiplier`: The float multiplier.
@@ -99,7 +99,7 @@ Gets the current streaming radius multiplier for the specified type and player.
 
 ***
 
-#### <a name="Streamer_GetCellDistance">Streamer_GetCellDistance(_&Float:distance_)</a>
+#### <a name="Streamer_GetCellDistance">Streamer_GetCellDistance`(&Float:distance)`</a>
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
@@ -109,7 +109,7 @@ Gets the current cell distance.
 
 ***
 
-#### <a name="Streamer_SetCellDistance">Streamer_SetCellDistance(_Float:distance_)</a>
+#### <a name="Streamer_SetCellDistance">Streamer_SetCellDistance`(Float:distance)`</a>
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
@@ -125,7 +125,7 @@ Sets the current cell distance.
 
 ***
 
-#### <a name="Streamer_GetCellSize">Streamer_GetCellSize(_&Float:size_)</a>
+#### <a name="Streamer_GetCellSize">Streamer_GetCellSize`(&Float:size)`</a>
 >* **Parameters:**
 >    * `distance`: The cell size.
 >* **Returns:**
@@ -135,7 +135,7 @@ Gets the current cell size.
 
 ***
 
-#### <a name="Streamer_SetCellSize">Streamer_SetCellSize(_Float:size_)</a>
+#### <a name="Streamer_SetCellSize">Streamer_SetCellSize`(Float:size)`</a>
 >* **Parameters:**
 >    * `distance`: The cell size.
 >* **Returns:**
@@ -151,7 +151,7 @@ Sets the current cell size.
 
 ***
 
-#### <a name="Streamer_ToggleErrorCallback">Streamer_ToggleErrorCallback(_toggle_)</a>
+#### <a name="Streamer_ToggleErrorCallback">Streamer_ToggleErrorCallback`(toggle)`</a>
 >* **Parameters:**
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
@@ -164,7 +164,7 @@ Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 
 ***
 
-#### <a name="Streamer_IsToggleErrorCallback">Streamer_IsToggleErrorCallback()</a>
+#### <a name="Streamer_IsToggleErrorCallback">Streamer_IsToggleErrorCallback`()`</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
