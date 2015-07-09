@@ -1,3 +1,4 @@
+* [Home](Home)
 * [Natives](Natives)
  * [Settings](Natives#settings)
  * [Updates](Natives#updates)
