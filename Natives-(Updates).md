@@ -80,7 +80,7 @@ Returns whether `Streamer_ToggleItemUpdate` is enabled for the player and item t
 
 ***
 
-#### <a name="Streamer_Update">Streamer_Update(_playerid, type = -1_);</a>
+#### <a name="Streamer_Update">Streamer_Update(_playerid, type = -1_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The item type.
@@ -92,7 +92,7 @@ Issues an update for the player.
 
 ***
 
-#### <a name="Streamer_UpdateEx">Streamer_UpdateEx(_playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1_);</a>
+#### <a name="Streamer_UpdateEx">Streamer_UpdateEx(_playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `x`: The game world X coordinate.
