@@ -64,7 +64,7 @@ Returns whether [`Streamer_ToggleCameraUpdate`](#Streamer_ToggleCameraUpdate) is
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether a specific item type is updated for the player.
+Toggles whether updates are issued the specified player and item type.
 * By default, every item type is turned on.
 
 ***
@@ -76,7 +76,7 @@ Toggles whether a specific item type is updated for the player.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemUpdate`](#Streamer_ToggleItemUpdate) is enabled for the player and item type.
+Returns whether [`Streamer_ToggleItemUpdate`](#Streamer_ToggleItemUpdate) is enabled for the specified player and item type.
 
 ***
 
