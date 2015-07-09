@@ -57,7 +57,7 @@ Sets integer data for an item.
 >    * `id`: The item ID.
 >    * `data`: The item data (from the [enumerator](Enumerator)).
 >    * `dest[]`: The stored array data.
->    * `maxdest[]`: The size of the stored array data (size of `dest` by default).
+>    * `maxdest`: The size of the stored array data (size of `dest` by default).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
@@ -71,7 +71,7 @@ Gets array data for an item.
 >    * `id`: The item ID.
 >    * `data`: The item data (from the [enumerator](Enumerator)).
 >    * `dest[]`: The set array data.
->    * `maxdest[]`: The size of the set array data (size of `dest` by default).
+>    * `maxdest`: The size of the set array data (size of `dest` by default).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
