@@ -121,4 +121,44 @@
 
 ## [Areas](Natives-(Areas))
 
+* CreateDynamicCircle
+* CreateDynamicCylinder
+* CreateDynamicSphere
+* CreateDynamicRectangle
+* CreateDynamicCuboid
+* CreateDynamicCube
+* CreateDynamicPolygon
+* DestroyDynamicArea
+* IsValidDynamicArea
+* GetDynamicPolygonPoints
+* GetDynamicPolygonNumberPoints
+* TogglePlayerDynamicArea
+* TogglePlayerAllDynamicAreas
+* IsPlayerInDynamicArea
+* IsPlayerInAnyDynamicArea
+* IsAnyPlayerInDynamicArea
+* IsAnyPlayerInAnyDynamicArea
+* GetPlayerDynamicAreas
+* GetPlayerNumberDynamicAreas
+* IsPointInDynamicArea
+* IsPointInAnyDynamicArea
+* GetDynamicAreasForPoint
+* GetNumberDynamicAreasForPoint
+* AttachDynamicAreaToObject
+* AttachDynamicAreaToPlayer
+* AttachDynamicAreaToVehicle
+
 ## [Extended](Natives-(Extended))
+
+* CreateDynamicObjectEx
+* CreateDynamicPickupEx
+* CreateDynamicCPEx
+* CreateDynamicRaceCPEx
+* CreateDynamicMapIconEx
+* Text3D:CreateDynamic3DTextLabelEx
+* CreateDynamicCircleEx
+* CreateDynamicCylinderEx
+* CreateDynamicSphereEx
+* CreateDynamicRectangleEx
+* CreateDynamicCuboidEx
+* CreateDynamicPolygonEx
