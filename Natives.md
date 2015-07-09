@@ -113,6 +113,12 @@
 
 ## [3D Text Labels](Natives-(3D-Text-Labels))
 
+* CreateDynamic3DTextLabel
+* DestroyDynamic3DTextLabel
+* IsValidDynamic3DTextLabel
+* GetDynamic3DTextLabelText
+* UpdateDynamic3DTextLabelText
+
 ## [Areas](Natives-(Areas))
 
 ## [Extended](Natives-(Extended))
