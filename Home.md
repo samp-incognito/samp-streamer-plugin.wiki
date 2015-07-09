@@ -1,4 +1,4 @@
-## Documentation
+## Reference
 * [Natives](Natives)
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
@@ -16,6 +16,3 @@ To generate project files for a different version of Visual Studio, download Pre
 Install the GNU Compiler Collection and GNU Make. Type `make` in the top directory to compile the source code.
 
 To generate the GNU makefiles again, download Premake 4.x (or higher), and type `premake4 gmake` in the top directory.
-
-## Download
-The latest binaries for Windows and Linux can be found on the [releases page](/samp-incognito/samp-streamer-plugin/releases).
