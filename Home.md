@@ -6,6 +6,8 @@ This plugin streams objects, pickups, checkpoints, race checkpoints, map icons, 
 * [Definitions](Definitions)
 * [Enumerator](Enumerator)
 
+More information can also be found on the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
+
 ## Compilation
 #### Windows
 Open the solution file (streamer.sln) in Microsoft Visual Studio 2010 (or higher). Build the project.
