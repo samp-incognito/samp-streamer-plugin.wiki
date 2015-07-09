@@ -8,7 +8,7 @@
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
 >    * `data`: The stored distance.
->    * `dimensions`: The number of dimensions for the distance calculation (`2` or `3`).
+>    * `dimensions`: The number of dimensions to be used in the distance calculation (`2` or `3`).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
