@@ -120,7 +120,7 @@ Sets the current cell distance.
 * This value is used to determine whether or not an item needs to be put in a cell for spatial indexing purposes. If an item's streaming distance (or, in the case of areas, an item's size) exceeds that of the cell distance, it will be streamed from any point on the map.
 * For example, if a map icon's streaming distance is set to 100.0, it will only be visible if the player is in the same cell as the map icon or in an adjacent cell (assuming the default cell distance of 600.0 has not been changed). However, if the map icon's streaming distance is set to 1000.0, it will be visible no matter where the player is.
 * In most cases, this value should not be changed. A reason to increase the cell distance would be if there are large numbers of items with streaming distances that exceed 600.0, but the scripter still desires to keep them within cells to benefit from spatial indexing.
-* The cell size might need to be adjusted as well. See the documentation for `Streamer_SetCellSize` below.
+* The cell size might need to be adjusted as well. See the documentation for [`Streamer_SetCellSize`](#Streamer_SetCellSize).
 * This native rebuilds the grid, so use it only when necessary.
 
 ***
@@ -157,7 +157,7 @@ Sets the current cell size.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles the error callback (`Streamer_OnPluginError`).
+Toggles the error callback [(`Streamer_OnPluginError`)](Callbacks).
 * If the error callback is enabled, the script will be able to handle all error messages as soon as they occur.
 * This could be particularly useful in combination with the `PrintAmxBacktrace` native provided by the CrashDetect plugin, which would allow the script to pinpoint exactly where the error occurred.
 * While the error callback is enabled, no messages will be printed by the plugin, but they will be passed to the callback.
@@ -170,4 +170,4 @@ Toggles the error callback (`Streamer_OnPluginError`).
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether the error callback (`Streamer_OnPluginError`) is enabled.
+Returns whether the error callback [(`Streamer_OnPluginError`)](Callbacks) is enabled.
