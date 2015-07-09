@@ -64,8 +64,8 @@ Returns whether `Streamer_ToggleCameraUpdate` is enabled for the player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether a specific [item type](Definitions#item-types) is updated for the player.
-* By default, every [item type](Definitions#item-types) is turned on.
+Toggles whether a specific item type is updated for the player.
+* By default, every item type is turned on.
 
 ***
 
@@ -88,7 +88,7 @@ Returns whether `Streamer_ToggleItemUpdate` is enabled for the player and item t
 >    * `0` on failure, `1` on success.
 
 Issues an update for the player.
-* Optionally, an [item type](Definitions#item-types) may be specified.
+* Optionally, an item type may be specified.
 
 ***
 
@@ -106,4 +106,4 @@ Issues an update for the player.
 
 Issues an update for the player at a specific position.
 * This can be used to preload items before setting the player's position or to stream items under `OnPlayerRequestClass`.
-* Optionally, a virtual world, interior, and [item type](Definitions#item-types) may be specified.
+* Optionally, a virtual world, interior, and item type may be specified.
