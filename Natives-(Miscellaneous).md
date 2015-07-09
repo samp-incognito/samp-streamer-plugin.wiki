@@ -49,7 +49,7 @@ Returns whether [`Streamer_ToggleStaticItem`](#Streamer_ToggleStaticItem) is tur
 >* **Returns:**
 >    * The internal ID.
 
-Returns the internal ID (the ID assigned by the SA-MP) from the specified player, item type, and streamer ID (the ID assigned by plugin).
+Returns the internal ID (assigned by the SA-MP server) from the specified player, item type, and streamer ID (assigned by the server plugin).
 
 ***
 
@@ -61,7 +61,7 @@ Returns the internal ID (the ID assigned by the SA-MP) from the specified player
 >* **Returns:**
 >    * The streamer ID.
 
-Returns the streamer ID (the ID assigned by the plugin) from the specified player, item type, and internal ID (the ID assigned by SA-MP).
+Returns the streamer ID (assigned by the server plugin) from the specified player, item type, and internal ID (assigned by SA-MP server).
 
 ***
 
