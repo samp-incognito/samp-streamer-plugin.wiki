@@ -6,7 +6,7 @@ This plugin streams objects, pickups, checkpoints, race checkpoints, map icons, 
 * [Definitions](Definitions)
 * [Enumerator](Enumerator)
 
-More information can also be found on the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
+More information can also be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
 
 ## Compilation
 #### Windows
