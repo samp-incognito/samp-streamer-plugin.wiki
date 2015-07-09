@@ -157,7 +157,7 @@ Sets the current cell size.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles the error callback [(`Streamer_OnPluginError`)](Callbacks).
+Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 * If the error callback is enabled, the script will be able to handle all error messages as soon as they occur.
 * This could be particularly useful in combination with the `PrintAmxBacktrace` native provided by the CrashDetect plugin, which would allow the script to pinpoint exactly where the error occurred.
 * While the error callback is enabled, no messages will be printed by the plugin, but they will be passed to the callback.
@@ -170,4 +170,4 @@ Toggles the error callback [(`Streamer_OnPluginError`)](Callbacks).
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether the error callback [(`Streamer_OnPluginError`)](Callbacks) is enabled.
+Returns whether the error callback ([`Streamer_OnPluginError`](Callbacks)) is enabled.
