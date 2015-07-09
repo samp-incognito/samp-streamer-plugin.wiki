@@ -2,7 +2,7 @@
 
 > Refer to the [SA-MP wiki](https://wiki.sa-mp.com/wiki/Category:Scripting_Functions) for more information. Many of these natives are derived from the default SA-MP natives.
 
-* `STREAMER_TAG_OBJECT` CreateDynamicObject**`(modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_OBJECT_SD, Float:drawdistance = STREAMER_OBJECT_DD)`
+* `STREAMER_TAG_OBJECT` **CreateDynamicObject**`(modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_OBJECT_SD, Float:drawdistance = STREAMER_OBJECT_DD)`
 * **DestroyDynamicObject**`(STREAMER_TAG_OBJECT objectid)`
 * **IsValidDynamicObject**`(STREAMER_TAG_OBJECT objectid)`
 * **SetDynamicObjectPos**`(STREAMER_TAG_OBJECT objectid, Float:x, Float:y, Float:z)`
