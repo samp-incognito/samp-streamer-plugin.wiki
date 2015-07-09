@@ -31,16 +31,16 @@
 
 ## [Data Manipulation](Natives-(Data-Manipulation))
 
-* [Streamer_GetFloatData](Natives-(Settings)#Streamer_GetFloatData)
-* [Streamer_SetFloatData](Natives-(Settings)#Streamer_SetFloatData)
-* [Streamer_GetIntData](Natives-(Settings)#Streamer_GetIntData)
-* [Streamer_SetIntData](Natives-(Settings)#Streamer_SetIntData)
-* [Streamer_GetArrayData](Natives-(Settings)#Streamer_GetArrayData)
-* [Streamer_SetArrayData](Natives-(Settings)#Streamer_SetArrayData)
-* [Streamer_IsInArrayData](Natives-(Settings)#Streamer_IsInArrayData)
-* [Streamer_AppendArrayData](Natives-(Settings)#Streamer_AppendArrayData)
-* [Streamer_RemoveArrayData](Natives-(Settings)#Streamer_RemoveArrayData)
-* [Streamer_GetUpperBound](Natives-(Settings)#Streamer_GetUpperBound)
+* [Streamer_GetFloatData](Natives-(Data-Manipulation)#Streamer_GetFloatData)
+* [Streamer_SetFloatData](Natives-(Data-Manipulation)#Streamer_SetFloatData)
+* [Streamer_GetIntData](Natives-(Data-Manipulation)#Streamer_GetIntData)
+* [Streamer_SetIntData](Natives-(Data-Manipulation)#Streamer_SetIntData)
+* [Streamer_GetArrayData](Natives-(Data-Manipulation)#Streamer_GetArrayData)
+* [Streamer_SetArrayData](Natives-(Data-Manipulation)#Streamer_SetArrayData)
+* [Streamer_IsInArrayData](Natives-(Data-Manipulation)#Streamer_IsInArrayData)
+* [Streamer_AppendArrayData](Natives-(Data-Manipulation)#Streamer_AppendArrayData)
+* [Streamer_RemoveArrayData](Natives-(Data-Manipulation)#Streamer_RemoveArrayData)
+* [Streamer_GetUpperBound](Natives-(Data-Manipulation)#Streamer_GetUpperBound)
 
 ## [Miscellaneous](Natives-(Miscellaneous))
 
