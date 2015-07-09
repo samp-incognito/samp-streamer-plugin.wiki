@@ -44,6 +44,17 @@
 
 ## [Miscellaneous](Natives-(Miscellaneous))
 
+* [Streamer_GetDistanceToItem](Natives-(Miscellaneous)#Streamer_GetDistanceToItem)
+* [Streamer_ToggleStaticItem](Natives-(Miscellaneous)#Streamer_ToggleStaticItem)
+* [Streamer_IsToggleStaticItem](Natives-(Miscellaneous)#Streamer_IsToggleStaticItem)
+* [Streamer_GetItemInternalID](Natives-(Miscellaneous)#Streamer_GetItemInternalID)
+* [Streamer_GetItemStreamerID](Natives-(Miscellaneous)#Streamer_GetItemStreamerID)
+* [Streamer_IsItemVisible](Natives-(Miscellaneous)#Streamer_IsItemVisible)
+* [Streamer_DestroyAllVisibleItems](Natives-(Miscellaneous)#Streamer_DestroyAllVisibleItems)
+* [Streamer_CountVisibleItems](Natives-(Miscellaneous)#Streamer_CountVisibleItems)
+* [Streamer_DestroyAllItems](Natives-(Miscellaneous)#Streamer_DestroyAllItems)
+* [Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)
+
 ## Objects
 
 ## Pickups
