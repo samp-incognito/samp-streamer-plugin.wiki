@@ -24,7 +24,7 @@ Sets the current tick rate.
 
 #### <a name="Streamer_GetMaxItems">Streamer_GetMaxItems(_type_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
 >    * The maximum item amount.
 
@@ -34,7 +34,7 @@ Gets the current maximum item amount (number of items that can be created with t
 
 #### <a name="Streamer_SetMaxItems">Streamer_SetMaxItems(_type, items_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `items`: The maximum item amount.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
@@ -46,7 +46,7 @@ Sets the current maximum item amount (number of items that can be created with t
 
 #### <a name="Streamer_GetVisibleItems">Streamer_GetVisibleItems(_type, playerid = -1_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `playerid`: The player ID.
 >* **Returns:**
 >    * The visible item amount.
@@ -57,7 +57,7 @@ Gets the current visible item amount (number of items that can be streamed) for 
 
 #### <a name="Streamer_SetVisibleItems">Streamer_SetVisibleItems(_type, items, playerid = -1_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `items`: The visible item amount.
 >    * `playerid`: The player ID.
 >* **Returns:**
@@ -75,7 +75,7 @@ Sets the current visible item amount (number of items that can be streamed) for 
 
 #### <a name="Streamer_GetRadiusMultiplier">Streamer_GetRadiusMultiplier(_type, &Float:multiplier, playerid = -1_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `multiplier`: The float multiplier.
 >    * `playerid`: The player ID.
 >* **Returns:**
@@ -87,7 +87,7 @@ Gets the current streaming radius multiplier for the specified type and player.
 
 #### <a name="Streamer_SetRadiusMultiplier">Streamer_SetRadiusMultiplier(_type, Float:multiplier, playerid = -1_)</a>
 >* **Parameters:**
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `multiplier`: The float multiplier.
 >    * `playerid`: The player ID.
 >* **Returns:**
