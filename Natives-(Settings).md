@@ -170,4 +170,4 @@ Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleErrorCallback`](#Streamer_IsToggleErrorCallback) is enabled.
+Returns whether [`Streamer_ToggleErrorCallback`](#Streamer_ToggleErrorCallback) is enabled.
