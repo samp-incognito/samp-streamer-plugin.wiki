@@ -53,7 +53,7 @@ Returns the internal ID (assigned by the SA-MP server) from the specified player
 
 ***
 
-#### <a name="Streamer_GetItemInternalID">Streamer_GetItemStreamerID(_playerid, type, internalid_)</a>
+#### <a name="Streamer_GetItemStreamerID">Streamer_GetItemStreamerID(_playerid, type, internalid_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
