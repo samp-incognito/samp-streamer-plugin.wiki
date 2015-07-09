@@ -1,3 +1,5 @@
+[Home](Home) ▸ **Definitions**
+
 #### Item Types
     #define STREAMER_TYPE_OBJECT (0)
     #define STREAMER_TYPE_PICKUP (1)
