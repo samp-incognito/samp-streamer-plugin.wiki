@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Updates**
 
-#### <a name="Streamer_ProcessActiveItems">Streamer_ProcessActiveItems()</a>
+#### <a name="Streamer_ProcessActiveItems">Streamer_ProcessActiveItems`()`</a>
 >* **Parameters:**
 >    * None.
 >* **Returns:**
@@ -12,7 +12,7 @@ Updates any item that is currently _active_ (that is, moving or attached), inclu
 
 ***
 
-#### <a name="Streamer_ToggleIdleUpdate">Streamer_ToggleIdleUpdate(_playerid, toggle_)</a>
+#### <a name="Streamer_ToggleIdleUpdate">Streamer_ToggleIdleUpdate`(playerid, toggle)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `toggle`: `0` to turn off, `1` to turn on.
@@ -24,7 +24,7 @@ Toggles whether updates are issued while the player is idle.
 
 ***
 
-#### <a name="Streamer_IsToggleIdleUpdate">Streamer_IsToggleIdleUpdate(_playerid_)</a>
+#### <a name="Streamer_IsToggleIdleUpdate">Streamer_IsToggleIdleUpdate`(playerid)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >* **Returns:**
@@ -34,7 +34,7 @@ Returns whether [`Streamer_ToggleIdleUpdate`](#Streamer_ToggleIdleUpdate) is ena
 
 ***
 
-#### <a name="Streamer_ToggleCameraUpdate">Streamer_ToggleCameraUpdate(_playerid, toggle_)</a>
+#### <a name="Streamer_ToggleCameraUpdate">Streamer_ToggleCameraUpdate`(playerid, toggle)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `toggle`: `0` to turn off, `1` to turn on.
@@ -46,7 +46,7 @@ Toggles whether updates are based on the player's current camera position rather
 
 ***
 
-#### <a name="Streamer_IsToggleCameraUpdate">Streamer_IsToggleCameraUpdate(_playerid_)</a>
+#### <a name="Streamer_IsToggleCameraUpdate">Streamer_IsToggleCameraUpdate`(playerid)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >* **Returns:**
@@ -56,7 +56,7 @@ Returns whether [`Streamer_ToggleCameraUpdate`](#Streamer_ToggleCameraUpdate) is
 
 ***
 
-#### <a name="Streamer_ToggleItemUpdate">Streamer_ToggleItemUpdate(_playerid, type, toggle_)</a>
+#### <a name="Streamer_ToggleItemUpdate">Streamer_ToggleItemUpdate`(playerid, type, toggle)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -69,7 +69,7 @@ Toggles whether updates are issued the specified player and item type.
 
 ***
 
-#### <a name="Streamer_IsToggleItemUpdate">Streamer_IsToggleItemUpdate(_playerid, type_)</a>
+#### <a name="Streamer_IsToggleItemUpdate">Streamer_IsToggleItemUpdate`(playerid, type)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -80,7 +80,7 @@ Returns whether [`Streamer_ToggleItemUpdate`](#Streamer_ToggleItemUpdate) is ena
 
 ***
 
-#### <a name="Streamer_Update">Streamer_Update(_playerid, type = -1_)</a>
+#### <a name="Streamer_Update">Streamer_Update`(playerid, type = -1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -92,7 +92,7 @@ Issues an update for the player.
 
 ***
 
-#### <a name="Streamer_UpdateEx">Streamer_UpdateEx(_playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1_)</a>
+#### <a name="Streamer_UpdateEx">Streamer_UpdateEx`(playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `x`: The game world X coordinate.
