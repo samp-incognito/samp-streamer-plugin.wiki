@@ -107,6 +107,10 @@
 
 ## [Map Icons](Natives-(Map-Icons))
 
+* CreateDynamicMapIcon
+* DestroyDynamicMapIcon
+* IsValidDynamicMapIcon
+
 ## [3D Text Labels](Natives-(3D-Text-Labels))
 
 ## [Areas](Natives-(Areas))
