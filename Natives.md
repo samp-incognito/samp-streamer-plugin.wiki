@@ -55,7 +55,29 @@
 * [Streamer_DestroyAllItems](Natives-(Miscellaneous)#Streamer_DestroyAllItems)
 * [Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)
 
-## Objects
+## [Objects](Natives-(Objects))
+
+* CreateDynamicObject
+* DestroyDynamicObject
+* IsValidDynamicObject
+* SetDynamicObjectPos
+* GetDynamicObjectPos
+* SetDynamicObjectRot
+* GetDynamicObjectRot
+* MoveDynamicObject
+* StopDynamicObject
+* IsDynamicObjectMoving
+* AttachCameraToDynamicObject
+* AttachDynamicObjectToObject
+* AttachDynamicObjectToPlayer
+* AttachDynamicObjectToVehicle
+* EditDynamicObject
+* IsDynamicObjectMaterialUsed
+* GetDynamicObjectMaterial
+* SetDynamicObjectMaterial
+* IsDynamicObjectMaterialTextUsed
+* GetDynamicObjectMaterialText
+* SetDynamicObjectMaterialText
 
 ## Pickups
 
