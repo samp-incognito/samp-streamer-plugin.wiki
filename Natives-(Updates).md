@@ -59,20 +59,20 @@ Returns whether `Streamer_ToggleCameraUpdate` is enabled for the player.
 #### <a name="Streamer_ToggleItemUpdate">Streamer_ToggleItemUpdate(_playerid, type, toggle_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether specific item types are updated for the player.
-* By default, all item types are turned on.
+Toggles whether a specific [item type](Definitions#item-types) is updated for the player.
+* By default, every [item type](Definitions#item-types) is turned on.
 
 ***
 
 #### <a name="Streamer_IsToggleItemUpdate">Streamer_IsToggleItemUpdate(_playerid, type_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
 >    * `0` or `1`.
 
@@ -83,12 +83,12 @@ Returns whether `Streamer_ToggleItemUpdate` is enabled for the player and item t
 #### <a name="Streamer_Update">Streamer_Update(_playerid, type = -1_)</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
 Issues an update for the player.
-* Optionally, an item type may be specified.
+* Optionally, an [item type](Definitions#item-types) may be specified.
 
 ***
 
@@ -100,10 +100,10 @@ Issues an update for the player.
 >    * `z`: The game world Z coordinate.
 >    * `worldid`: The virtual world ID.
 >    * `worldid`: The interior world ID.
->    * `type`: The item type.
+>    * `type`: The [item type](Definitions#item-types).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
 Issues an update for the player at a specific position.
 * This can be used to preload items before setting the player's position or to stream items under `OnPlayerRequestClass`.
-* Optionally, a virtual world, interior, and item type may be specified.
+* Optionally, a virtual world, interior, and [item type](Definitions#item-types) may be specified.
