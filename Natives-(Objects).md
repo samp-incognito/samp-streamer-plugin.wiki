@@ -2,24 +2,24 @@
 
 > Refer to the [SA-MP wiki](https://wiki.sa-mp.com/wiki/Category:Scripting_Functions) for more information. Many of these natives are derived from the default SA-MP natives.
 
-* CreateDynamicObject(_modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_OBJECT_SD, Float:drawdistance = STREAMER_OBJECT_DD_)
-* DestroyDynamicObject(_objectid_)
-* IsValidDynamicObject(_objectid_)
-* SetDynamicObjectPos(_objectid, Float:x, Float:y, Float:z_)
-* GetDynamicObjectPos(_objectid, &Float:x, &Float:y, &Float:z_)
-* SetDynamicObjectRot(_objectid, Float:rx, Float:ry, Float:rz_)
-* GetDynamicObjectRot(_objectid, &Float:rx, &Float:ry, &Float:rz_)
-* MoveDynamicObject(_objectid, Float:x, Float:y, Float:z, Float:speed, Float:rx = -1000.0, Float:ry = -1000.0, Float:rz = -1000.0_)
-* StopDynamicObject(_objectid_)
-* IsDynamicObjectMoving(_objectid_)
-* AttachCameraToDynamicObject(_playerid, objectid_)
-* AttachDynamicObjectToObject(_objectid, attachtoid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz, syncrotation = 1_)
-* AttachDynamicObjectToPlayer(_objectid, playerid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz_)
-* AttachDynamicObjectToVehicle(_objectid, vehicleid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz_)
-* EditDynamicObject(_playerid, objectid_)
-* IsDynamicObjectMaterialUsed(_objectid, materialindex_)
-* GetDynamicObjectMaterial(_objectid, materialindex, &modelid, txdname[], texturename[], &materialcolor, maxtxdname = sizeof txdname, maxtexturename = sizeof texturename_)
-* SetDynamicObjectMaterial(_objectid, materialindex, modelid, const txdname[], const texturename[], materialcolor = 0_)
-* IsDynamicObjectMaterialTextUsed(_objectid, materialindex_)
-* GetDynamicObjectMaterialText(_objectid, materialindex, text[], &materialsize, fontface[], &fontsize, &bold, &fontcolor, &backcolor, &textalignment, maxtext = sizeof text, maxfontface = sizeof fontface_)
-* SetDynamicObjectMaterialText(_objectid, materialindex, const text[], materialsize = OBJECT_MATERIAL_SIZE_256x128, const fontface[] = "Arial", fontsize = 24, bold = 1, fontcolor = 0xFFFFFFFF, backcolor = 0, textalignment = 0_)
+* `STREAMER_TAG_OBJECT` CreateDynamicObject`(modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_OBJECT_SD, Float:drawdistance = STREAMER_OBJECT_DD)`
+* DestroyDynamicObject`(STREAMER_TAG_OBJECT objectid)`
+* IsValidDynamicObject`(STREAMER_TAG_OBJECT objectid)`
+* SetDynamicObjectPos`(STREAMER_TAG_OBJECT objectid, Float:x, Float:y, Float:z)`
+* GetDynamicObjectPos`(STREAMER_TAG_OBJECT objectid, &Float:x, &Float:y, &Float:z)`
+* SetDynamicObjectRot`(STREAMER_TAG_OBJECT objectid, Float:rx, Float:ry, Float:rz)`
+* GetDynamicObjectRot`(STREAMER_TAG_OBJECT objectid, &Float:rx, &Float:ry, &Float:rz)`
+* MoveDynamicObject`(STREAMER_TAG_OBJECT objectid, Float:x, Float:y, Float:z, Float:speed, Float:rx = -1000.0, Float:ry = -1000.0, Float:rz = -1000.0)`
+* StopDynamicObject`(STREAMER_TAG_OBJECT objectid)`
+* IsDynamicObjectMoving`(STREAMER_TAG_OBJECT objectid)`
+* AttachCameraToDynamicObject`(playerid, STREAMER_TAG_OBJECT objectid)`
+* AttachDynamicObjectToObject`(STREAMER_TAG_OBJECT objectid, attachtoid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz, syncrotation = 1)`
+* AttachDynamicObjectToPlayer`(STREAMER_TAG_OBJECT objectid, playerid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
+* AttachDynamicObjectToVehicle`(STREAMER_TAG_OBJECT objectid, vehicleid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
+* EditDynamicObject`(playerid, STREAMER_TAG_OBJECT objectid)`
+* IsDynamicObjectMaterialUsed`(STREAMER_TAG_OBJECT objectid, materialindex)`
+* GetDynamicObjectMaterial`(STREAMER_TAG_OBJECT objectid, materialindex, &modelid, txdname[], texturename[], &materialcolor, maxtxdname = sizeof txdname, maxtexturename = sizeof texturename)`
+* SetDynamicObjectMaterial`(STREAMER_TAG_OBJECT objectid, materialindex, modelid, const txdname[], const texturename[], materialcolor = 0)`
+* IsDynamicObjectMaterialTextUsed`(STREAMER_TAG_OBJECT objectid, materialindex)`
+* GetDynamicObjectMaterialText`(STREAMER_TAG_OBJECT objectid, materialindex, text[], &materialsize, fontface[], &fontsize, &bold, &fontcolor, &backcolor, &textalignment, maxtext = sizeof text, maxfontface = sizeof fontface)`
+* SetDynamicObjectMaterialText`(STREAMER_TAG_OBJECT objectid, materialindex, const text[], materialsize = OBJECT_MATERIAL_SIZE_256x128, const fontface[] = "Arial", fontsize = 24, bold = 1, fontcolor = 0xFFFFFFFF, backcolor = 0, textalignment = 0)`
