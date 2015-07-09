@@ -12,3 +12,5 @@
  * [Areas](Natives#areas)
  * [Extended](Natives#extended)
 * [Callbacks](Callbacks)
+* [Definitions](Definitions)
+* [Enumerator](Enumerator)
