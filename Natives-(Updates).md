@@ -41,7 +41,7 @@ Returns whether [`Streamer_ToggleIdleUpdate`](#Streamer_ToggleIdleUpdate) is ena
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether updates are based on the player's current camera position rather than world position.
+Toggles whether updates are based on the player's current camera position rather than the player's current world position.
 * By default, this is turned off.
 
 ***
@@ -64,7 +64,7 @@ Returns whether [`Streamer_ToggleCameraUpdate`](#Streamer_ToggleCameraUpdate) is
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether updates are issued the specified player and item type.
+Toggles whether updates are issued for the specified player and item type.
 * By default, every item type is turned on.
 
 ***
