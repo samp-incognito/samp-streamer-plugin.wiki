@@ -14,7 +14,9 @@
 * **IsDynamicObjectMoving**`(STREAMER_TAG_OBJECT objectid)`
 * **AttachCameraToDynamicObject**`(playerid, STREAMER_TAG_OBJECT objectid)`
 * **AttachDynamicObjectToObject**`(STREAMER_TAG_OBJECT objectid, attachtoid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz, syncrotation = 1)`
+ * This requires [kurta999's YSF plugin](https://github.com/kurta999/YSF) to be loaded.
 * **AttachDynamicObjectToPlayer**`(STREAMER_TAG_OBJECT objectid, playerid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
+ * This requires [kurta999's YSF plugin](https://github.com/kurta999/YSF) to be loaded.
 * **AttachDynamicObjectToVehicle**`(STREAMER_TAG_OBJECT objectid, vehicleid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
 * **EditDynamicObject**`(playerid, STREAMER_TAG_OBJECT objectid)`
 * **IsDynamicObjectMaterialUsed**`(STREAMER_TAG_OBJECT objectid, materialindex)`
@@ -23,3 +25,5 @@
 * **IsDynamicObjectMaterialTextUsed**`(STREAMER_TAG_OBJECT objectid, materialindex)`
 * **GetDynamicObjectMaterialText**`(STREAMER_TAG_OBJECT objectid, materialindex, text[], &materialsize, fontface[], &fontsize, &bold, &fontcolor, &backcolor, &textalignment, maxtext = sizeof text, maxfontface = sizeof fontface)`
 * **SetDynamicObjectMaterialText**`(STREAMER_TAG_OBJECT objectid, materialindex, const text[], materialsize = OBJECT_MATERIAL_SIZE_256x128, const fontface[] = "Arial", fontsize = 24, bold = 1, fontcolor = 0xFFFFFFFF, backcolor = 0, textalignment = 0)`
+
+> * AttachDynamicObjectToObject and AttachDynamicObjectToPlayer require the YSF plugin (kurta999's version) to be loaded.
