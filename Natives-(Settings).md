@@ -144,7 +144,7 @@ Gets the current cell size.
 Sets the current cell size.
 * Default: 300.0
 * This value determines the size of each cell in the grid.
-* In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed.
+* In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed. See the documentation for [`Streamer_SetCellDistance`](#Streamer_SetCellDistance).
 * A good cell size is approximately half of the cell distance.
 * The larger the cell size is, the less efficient the grid will become at spatial indexing.
 * This native rebuilds the grid, so use it only when necessary.
