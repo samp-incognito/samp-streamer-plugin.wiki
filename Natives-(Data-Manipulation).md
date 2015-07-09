@@ -13,7 +13,7 @@ Gets float data from an item.
 
 ***
 
-#### <a name="Streamer_SetFloatData">Streamer_GetFloatData(_type, STREAMER_ALL_TAGS id, data, Float:value_)</a>
+#### <a name="Streamer_SetFloatData">Streamer_SetFloatData(_type, STREAMER_ALL_TAGS id, data, Float:value_)</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
