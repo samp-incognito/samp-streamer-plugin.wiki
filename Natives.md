@@ -29,9 +29,9 @@
 * [Streamer_Update](Natives-(Updates)#Streamer_Update)
 * [Streamer_UpdateEx](Natives-(Updates)#Streamer_UpdateEx)
 
-## Data Manipulation
+## [Data Manipulation](Natives-(Data-Manipulation))
 
-## Miscellaneous
+## [Miscellaneous](Natives-(Miscellaneous))
 
 ## Objects
 
