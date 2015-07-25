@@ -17,7 +17,6 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 * Include this file in any of the scripts the server is running:
  * `#include <streamer>`
 * Recompile the scripts with any desired natives and callbacks provided by the include file.
-* Start the server.
 
 ## Compilation
 #### Windows
