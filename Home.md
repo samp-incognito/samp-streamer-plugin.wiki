@@ -3,6 +3,7 @@
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
 * [Enumerator](Enumerator)
+* [Tags](Tags)
 
 More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
 
