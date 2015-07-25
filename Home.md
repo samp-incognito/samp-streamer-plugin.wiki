@@ -8,24 +8,16 @@
 More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
 
 ## Server Instructions
-
-Create a directory called `plugins` inside of the server directory if one does not already exist. Place the plugin file (`streamer.dll` or `streamer.so`) inside of this directory.
-
-Add the following line to server.cfg so that the plugin will load the next time the server starts: 
-
-Windows:
-
-`plugins streamer.dll`
-
-Linux:
-
-`plugins streamer.so`
-
-On Windows, add `streamer.inc` to the `pawno\include folder`. Include this file in any of the scripts the server is running:
-
-`#include <streamer>`
-
-Recompile the scripts with any desired natives and callbacks provided by the include file. Start the server.
+* Create a directory called `plugins` inside of the server directory if one does not already exist.
+* Place the plugin file (`streamer.dll` or `streamer.so`) inside of this directory.
+* Add the following line to server.cfg so that the plugin will load the next time the server starts:
+ * `plugins streamer.dll` (Windows)
+ * `plugins streamer.so` (Linux)
+* On Windows, add `streamer.inc` to the `pawno\include folder`.
+* Include this file in any of the scripts the server is running:
+ * `#include <streamer>`
+* Recompile the scripts with any desired natives and callbacks provided by the include file.
+* Start the server.
 
 ## Binary Compilation
 #### Windows
