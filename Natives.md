@@ -155,7 +155,7 @@
 * CreateDynamicCPEx
 * CreateDynamicRaceCPEx
 * CreateDynamicMapIconEx
-* Text3D:CreateDynamic3DTextLabelEx
+* CreateDynamic3DTextLabelEx
 * CreateDynamicCircleEx
 * CreateDynamicCylinderEx
 * CreateDynamicSphereEx
