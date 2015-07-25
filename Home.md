@@ -14,7 +14,7 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
  * `plugins streamer.dll` (Windows)
  * `plugins streamer.so` (Linux)
 * On Windows, add `streamer.inc` to the `pawno\include` folder.
-* Include this file in any of the scripts the server is running:
+* Add the following line to any of the scripts the server is running:
  * `#include <streamer>`
 
 ## Compilation
