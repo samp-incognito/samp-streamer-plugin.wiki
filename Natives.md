@@ -162,3 +162,7 @@
 * CreateDynamicRectangleEx
 * CreateDynamicCuboidEx
 * CreateDynamicPolygonEx
+
+## Notes
+* It is not recommended to use a high streaming distance for every item. This can drastically impact performance because it leads to more items being checked on each update. If an item's streaming distance exceeds that of the cell distance (`600.0` by default), it also does not benefit from spatial indexing, which can lead to even worse performance. Only set high streaming distances for items which need to be visible from very far away (global map icons, for example).
+* Adding too many virtual worlds and interiors to items can lead to increased memory usage and decreased performance. Specifying `-1` (all virtual worlds and interiors) actually ensures the best performance, because it eliminates the need to do a lookup when that item is checked on each update. Note that this does not apply to players since only a finite amount can be added.
