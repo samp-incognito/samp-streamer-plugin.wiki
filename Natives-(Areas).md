@@ -31,4 +31,4 @@
 * **AttachDynamicAreaToVehicle**`(STREAMER_TAG_AREA areaid, vehicleid)`
  * Only circles and spheres may be attached to vehicles.
 
-> * The `recheck` parameter allows an area check to occur without issuing a full update for the player.
+> The `recheck` parameter allows an area check to occur without issuing a full update for the player.
