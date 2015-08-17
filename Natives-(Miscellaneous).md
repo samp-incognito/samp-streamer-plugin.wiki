@@ -61,7 +61,7 @@ Returns the internal ID (assigned by the SA-MP server) from the specified player
 >* **Returns:**
 >    * The streamer ID.
 
-Returns the streamer ID (assigned by the server plugin) from the specified player, item type, and internal ID (assigned by SA-MP server).
+Returns the streamer ID (assigned by the server plugin) from the specified player, item type, and internal ID (assigned by the SA-MP server).
 
 ***
 
