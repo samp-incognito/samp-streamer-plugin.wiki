@@ -14,4 +14,4 @@
 * **Streamer_OnPluginError**`(error[])`
 
 ## Notes
-* OnPlayerEnterDynamicArea and OnPlayerLeaveDynamicArea are also called when the player is not spawned (example: spectating).
+* `OnPlayerEnterDynamicArea` and `OnPlayerLeaveDynamicArea` are also called when the player is not spawned (example: spectating).
