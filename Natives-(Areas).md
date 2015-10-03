@@ -6,7 +6,7 @@
 * **CreateDynamicRectangle**`(Float:minx, Float:miny, Float:maxx, Float:maxy, worldid = -1, interiorid = -1, playerid = -1)`
 * **CreateDynamicCuboid**`(Float:minx, Float:miny, Float:minz, Float:maxx, Float:maxy, Float:maxz, worldid = -1, interiorid = -1, playerid = -1)`
 * **CreateDynamicPolygon**`(Float:points[], Float:minz = -FLOAT_INFINITY, Float:maxz = FLOAT_INFINITY, maxpoints = sizeof points, worldid = -1, interiorid = -1, playerid = -1)`
- * The points need to be specified as a sequence of ordered pairs (x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>n</sub>, y<sub>n</sub>). The number of elements in the array must be divisible by two for this reason. The first point must also be equal to the last point to form a closed path.
+ * The points need to be specified as a sequence of ordered pairs (x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>n</sub>, y<sub>n</sub>). The number of elements in the array must be divisible by two for this reason.
 * **DestroyDynamicArea**`(areaid)`
 * **IsValidDynamicArea**`(areaid)`
 * **GetDynamicPolygonPoints**`(areaid, Float:points[], maxpoints = sizeof points)`
