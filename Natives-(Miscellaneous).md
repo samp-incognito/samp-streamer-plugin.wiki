@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Miscellaneous**
 
-#### <a name="Streamer_GetDistanceToItem">Streamer_GetDistanceToItem`(Float:x, Float:y, Float:z, type, STREAMER_ALL_TAGS id, &Float:distance, dimensions = 3)`</a>
+#### <a name="Streamer_GetDistanceToItem">Streamer_GetDistanceToItem`(Float:x, Float:y, Float:z, type, id, &Float:distance, dimensions = 3)`</a>
 >* **Parameters:**
 >    * `x`: The game world X coordinate.
 >    * `y`: The game world Y coordinate.
@@ -16,7 +16,7 @@ Gets the distance from a game world point to an item.
 
 ***
 
-#### <a name="Streamer_ToggleStaticItem">Streamer_ToggleStaticItem`(type, STREAMER_ALL_TAGS id, toggle)`</a>
+#### <a name="Streamer_ToggleStaticItem">Streamer_ToggleStaticItem`(type, id, toggle)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -30,7 +30,7 @@ Toggles whether an item is _static_.
 
 ***
 
-#### <a name="Streamer_IsToggleStaticItem">Streamer_IsToggleStaticItem`(type, STREAMER_ALL_TAGS id)`</a>
+#### <a name="Streamer_IsToggleStaticItem">Streamer_IsToggleStaticItem`(type, id)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -41,7 +41,7 @@ Returns whether [`Streamer_ToggleStaticItem`](#Streamer_ToggleStaticItem) is tur
 
 ***
 
-#### <a name="Streamer_GetItemInternalID">Streamer_GetItemInternalID`(playerid, type, STREAMER_ALL_TAGS streamerid)`</a>
+#### <a name="Streamer_GetItemInternalID">Streamer_GetItemInternalID`(playerid, type, streamerid)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -65,7 +65,7 @@ Returns the streamer ID (assigned by the server plugin) from the specified playe
 
 ***
 
-#### <a name="Streamer_IsItemVisible">Streamer_IsItemVisible`(playerid, type, STREAMER_ALL_TAGS id)`</a>
+#### <a name="Streamer_IsItemVisible">Streamer_IsItemVisible`(playerid, type, id)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
