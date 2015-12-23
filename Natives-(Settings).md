@@ -35,12 +35,12 @@ Gets the current maximum item amount (number of items that can be created with t
 #### <a name="Streamer_SetMaxItems">Streamer_SetMaxItems`(type, items)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
->    * `items`: The maximum item amount.
+>    * `items`: The maximum item amount (-1 for no imposed limit).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
 Sets the current maximum item amount (number of items that can be created with the plugin natives) for the specified type.
-* By default, there is no imposed limit.
+* By default, there is no imposed limit (-1).
 
 ***
 
