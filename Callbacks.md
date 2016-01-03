@@ -4,6 +4,7 @@
 * **OnPlayerEditDynamicObject**`(playerid, objectid, response, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)`
 * **OnPlayerSelectDynamicObject**`(playerid, objectid, modelid, Float:x, Float:y, Float:z)`
 * **OnPlayerShootDynamicObject**`(playerid, weaponid, objectid, Float:x, Float:y, Float:z)`
+ * If a return value of `0` is specified, the weapon shot will not be registered.
 * **OnPlayerPickUpDynamicPickup**`(playerid, pickupid)`
 * **OnPlayerEnterDynamicCP**`(playerid, checkpointid)`
 * **OnPlayerLeaveDynamicCP**`(playerid, checkpointid)`
