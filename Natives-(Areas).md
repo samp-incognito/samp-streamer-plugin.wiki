@@ -23,13 +23,14 @@
 * **IsPointInAnyDynamicArea**`(Float:x, Float:y, Float:z)`
 * **GetDynamicAreasForPoint**`(Float:x, Float:y, Float:z, areas[], maxareas = sizeof areas)`
 * **GetNumberDynamicAreasForPoint**`(Float:x, Float:y, Float:z)`
-* **AttachDynamicAreaToObject**`(areaid, STREAMER_TAG_OBJECT_ALT objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID)`
+* **AttachDynamicAreaToObject**`(areaid, STREAMER_TAG_OBJECT_ALT objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
  * Only circles and spheres may be attached to objects.
  * The [object types](Definitions#object-types) are defined in `streamer.inc`.
-* **AttachDynamicAreaToPlayer**`(areaid, playerid)`
+* **AttachDynamicAreaToPlayer**`(areaid, playerid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
  * Only circles and spheres may be attached to players.
-* **AttachDynamicAreaToVehicle**`(areaid, vehicleid)`
+* **AttachDynamicAreaToVehicle**`(areaid, vehicleid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
  * Only circles and spheres may be attached to vehicles.
 
 ## Notes
 * The `recheck` parameter allows an area check to occur without issuing a full update for the player.
+* `GetDynamicPolygonPoints`, `GetPlayerDynamicAreas`, and `GetDynamicAreasForPoint` all return the size of the array.
