@@ -16,9 +16,9 @@
 * **IsDynamicObjectMoving**`(objectid)`
 * **AttachCameraToDynamicObject**`(playerid, objectid)`
 * **AttachDynamicObjectToObject**`(objectid, attachtoid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz, syncrotation = 1)`
+ * This attaches a dynamic object to another dynamic object.
  * This requires [kurta999's YSF plugin](https://github.com/kurta999/YSF) to be loaded.
 * **AttachDynamicObjectToPlayer**`(objectid, playerid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
- * This attaches a dynamic object to another dynamic object.
  * This requires [kurta999's YSF plugin](https://github.com/kurta999/YSF) to be loaded.
 * **AttachDynamicObjectToVehicle**`(objectid, vehicleid, Float:offsetx, Float:offsety, Float:offsetz, Float:rx, Float:ry, Float:rz)`
 * **EditDynamicObject**`(playerid, objectid)`
