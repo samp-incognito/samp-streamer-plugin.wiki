@@ -106,7 +106,7 @@ Sets the current streaming radius multiplier for the specified type and player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Gets item type priority (order in which items will be streamed).
+Gets the item type priority (order in which items will be streamed).
 
 ***
 
