@@ -26,7 +26,6 @@
     #define STREAMER_MAX_TYPES (7)
     #define STREAMER_MAX_AREA_TYPES (5)
     #define STREAMER_MAX_OBJECT_TYPES (3)
-
     #define INVALID_STREAMER_ID (0)
 
 #### Default Draw Distances and Streaming Distances
