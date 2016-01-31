@@ -99,6 +99,29 @@ Sets the current streaming radius multiplier for the specified type and player.
 
 ***
 
+#### <a name="Streamer_GetTypePriority">Streamer_GetTypePriority`(types[], maxtypes = sizeof types)`</a>
+>* **Parameters:**
+>    * `types`: The [item types](Definitions#item-types).
+>    * `maxtypes`: The size of `types` (should be exactly equal to [`STREAMER_MAX_TYPES`](Definitions#miscellaneous)).
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Gets item type priority (order in which items will be streamed).
+
+***
+
+#### <a name="Streamer_SetTypePriority">Streamer_SetTypePriority`(const types[], maxtypes = sizeof types)`</a>
+>* **Parameters:**
+>    * `types`: The [item types](Definitions#item-types).
+>    * `maxtypes`: The size of `types` (should be exactly equal to [`STREAMER_MAX_TYPES`](Definitions#miscellaneous).
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets the item type priority (order in which items will be streamed). 
+* By default, the order is: areas, objects, checkpoints, race checkpoints, map icons, 3D text labels, and pickups.
+
+***
+
 #### <a name="Streamer_GetCellDistance">Streamer_GetCellDistance`(&Float:distance)`</a>
 >* **Parameters:**
 >    * `distance`: The cell distance.
