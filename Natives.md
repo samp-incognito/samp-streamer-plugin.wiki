@@ -10,6 +10,8 @@
 * [Streamer_SetVisibleItems](Natives-(Settings)#Streamer_SetVisibleItems)
 * [Streamer_GetRadiusMultiplier](Natives-(Settings)#Streamer_GetRadiusMultiplier)
 * [Streamer_SetRadiusMultiplier](Natives-(Settings)#Streamer_SetRadiusMultiplier)
+* [Streamer_GetTypePriority](Natives-(Settings)#Streamer_GetTypePriority)
+* [Streamer_SetTypePriority](Natives-(Settings)#Streamer_SetTypePriority)
 * [Streamer_GetCellDistance](Natives-(Settings)#Streamer_GetCellDistance)
 * [Streamer_SetCellDistance](Natives-(Settings)#Streamer_SetCellDistance)
 * [Streamer_GetCellSize](Natives-(Settings)#Streamer_GetCellSize)
