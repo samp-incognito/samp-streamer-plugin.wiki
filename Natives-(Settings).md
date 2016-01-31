@@ -113,7 +113,7 @@ Gets item type priority (order in which items will be streamed).
 #### <a name="Streamer_SetTypePriority">Streamer_SetTypePriority`(const types[], maxtypes = sizeof types)`</a>
 >* **Parameters:**
 >    * `types`: The [item types](Definitions#item-types).
->    * `maxtypes`: The size of `types` (should be exactly equal to [`STREAMER_MAX_TYPES`](Definitions#miscellaneous).
+>    * `maxtypes`: The size of `types` (should be exactly equal to [`STREAMER_MAX_TYPES`](Definitions#miscellaneous)).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
