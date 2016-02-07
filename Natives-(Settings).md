@@ -107,6 +107,7 @@ Sets the current streaming radius multiplier for the specified type and player.
 >    * `0` on failure, `1` on success.
 
 Gets the item type priority (order in which items will be streamed).
+* This native is currently only in the development build.
 
 ***
 
@@ -119,6 +120,7 @@ Gets the item type priority (order in which items will be streamed).
 
 Sets the item type priority (order in which items will be streamed). 
 * By default, the order is: areas, objects, checkpoints, race checkpoints, map icons, 3D text labels, and pickups.
+* This native is currently only in the development build.
 
 ***
 
