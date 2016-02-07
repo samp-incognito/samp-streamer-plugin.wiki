@@ -150,7 +150,7 @@ Sets the current cell distance.
 
 #### <a name="Streamer_GetCellSize">Streamer_GetCellSize`(&Float:size)`</a>
 >* **Parameters:**
->    * `distance`: The cell size.
+>    * `size`: The cell size.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
@@ -160,7 +160,7 @@ Gets the current cell size.
 
 #### <a name="Streamer_SetCellSize">Streamer_SetCellSize`(Float:size)`</a>
 >* **Parameters:**
->    * `distance`: The cell size.
+>    * `size`: The cell size.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
