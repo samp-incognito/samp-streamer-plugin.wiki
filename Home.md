@@ -16,7 +16,7 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 * On Windows, add `streamer.inc` to the `pawno\include` folder.
 * Add the following line to any of the scripts the server is running:
  * `#include <streamer>`
-* Note that the Windows version requires the [Microsoft Visual C++ 2013 Redistributable Package](https://www.microsoft.com/en-us/download/details.aspx?id=40784).
+* Note that the Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 ## Compilation
 #### Windows
