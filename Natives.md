@@ -128,7 +128,6 @@
 * CreateDynamicSphere
 * CreateDynamicRectangle
 * CreateDynamicCuboid
-* CreateDynamicCube
 * CreateDynamicPolygon
 * DestroyDynamicArea
 * IsValidDynamicArea
