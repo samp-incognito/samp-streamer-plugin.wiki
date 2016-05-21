@@ -187,6 +187,31 @@ Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 
 ***
 
+#### <a name="Streamer_ToggleItemStatic">Streamer_ToggleItemStatic`(type, id, toggle)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles whether an item is _static_.
+* If the item is static, all distance checks will be omitted, and the item will take priority over non-static items.
+* This has the same effect as specifying a negative streaming distance. When this is turned on, the item's streaming distance will change to a negative value. When it is turned off, the item's streaming distance will be restored.
+
+***
+
+#### <a name="Streamer_ToggleItemStatic">Streamer_ToggleItemStatic`(type, id)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether [`Streamer_ToggleItemStatic`](#Streamer_ToggleItemStatic) is turned on.
+
+***
+
 #### <a name="Streamer_IsToggleErrorCallback">Streamer_IsToggleErrorCallback`()`</a>
 >* **Parameters:**
 >    * None.
