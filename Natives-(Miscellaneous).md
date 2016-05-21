@@ -16,7 +16,7 @@ Gets the distance from a game world point to an item.
 
 ***
 
-#### <a name="Streamer_ToggleItem">Streamer_ToggleItem`(type, id, toggle)`</a>
+#### <a name="Streamer_ToggleItem">Streamer_ToggleItem`(playerid, type, id, toggle)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -29,7 +29,7 @@ Toggles an item for the specified player and item type.
 
 ***
 
-#### <a name="Streamer_IsToggleItem">Streamer_IsToggleItem`(type, id)`</a>
+#### <a name="Streamer_IsToggleItem">Streamer_IsToggleItem`(playerid, type, id)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
@@ -41,7 +41,7 @@ Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for t
 
 ***
 
-#### <a name="Streamer_ToggleAllItems">Streamer_ToggleAllItems`(type, id, toggle)`</a>
+#### <a name="Streamer_ToggleAllItems">Streamer_ToggleAllItems`(playerid, type, id, exceptions[], maxexceptions = sizeof exceptions)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
