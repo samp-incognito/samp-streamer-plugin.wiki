@@ -201,7 +201,7 @@ Toggles whether an item is _static_.
 
 ***
 
-#### <a name="Streamer_ToggleItemStatic">Streamer_ToggleItemStatic`(type, id)`</a>
+#### <a name="Streamer_IsToggleItemStatic">Streamer_IsToggleItemStatic`(type, id)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
