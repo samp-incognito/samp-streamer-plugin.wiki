@@ -16,28 +16,44 @@ Gets the distance from a game world point to an item.
 
 ***
 
-#### <a name="Streamer_ToggleStaticItem">Streamer_ToggleStaticItem`(type, id, toggle)`</a>
+#### <a name="Streamer_ToggleItem">Streamer_ToggleItem`(type, id, toggle)`</a>
 >* **Parameters:**
+>    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles whether an item is _static_.
-* If the item is static, all distance checks will be omitted, and the item will take priority over non-static items.
-* This has the same effect as specifying a negative streaming distance. When this is turned on, the item's streaming distance will change to a negative value. When it is turned off, the item's streaming distance will be restored.
+Toggles an item for the specified player and item type.
 
 ***
 
-#### <a name="Streamer_IsToggleStaticItem">Streamer_IsToggleStaticItem`(type, id)`</a>
+#### <a name="Streamer_IsToggleItem">Streamer_IsToggleItem`(type, id)`</a>
 >* **Parameters:**
+>    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleStaticItem`](#Streamer_ToggleStaticItem) is turned on.
+Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for the specified player and item type.
+
+***
+
+#### <a name="Streamer_ToggleAllItems">Streamer_ToggleAllItems`(type, id, toggle)`</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `type`: The [item type](Definitions#item-types).
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>    * `exceptions[]`: The exceptions.
+>    * `maxexceptions`: The size of the exceptions (size of `exceptions ` by default).
+
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles all items for the specified player and item type.
+* Any areas specified in `exceptions` will be excluded from being toggled.
 
 ***
 
