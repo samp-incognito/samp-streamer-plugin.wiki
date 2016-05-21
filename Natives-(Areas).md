@@ -11,8 +11,6 @@
 * **IsValidDynamicArea**`(areaid)`
 * **GetDynamicPolygonPoints**`(areaid, Float:points[], maxpoints = sizeof points)`
 * **GetDynamicPolygonNumberPoints**`(areaid)`
-* **TogglePlayerDynamicArea**`(playerid, areaid, toggle)`
-* **TogglePlayerAllDynamicAreas**`(playerid, toggle)`
 * **IsPlayerInDynamicArea**`(playerid, areaid, recheck = 0)`
 * **IsPlayerInAnyDynamicArea**`(playerid, recheck = 0)`
 * **IsAnyPlayerInDynamicArea**`(areaid, recheck = 0)`
@@ -21,9 +19,13 @@
 * **GetPlayerNumberDynamicAreas**`(playerid)`
 * **IsPointInDynamicArea**`(areaid, Float:x, Float:y, Float:z)`
 * **IsPointInAnyDynamicArea**`(Float:x, Float:y, Float:z)`
+* **IsLineInDynamicArea**`(areaid, Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)`
+* **IsLineInAnyDynamicArea**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)`
 * **GetDynamicAreasForPoint**`(Float:x, Float:y, Float:z, areas[], maxareas = sizeof areas)`
 * **GetNumberDynamicAreasForPoint**`(Float:x, Float:y, Float:z)`
-* **AttachDynamicAreaToObject**`(areaid, STREAMER_TAG_OBJECT_ALT objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
+* **GetDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2, areas[], maxareas = sizeof areas)`
+* **GetNumberDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)`
+* **AttachDynamicAreaToObject**`(areaid, objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
  * Only circles and spheres may be attached to objects.
  * The [object types](Definitions#object-types) are defined in `streamer.inc`.
 * **AttachDynamicAreaToPlayer**`(areaid, playerid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
