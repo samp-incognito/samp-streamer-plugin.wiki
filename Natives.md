@@ -16,6 +16,10 @@
 * [Streamer_SetCellDistance](Natives-(Settings)#Streamer_SetCellDistance)
 * [Streamer_GetCellSize](Natives-(Settings)#Streamer_GetCellSize)
 * [Streamer_SetCellSize](Natives-(Settings)#Streamer_SetCellSize)
+* [Streamer_ToggleItemStatic](Natives-(Miscellaneous)#Streamer_ToggleItemStatic)
+* [Streamer_IsToggleItemStatic](Natives-(Miscellaneous)#Streamer_IsToggleItemStatic)
+* [Streamer_ToggleItemAntiAreas](Natives-(Miscellaneous)#Streamer_ToggleItemAntiAreas)
+* [Streamer_IsToggleItemAntiAreas](Natives-(Miscellaneous)#Streamer_IsToggleItemAntiAreas)
 * [Streamer_ToggleErrorCallback](Natives-(Settings)#Streamer_ToggleErrorCallback)
 * [Streamer_IsToggleErrorCallback](Natives-(Settings)#Streamer_IsToggleErrorCallback)
 
@@ -28,6 +32,7 @@
 * [Streamer_IsToggleCameraUpdate](Natives-(Updates)#Streamer_IsToggleCameraUpdate)
 * [Streamer_ToggleItemUpdate](Natives-(Updates)#Streamer_ToggleItemUpdate)
 * [Streamer_IsToggleItemUpdate](Natives-(Updates)#Streamer_IsToggleItemUpdate)
+* [Streamer_GetLastUpdateTime](Natives-(Updates)#Streamer_GetLastUpdateTime)
 * [Streamer_Update](Natives-(Updates)#Streamer_Update)
 * [Streamer_UpdateEx](Natives-(Updates)#Streamer_UpdateEx)
 
@@ -47,8 +52,9 @@
 ## [Miscellaneous](Natives-(Miscellaneous))
 
 * [Streamer_GetDistanceToItem](Natives-(Miscellaneous)#Streamer_GetDistanceToItem)
-* [Streamer_ToggleStaticItem](Natives-(Miscellaneous)#Streamer_ToggleStaticItem)
-* [Streamer_IsToggleStaticItem](Natives-(Miscellaneous)#Streamer_IsToggleStaticItem)
+* [Streamer_ToggleItem](Natives-(Miscellaneous)#Streamer_ToggleItem)
+* [Streamer_IsToggleItem](Natives-(Miscellaneous)#Streamer_IsToggleItem)
+* [Streamer_ToggleAllItems](Natives-(Miscellaneous)#Streamer_ToggleAllItems)
 * [Streamer_GetItemInternalID](Natives-(Miscellaneous)#Streamer_GetItemInternalID)
 * [Streamer_GetItemStreamerID](Natives-(Miscellaneous)#Streamer_GetItemStreamerID)
 * [Streamer_IsItemVisible](Natives-(Miscellaneous)#Streamer_IsItemVisible)
@@ -92,8 +98,6 @@
 * CreateDynamicCP
 * DestroyDynamicCP
 * IsValidDynamicCP
-* TogglePlayerDynamicCP
-* TogglePlayerAllDynamicCPs
 * IsPlayerInDynamicCP
 * GetPlayerVisibleDynamicCP
 
@@ -102,8 +106,6 @@
 * CreateDynamicRaceCP
 * DestroyDynamicRaceCP
 * IsValidDynamicRaceCP
-* TogglePlayerDynamicRaceCP
-* TogglePlayerAllDynamicRaceCPs
 * IsPlayerInDynamicRaceCP
 * GetPlayerVisibleDynamicRaceCP
 
@@ -133,8 +135,6 @@
 * IsValidDynamicArea
 * GetDynamicPolygonPoints
 * GetDynamicPolygonNumberPoints
-* TogglePlayerDynamicArea
-* TogglePlayerAllDynamicAreas
 * IsPlayerInDynamicArea
 * IsPlayerInAnyDynamicArea
 * IsAnyPlayerInDynamicArea
@@ -143,8 +143,12 @@
 * GetPlayerNumberDynamicAreas
 * IsPointInDynamicArea
 * IsPointInAnyDynamicArea
+* IsLineInDynamicArea
+* IsLineInAnyDynamicArea
 * GetDynamicAreasForPoint
 * GetNumberDynamicAreasForPoint
+* GetDynamicAreasForLine
+* GetNumberDynamicAreasForLine
 * AttachDynamicAreaToObject
 * AttachDynamicAreaToPlayer
 * AttachDynamicAreaToVehicle
