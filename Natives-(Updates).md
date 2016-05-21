@@ -80,6 +80,16 @@ Returns whether [`Streamer_ToggleItemUpdate`](#Streamer_ToggleItemUpdate) is ena
 
 ***
 
+#### <a name="Streamer_GetLastUpdateTime">Streamer_GetLastUpdateTime`(&Float:time)`</a>
+>* **Parameters:**
+>    * `time`: The last automatic update time.
+>* **Returns:**
+>    * Always `1`.
+
+Stores the time taken by the last automatic update as a float in milliseconds.
+
+***
+
 #### <a name="Streamer_Update">Streamer_Update`(playerid, type = -1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
