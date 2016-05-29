@@ -102,7 +102,7 @@ Issues an update for the player.
 
 ***
 
-#### <a name="Streamer_UpdateEx">Streamer_UpdateEx`(playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1)`</a>
+#### <a name="Streamer_UpdateEx">Streamer_UpdateEx`(playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1, compensatedtime = -1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `x`: The game world X coordinate.
@@ -111,9 +111,11 @@ Issues an update for the player.
 >    * `worldid`: The virtual world ID.
 >    * `interiorid`: The interior ID.
 >    * `type`: The [item type](Definitions#item-types).
+>    * `compensatedtime`: The compensated time in milliseconds (see below).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
 Issues an update for the player at a specific position.
 * This can be used to preload items before setting the player's position or to stream items under `OnPlayerRequestClass`.
 * Optionally, a virtual world, interior, and item type may be specified.
+* If `compensatedtime` is set to a positive number, it can be used to specify how long, in milliseconds, future automatic updates will be paused for the player. During this time, the player's controls will be disabled, and the player's position will also be set to the new coordinates.
