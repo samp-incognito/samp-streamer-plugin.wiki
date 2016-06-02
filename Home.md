@@ -27,4 +27,4 @@ To generate project files for a different version of Visual Studio, download Pre
 #### Linux
 Install the GNU Compiler Collection and GNU Make. Type `make` in the top directory to compile the source code.
 
-To generate the GNU makefiles again, download Premake 4.x (or higher), and type `premake4 gmake` in the top directory.
+To generate the GNU makefiles again, download Premake 5.x (or higher), and type `premake5 gmake` in the top directory.
