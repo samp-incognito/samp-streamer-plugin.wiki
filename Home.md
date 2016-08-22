@@ -1,4 +1,4 @@
-> This page on [Russian](Home (Russian)).
+> This page on [Russian](Главная).
 
 ## Reference
 * [Natives](Natives)
