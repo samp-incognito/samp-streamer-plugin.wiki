@@ -1,4 +1,4 @@
-> This page on [Russian](Главная).
+> Languages: **English**, [Russian](Главная).
 
 ## Reference
 * [Natives](Natives)
