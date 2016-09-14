@@ -1,4 +1,4 @@
-> Language: **English**, [Russian](Главная).
+> Language: **English**, [Russian](Главная)
 
 ## Reference
 * [Natives](Natives)
