@@ -7,7 +7,7 @@
 >    * `z`: The game world Z coordinate.
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
->    * `data`: The stored distance.
+>    * `distance`: The stored distance.
 >    * `dimensions`: The number of dimensions to be used in the distance calculation (`2` or `3`).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
@@ -41,7 +41,7 @@ Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for t
 
 ***
 
-#### <a name="Streamer_ToggleAllItems">Streamer_ToggleAllItems`(playerid, type, id, exceptions[] = { -1 }, maxexceptions = sizeof exceptions)`</a>
+#### <a name="Streamer_ToggleAllItems">Streamer_ToggleAllItems`(playerid, type, toggle, exceptions[] = { -1 }, maxexceptions = sizeof exceptions)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `type`: The [item type](Definitions#item-types).
