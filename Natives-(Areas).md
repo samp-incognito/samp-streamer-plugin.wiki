@@ -33,7 +33,7 @@
 * **AttachDynamicAreaToVehicle**`(areaid, vehicleid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
   * Only circles and spheres may be attached to vehicles.
 * **ToggleDynAreaSpectateMode**`(areaid, toggle)`
-  * This toggles whether areas will still be triggered when players are in spectate mode. By default, it is turned on for each area.
+  * This toggles whether an area will still be triggered when players are in spectate mode. By default, it is turned on for each area.
 * **IsToggleDynAreaSpectateMode**`(areaid)`
 
 ## Notes
