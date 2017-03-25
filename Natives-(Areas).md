@@ -6,7 +6,7 @@
 * **CreateDynamicRectangle**`(Float:minx, Float:miny, Float:maxx, Float:maxy, worldid = -1, interiorid = -1, playerid = -1)`
 * **CreateDynamicCuboid**`(Float:minx, Float:miny, Float:minz, Float:maxx, Float:maxy, Float:maxz, worldid = -1, interiorid = -1, playerid = -1)`
 * **CreateDynamicPolygon**`(Float:points[], Float:minz = -FLOAT_INFINITY, Float:maxz = FLOAT_INFINITY, maxpoints = sizeof points, worldid = -1, interiorid = -1, playerid = -1)`
- * The points need to be specified as a sequence of ordered pairs (x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>n</sub>, y<sub>n</sub>). The number of elements in the array must be divisible by two for this reason.
+  * The points need to be specified as a sequence of ordered pairs (x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>n</sub>, y<sub>n</sub>). The number of elements in the array must be divisible by two for this reason.
 * **DestroyDynamicArea**`(areaid)`
 * **IsValidDynamicArea**`(areaid)`
 * **GetDynamicPolygonPoints**`(areaid, Float:points[], maxpoints = sizeof points)`
@@ -26,12 +26,12 @@
 * **GetDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2, areas[], maxareas = sizeof areas)`
 * **GetNumberDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)`
 * **AttachDynamicAreaToObject**`(areaid, objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
- * Only circles and spheres may be attached to objects.
+  * Only circles and spheres may be attached to objects.
  * The [object types](Definitions#object-types) are defined in `streamer.inc`.
 * **AttachDynamicAreaToPlayer**`(areaid, playerid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
- * Only circles and spheres may be attached to players.
+  * Only circles and spheres may be attached to players.
 * **AttachDynamicAreaToVehicle**`(areaid, vehicleid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
- * Only circles and spheres may be attached to vehicles.
+  * Only circles and spheres may be attached to vehicles.
 
 ## Notes
 * The `recheck` parameter allows an area check to occur without issuing a full update for the player.
