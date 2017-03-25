@@ -137,3 +137,48 @@ Destroys all created items of the specified item type.
 
 Counts all created items of the specified item type.
 * This differs from [`Streamer_GetUpperBound`](Natives-(Data-Manipulation)#Streamer_GetUpperBound) in that it returns the the number of items that have been created and not the highest ID. It should not be used for iteration purposes.
+
+***
+
+#### <a name="Streamer_GetNearbyItems">Streamer_GetNearbyItems`(Float:x, Float:y, Float:z, type, items[], maxitems = sizeof items, Float:range = 300.0)`</a>
+>* **Parameters:**
+>    * `x`: The game world X coordinate.
+>    * `y`: The game world Y coordinate.
+>    * `z`: The game world Z coordinate.
+>    * `type`: The [item type](Definitions#item-types).
+>    * `items`: The stored items.
+>    * `maxitems`: The size of the stored items (size of `items` by default).
+>    * `range`: The maximum distance from the origin point to search for items (`300.0` by default).
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Searches for items around a specific position and stores the result.
+
+***
+
+#### <a name="Streamer_GetItemOffset">Streamer_GetItemOffset`(type, id, &Float:x, &Float:y, &Float:z)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `x`: The X offset.
+>    * `y`: The Y offset.
+>    * `z`: The Z offset.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Gets offset for the specified item.
+
+***
+
+#### <a name="Streamer_SetItemOffset">Streamer_SetItemOffset`(type, id, Float:x, Float:y, Float:z)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `x`: The X offset.
+>    * `y`: The Y offset.
+>    * `z`: The Z offset.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets offset for the specified item.
+* This offset will be applied to the item's position when distances are being checked during the streaming process. It will not affect the item's actual position after it has been streamed.
