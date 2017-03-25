@@ -18,8 +18,10 @@
 * [Streamer_SetCellSize](Natives-(Settings)#Streamer_SetCellSize)
 * [Streamer_ToggleItemStatic](Natives-(Settings)#Streamer_ToggleItemStatic)
 * [Streamer_IsToggleItemStatic](Natives-(Settings)#Streamer_IsToggleItemStatic)
-* [Streamer_ToggleItemAntiAreas](Natives-(Settings)#Streamer_ToggleItemAntiAreas)
-* [Streamer_IsToggleItemAntiAreas](Natives-(Settings)#Streamer_IsToggleItemAntiAreas)
+* [Streamer_ToggleItemInvAreas](Natives-(Settings)#Streamer_ToggleItemInvAreas)
+* [Streamer_IsToggleItemInvAreas](Natives-(Settings)#Streamer_IsToggleItemInvAreas)
+* [Streamer_ToggleItemCallbacks](Natives-(Settings)#Streamer_ToggleItemCallbacks)
+* [Streamer_IsToggleItemCallbacks](Natives-(Settings)#Streamer_IsToggleItemCallbacks)
 * [Streamer_ToggleErrorCallback](Natives-(Settings)#Streamer_ToggleErrorCallback)
 * [Streamer_IsToggleErrorCallback](Natives-(Settings)#Streamer_IsToggleErrorCallback)
 
@@ -62,6 +64,9 @@
 * [Streamer_CountVisibleItems](Natives-(Miscellaneous)#Streamer_CountVisibleItems)
 * [Streamer_DestroyAllItems](Natives-(Miscellaneous)#Streamer_DestroyAllItems)
 * [Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)
+* [Streamer_GetNearbyItems](Natives-(Miscellaneous)#Streamer_GetNearbyItems)
+* [Streamer_GetItemOffset](Natives-(Miscellaneous)#Streamer_GetItemOffset)
+* [Streamer_SetItemOffset](Natives-(Miscellaneous)#Streamer_SetItemOffset)
 
 ## [Objects](Natives-(Objects))
 
@@ -86,6 +91,7 @@
 * IsDynamicObjectMaterialTextUsed
 * GetDynamicObjectMaterialText
 * SetDynamicObjectMaterialText
+* GetPlayerCameraTargetDynObject
 
 ## [Pickups](Natives-(Pickups))
 
@@ -152,6 +158,28 @@
 * AttachDynamicAreaToObject
 * AttachDynamicAreaToPlayer
 * AttachDynamicAreaToVehicle
+* ToggleDynAreaSpectateMode
+* IsToggleDynAreaSpectateMode
+
+## [Extended](Natives-(Actors))
+* CreateDynamicActor
+* DestroyDynamicActor
+* IsValidDynamicActor
+* ApplyDynamicActorAnimation
+* ClearDynamicActorAnimations
+* GetPlayerTargetDynamicActor
+* SetDynamicActorFacingAngle
+* SetDynamicActorHealth
+* SetDynamicActorInvulnerable
+* SetDynamicActorPos
+* SetDynamicActorVirtualWorld
+* GetDynamicActorFacingAngle
+* GetDynamicActorHealth
+* GetDynamicActorPos
+* GetDynamicActorVirtualWorld
+* IsDynamicActorInvulnerable
+* IsDynamicActorStreamedIn
+* GetPlayerCameraTargetDynActor
 
 ## [Extended](Natives-(Extended))
 
@@ -167,9 +195,10 @@
 * CreateDynamicRectangleEx
 * CreateDynamicCuboidEx
 * CreateDynamicPolygonEx
+* CreateDynamicActorEx
 
 ## Notes
 * The `priority` parameter can be any number. It is set to `0` by default. Items with higher priorities will always be streamed before items with lower priorities.
 * It is not recommended to use a high streaming distance for every item. This can drastically impact performance because it leads to more items being checked on each update. If an item's streaming distance exceeds that of the cell distance (`600.0` by default), it also does not benefit from spatial indexing, which can lead to even worse performance. Only set high streaming distances for items which need to be visible from very far away (global map icons, for example).
-* Specifying a negative streaming distance (setting `streamdistance` to `-1.0`) will make an item _static_. All distance checks are omitted on static items, meaning they will always be visible, and they will therefore take priority over non-static items. See [Streamer_ToggleStaticItem](Natives-(Miscellaneous)#Streamer_ToggleStaticItem) for easily toggling this setting on existing items.
+* Specifying a negative streaming distance (setting `streamdistance` to `-1.0`) will make an item _static_. All distance checks are omitted on static items, meaning they will always be visible, and they will therefore take priority over non-static items. See [Streamer_ToggleItemStatic](Natives-(Miscellaneous)#Streamer_ToggleItemStatic) for easily toggling this setting on existing items.
 * Adding too many virtual worlds and interiors to items can lead to increased memory usage and decreased performance. Specifying `-1` (all virtual worlds and interiors) actually ensures the best performance, because it eliminates the need to do a lookup when that item is checked on each update. Note that this does not apply to players since only a finite amount can be added.
