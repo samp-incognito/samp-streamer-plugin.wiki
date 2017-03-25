@@ -212,7 +212,7 @@ Returns whether [`Streamer_ToggleItemStatic`](#Streamer_ToggleItemStatic) is tur
 
 ***
 
-#### <a name="Streamer_ToggleItemAntiAreas">Streamer_ToggleItemAntiAreas`(type, id, toggle)`</a>
+#### <a name="Streamer_ToggleItemInvAreas">Streamer_ToggleItemInvAreas`(type, id, toggle)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
@@ -224,14 +224,14 @@ Toggles whether the per-item area functionality (used via the `areaid` or `areas
 
 ***
 
-#### <a name="Streamer_IsToggleItemAntiAreas">Streamer_IsToggleItemAntiAreas`(type, id)`</a>
+#### <a name="Streamer_IsToggleItemInvAreas">Streamer_IsToggleItemInvAreas`(type, id)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
 >    * `id`: The item ID.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemAntiAreas`](#Streamer_ToggleItemAntiAreas) is turned on.
+Returns whether [`Streamer_ToggleItemInvAreas`](#Streamer_ToggleItemInvAreas) is turned on.
 
 ***
 
