@@ -102,7 +102,7 @@ Issues an update for the player.
 
 ***
 
-#### <a name="Streamer_UpdateEx">Streamer_UpdateEx`(playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1, compensatedtime = -1)`</a>
+#### <a name="Streamer_UpdateEx">Streamer_UpdateEx`(playerid, Float:x, Float:y, Float:z, worldid = -1, interiorid = -1, type = -1, compensatedtime = -1, freezeplayer = 1)`</a>
 >* **Parameters:**
 >    * `playerid`: The player ID.
 >    * `x`: The game world X coordinate.
