@@ -65,9 +65,9 @@ Gets the current chunk tick rate for the specified type and player.
 
 Sets the current chunk tick rate for the specified type and player.
 * Defaults:
-    * Objects: 1
-    * Map Icons: 1
-    * 3D Text Labels: 1
+    * Objects: `1`
+    * Map Icons: `1`
+    * 3D Text Labels: `1`
 * This controls the frequency of all items streamed in chunks (objects, map icons, and 3D text labels).
 
 ***
@@ -91,9 +91,9 @@ Gets the current chunk size for the specified item type and player.
 
 Sets the current chunk size for the specified type.
 * Defaults:
-    * Objects: 100
-    * Map Icons: 100
-    * 3D Text Labels: 100
+    * Objects: `100`
+    * Map Icons: `100`
+    * 3D Text Labels: `100`
 * This controls how many items are processed on each chunk tick for all items streamed in chunks (objects, map icons, and 3D text labels).
 
 ***
@@ -141,10 +141,10 @@ Gets the current visible item amount (number of items that can be streamed) for 
 
 Sets the current visible item amount (number of items that can be streamed) for the specified type and player.
 * Defaults:
-    * Objects: 500
-    * Pickups: 4096
-    * Map Icons: 100
-    * 3D Text Labels: 1024
+    * Objects: `500`
+    * Pickups: `4096`
+    * Map Icons: `100`
+    * 3D Text Labels: `1024`
 * This native cannot be used with checkpoints, race checkpoints, or areas.
 
 ***
@@ -215,7 +215,7 @@ Gets the current cell distance.
 >    * `0` on failure, `1` on success.
 
 Sets the current cell distance.
-* Default: 600.0.
+* Default: `600.0`.
 * This value is used to determine whether or not an item needs to be put in a cell for spatial indexing purposes. If an item's streaming distance (or, in the case of areas, an item's size) exceeds that of the cell distance, it will be streamed from any point on the map.
 * For example, if a map icon's streaming distance is set to 100.0, it will only be visible if the player is in the same cell as the map icon or in an adjacent cell (assuming the default cell distance of 600.0 has not been changed). However, if the map icon's streaming distance is set to 1000.0, it will be visible no matter where the player is.
 * In most cases, this value should not be changed. A reason to increase the cell distance would be if there are large numbers of items with streaming distances that exceed 600.0, but the scripter still desires to keep them within cells to benefit from spatial indexing.
@@ -241,7 +241,7 @@ Gets the current cell size.
 >    * `0` on failure, `1` on success.
 
 Sets the current cell size.
-* Default: 300.0
+* Default: `300.0`.
 * This value determines the size of each cell in the grid.
 * In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed. See the documentation for [`Streamer_SetCellDistance`](#Streamer_SetCellDistance).
 * A good cell size is approximately half of the cell distance.
