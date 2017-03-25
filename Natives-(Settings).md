@@ -51,7 +51,7 @@ Sets the current tick rate for the specified player.
 >* **Returns:**
 >    * The chunk tick rate.
 
-Gets the current chunk tick rate for the specified type and player.
+Gets the current chunk tick rate for the specified item type and player.
 
 ***
 
@@ -63,7 +63,7 @@ Gets the current chunk tick rate for the specified type and player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current chunk tick rate for the specified type and player.
+Sets the current chunk tick rate for the specified item type and player.
 * Defaults:
     * Objects: `1`
     * Map Icons: `1`
@@ -89,7 +89,7 @@ Gets the current chunk size for the specified item type and player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current chunk size for the specified type.
+Sets the current chunk size for the specified item type.
 * Defaults:
     * Objects: `100`
     * Map Icons: `100`
@@ -104,7 +104,7 @@ Sets the current chunk size for the specified type.
 >* **Returns:**
 >    * The maximum item amount.
 
-Gets the current maximum item amount (number of items that can be created with the plugin natives) for specified type.
+Gets the current maximum item amount (number of items that can be created with the plugin natives) for specified item type.
 
 ***
 
@@ -115,7 +115,7 @@ Gets the current maximum item amount (number of items that can be created with t
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current maximum item amount (number of items that can be created with the plugin natives) for the specified type.
+Sets the current maximum item amount (number of items that can be created with the plugin natives) for the specified item type.
 * By default, there is no imposed limit (-1).
 
 ***
@@ -127,7 +127,7 @@ Sets the current maximum item amount (number of items that can be created with t
 >* **Returns:**
 >    * The visible item amount.
 
-Gets the current visible item amount (number of items that can be streamed) for the specified type and player.
+Gets the current visible item amount (number of items that can be streamed) for the specified item type and player.
 
 ***
 
@@ -139,7 +139,7 @@ Gets the current visible item amount (number of items that can be streamed) for 
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current visible item amount (number of items that can be streamed) for the specified type and player.
+Sets the current visible item amount (number of items that can be streamed) for the specified item type and player.
 * Defaults:
     * Objects: `500`
     * Pickups: `4096`
@@ -157,7 +157,7 @@ Sets the current visible item amount (number of items that can be streamed) for 
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Gets the current streaming radius multiplier for the specified type and player.
+Gets the current streaming radius multiplier for the specified item type and player.
 
 ***
 
@@ -169,7 +169,7 @@ Gets the current streaming radius multiplier for the specified type and player.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current streaming radius multiplier for the specified type and player.
+Sets the current streaming radius multiplier for the specified item type and player.
 * By default, the streaming radius multiplier is 1.0 for all players.
 * For example, a radius multiplier of 0.5 will reduce the streaming radius of all items of the type specified by half. This will require the player to be twice as close as normal before the item will begin to stream.
 
