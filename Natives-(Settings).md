@@ -6,7 +6,7 @@
 >* **Returns:**
 >    * The tick rate.
 
-Gets the current tick rate.
+Gets the current global tick rate.
 
 ***
 
@@ -16,9 +16,85 @@ Gets the current tick rate.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets the current tick rate.
+Sets the current global tick rate.
 * Default: 50.
-* The tick rate does not represent any specific measurement of time and varies depending on the server's processing power. If items stream too slowly, lower the tick rate; if CPU usage gets too high, raise the tick rate.
+* This controls the frequency of moving and attached item updates, pickup and actor streaming, and callback execution.
+
+***
+
+#### <a name="Streamer_GetPlayerTickRate">Streamer_GetPlayerTickRate`(playerid)`</a>
+>* **Parameters:**
+>    * None.
+>* **Returns:**
+>    * The tick rate.
+
+Gets the current tick rate for the specified player.
+
+***
+
+#### <a name="Streamer_SetPlayerTickRate">Streamer_SetPlayerTickRate`(playerid, rate)`</a>
+>* **Parameters:**
+>    * `rate`: The tick rate.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets the current tick rate for the specified player.
+* Default: 50.
+* This controls the frequency of all item updates.
+
+***
+
+#### <a name="Streamer_GetChunkTickRate">Streamer_GetChunkTickRate`(type, playerid = -1)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `playerid`: The player ID.
+>* **Returns:**
+>    * The chunk tick rate.
+
+Gets the current chunk tick rate for the specified type and player.
+
+***
+
+#### <a name="Streamer_SetChunkTickRate">Streamer_SetChunkTickRate`(type, rate, playerid = -1)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `rate`: The chunk tick rate.
+>    * `playerid`: The player ID.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets the current chunk tick rate for the specified type and player.
+* Defaults:
+    * Objects: 1
+    * Map Icons: 1
+    * 3D Text Labels: 1
+* This controls the frequency of all items streamed in chunks (objects, map icons, and 3D text labels).
+
+***
+
+#### <a name="Streamer_GetChunkSize">Streamer_GetChunkSize`(type)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>* **Returns:**
+>    * The chunk size.
+
+Gets the current chunk size for the specified item type and player.
+
+***
+
+#### <a name="Streamer_SetChunkSize">Streamer_SetChunkSize`(type, size)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `size`: The chunk size.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets the current chunk size for the specified type.
+* Defaults:
+    * Objects: 100
+    * Map Icons: 100
+    * 3D Text Labels: 100
+* This controls how many items are processed on each chunk tick for all items streamed in chunks (objects, map icons, and 3D text labels).
 
 ***
 
