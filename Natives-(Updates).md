@@ -112,10 +112,11 @@ Issues an update for the player.
 >    * `interiorid`: The interior ID.
 >    * `type`: The [item type](Definitions#item-types).
 >    * `compensatedtime`: The compensated time in milliseconds (see below).
+>    * `freezeplayer`: `0` to turn off, `1` to turn on (see below).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
 Issues an update for the player at a specific position.
 * This can be used to preload items before setting the player's position or to stream items under `OnPlayerRequestClass`.
 * Optionally, a virtual world, interior, and item type may be specified.
-* If `compensatedtime` is set to a positive number, it can be used to specify how long, in milliseconds, future automatic updates will be paused for the player. During this time, the player's controls will be disabled, and the player's position will also be set to the new coordinates.
+* If `compensatedtime` is set to a positive number, it can be used to specify how long, in milliseconds, future automatic updates will be paused for the player. During this time, the player's controls will be disabled (assuming `freezeplayer` is set to `1`), and the player's position will also be set to the new coordinates.
