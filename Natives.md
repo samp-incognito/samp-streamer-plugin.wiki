@@ -161,7 +161,7 @@
 * ToggleDynAreaSpectateMode
 * IsToggleDynAreaSpectateMode
 
-## [Extended](Natives-(Actors))
+## [Actors](Natives-(Actors))
 * CreateDynamicActor
 * DestroyDynamicActor
 * IsValidDynamicActor
