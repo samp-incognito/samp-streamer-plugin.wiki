@@ -7,10 +7,10 @@
  * The draw distance (`drawdistance`) is a parameter used by the game that determines how close the player needs to be to the object before it is rendered on the player's screen.
 * **DestroyDynamicObject**`(objectid)`
 * **IsValidDynamicObject**`(objectid)`
-* **SetDynamicObjectPos**`(objectid, Float:x, Float:y, Float:z)`
 * **GetDynamicObjectPos**`(objectid, &Float:x, &Float:y, &Float:z)`
-* **SetDynamicObjectRot**`(objectid, Float:rx, Float:ry, Float:rz)`
+* **SetDynamicObjectPos**`(objectid, Float:x, Float:y, Float:z)`
 * **GetDynamicObjectRot**`(objectid, &Float:rx, &Float:ry, &Float:rz)`
+* **SetDynamicObjectRot**`(objectid, Float:rx, Float:ry, Float:rz)`
 * **MoveDynamicObject**`(objectid, Float:x, Float:y, Float:z, Float:speed, Float:rx = -1000.0, Float:ry = -1000.0, Float:rz = -1000.0)`
 * **StopDynamicObject**`(objectid)`
 * **IsDynamicObjectMoving**`(objectid)`
