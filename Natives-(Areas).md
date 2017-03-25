@@ -35,6 +35,7 @@
 * **ToggleDynAreaSpectateMode**`(areaid, toggle)`
   * This toggles whether an area will still be triggered when players are in spectate mode. By default, it is turned on for each area.
 * **IsToggleDynAreaSpectateMode**`(areaid)`
+  * This returns whether `ToggleDynAreaSpectateMode` is turned on for an area.
 
 ## Notes
 * The `recheck` parameter allows an area check to occur without issuing a full update for the player.
