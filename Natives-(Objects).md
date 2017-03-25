@@ -28,3 +28,4 @@
 * **IsDynamicObjectMaterialTextUsed**`(objectid, materialindex)`
 * **GetDynamicObjectMaterialText**`(objectid, materialindex, text[], &materialsize, fontface[], &fontsize, &bold, &fontcolor, &backcolor, &textalignment, maxtext = sizeof text, maxfontface = sizeof fontface)`
 * **SetDynamicObjectMaterialText**`(objectid, materialindex, const text[], materialsize = OBJECT_MATERIAL_SIZE_256x128, const fontface[] = "Arial", fontsize = 24, bold = 1, fontcolor = 0xFFFFFFFF, backcolor = 0, textalignment = 0)`
+* **GetPlayerCameraTargetDynObject**`(playerid)`
