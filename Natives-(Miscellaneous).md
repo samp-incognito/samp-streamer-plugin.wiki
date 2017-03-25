@@ -25,7 +25,7 @@ Gets the distance from a game world point to an item.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Toggles an item for the specified player and item type.
+Toggles an item for the specified player and item.
 
 ***
 
@@ -37,7 +37,7 @@ Toggles an item for the specified player and item type.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for the specified player and item type.
+Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for the specified player and item.
 
 ***
 
