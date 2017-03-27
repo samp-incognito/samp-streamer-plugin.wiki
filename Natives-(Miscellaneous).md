@@ -148,11 +148,26 @@ Counts all created items of the specified item type.
 >    * `type`: The [item type](Definitions#item-types).
 >    * `items`: The stored items.
 >    * `maxitems`: The size of the stored items (size of `items` by default).
->    * `range`: The maximum distance from the origin point to search for items (`300.0` by default).
+>    * `range`: The maximum distance from the given position to search for items (`300.0` by default).
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Searches for items around a specific position and stores the result.
+Searches for items around a specific position, sorts them by distance, and stores the result.
+
+***
+
+#### <a name="Streamer_GetAllVisibleItems">Streamer_GetAllVisibleItems`(playerid, type, items[], maxitems = sizeof items)`</a>
+>* **Parameters:**
+>    * `playerid`: The player ID.
+>    * `type`: The [item type](Definitions#item-types).
+>    * `items`: The stored items.
+>    * `maxitems`: The size of the stored items (size of `items` by default).
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Obtains all items currently visible to the player, sorts them by distance, and stores the result.
+* To get the currently visible checkpoint or race checkpoint, use [`GetPlayerVisibleDynamicCP`](Natives-(Checkpoints)) or [`GetPlayerVisibleDynamicRaceCP`](Natives-(Race-Checkpoints)).
+* To get the areas the player is currently in, use [`GetPlayerDynamicAreas`](Natives-(Areas)).
 
 ***
 
