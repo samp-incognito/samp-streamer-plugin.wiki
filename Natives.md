@@ -69,6 +69,7 @@
 * [Streamer_DestroyAllItems](Natives-(Miscellaneous)#Streamer_DestroyAllItems)
 * [Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)
 * [Streamer_GetNearbyItems](Natives-(Miscellaneous)#Streamer_GetNearbyItems)
+* [Streamer_GetAllVisibleItems](Natives-(Miscellaneous)#Streamer_GetAllVisibleItems)
 * [Streamer_GetItemOffset](Natives-(Miscellaneous)#Streamer_GetItemOffset)
 * [Streamer_SetItemOffset](Natives-(Miscellaneous)#Streamer_SetItemOffset)
 
