@@ -12,6 +12,7 @@
 * **OnPlayerLeaveDynamicRaceCP**`(playerid, checkpointid)`
 * **OnPlayerEnterDynamicArea**`(playerid, areaid)`
 * **OnPlayerLeaveDynamicArea**`(playerid, areaid)`
+* **OnPlayerGiveDamageDynamicActor**`(playerid, actorid, Float:amount, weaponid, bodypart)`
 * **OnDynamicActorStreamIn**`(actorid, forplayerid)`
 * **OnDynamicActorStreamOut**`(actorid, forplayerid)`
 * **Streamer_OnItemStreamIn**`(type, id)`
