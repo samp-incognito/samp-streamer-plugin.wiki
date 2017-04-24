@@ -69,6 +69,7 @@ Sets the current chunk tick rate for the specified item type and player.
     * Map Icons: `1`
     * 3D Text Labels: `1`
 * This controls the frequency of all items streamed in chunks (objects, map icons, and 3D text labels).
+* Use [Streamer_SetChunkSize](Natives-(Settings)#Streamer_SetChunkSize) to set the chunk size.
 
 ***
 
@@ -95,6 +96,7 @@ Sets the current chunk size for the specified item type.
     * Map Icons: `100`
     * 3D Text Labels: `100`
 * This controls how many items are processed on each chunk tick for all items streamed in chunks (objects, map icons, and 3D text labels).
+* Use [Streamer_SetChunkTickRate](Natives-(Settings)#Streamer_SetChunkTickRate) to set the chunk tick rate.
 
 ***
 
