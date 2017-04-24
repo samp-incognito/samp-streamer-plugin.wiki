@@ -26,12 +26,9 @@
 * **GetDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2, areas[], maxareas = sizeof areas)`
 * **GetNumberDynamicAreasForLine**`(Float:x1, Float:y1, Float:z1, Float:x2, Float:y2, Float:z2)`
 * **AttachDynamicAreaToObject**`(areaid, objectid, type = STREAMER_OBJECT_TYPE_DYNAMIC, playerid = INVALID_PLAYER_ID, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
-  * Only circles and spheres may be attached to objects.
   * The [object types](Definitions#object-types) are defined in `streamer.inc`.
 * **AttachDynamicAreaToPlayer**`(areaid, playerid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
-  * Only circles and spheres may be attached to players.
 * **AttachDynamicAreaToVehicle**`(areaid, vehicleid, Float:offsetx = 0.0, Float:offsety = 0.0, Float:offsetz = 0.0)`
-  * Only circles and spheres may be attached to vehicles.
 * **ToggleDynAreaSpectateMode**`(areaid, toggle)`
   * This toggles whether an area will still be triggered when players are in spectate mode. By default, it is turned on for each area.
 * **IsToggleDynAreaSpectateMode**`(areaid)`
@@ -40,3 +37,4 @@
 ## Notes
 * The `recheck` parameter allows an area check to occur without issuing a full update for the player.
 * `GetDynamicPolygonPoints`, `GetPlayerDynamicAreas`, and `GetDynamicAreasForPoint` all return the size of the array.
+* The coordinates specified for rectangles, cuboids, and polygons (as well as minimum/maximum Z coordinates for cylinders and polygons) will function as offsets when attached.
