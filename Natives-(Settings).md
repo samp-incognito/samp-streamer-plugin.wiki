@@ -18,7 +18,7 @@ Gets the current global tick rate.
 
 Sets the current global tick rate.
 * Default: 50.
-* This controls the frequency of moving and attached item updates, pickup and actor streaming, and callback execution.
+* This controls the frequency of pickup and actor streaming and callback execution.
 
 ***
 
