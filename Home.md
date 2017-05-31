@@ -1,4 +1,4 @@
-> Language: **English**, [Russian](Главная)
+> Language: **English**, [Russian](Главная).
 
 ## Reference
 * [Natives](Natives)
@@ -13,12 +13,12 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 * Create a directory called `plugins` inside of the server directory if one does not already exist.
 * Place the plugin file (`streamer.dll` or `streamer.so`) inside of the directory that was just created.
 * Add the following line to `server.cfg` so that the plugin will load the next time the server starts:
- * `plugins streamer.dll` (Windows)
- * `plugins streamer.so` (Linux)
+  * `plugins streamer.dll` (Windows)
+  * `plugins streamer.so` (Linux)
 * On Windows, add `streamer.inc` to the `pawno\include` folder.
 * Add the following line to any of the scripts the server is running:
- * `#include <streamer>`
-* Note that the Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+  * `#include <streamer>`
+> Note that the Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 ## Compilation
 #### Windows
