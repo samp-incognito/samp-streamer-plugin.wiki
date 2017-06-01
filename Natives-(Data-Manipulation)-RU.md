@@ -1,4 +1,4 @@
-[Home](Home) ▸ [Natives](Natives) ▸ **Data Manipulation**
+[Главная](Home-RU) ▸ [Функции](Natives-RU) ▸ **Операции с данными**
 
 #### <a name="Streamer_GetFloatData">Streamer_GetFloatData`(type, id, data, &Float:result)`</a>
 >* **Parameters:**
