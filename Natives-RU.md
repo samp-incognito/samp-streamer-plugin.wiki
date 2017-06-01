@@ -36,7 +36,7 @@
 * [Streamer_Update](Natives-(Updates)-RU#Streamer_Update)
 * [Streamer_UpdateEx](Natives-(Updates)-RU#Streamer_UpdateEx)
 
-## [Действия с данными](Natives-(Data-Manipulation)-RU)
+## [Операции с данными](Natives-(Data-Manipulation)-RU)
 
 * [Streamer_GetFloatData](Natives-(Data-Manipulation)-RU#Streamer_GetFloatData)
 * [Streamer_SetFloatData](Natives-(Data-Manipulation)-RU#Streamer_SetFloatData)
