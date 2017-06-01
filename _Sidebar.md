@@ -1,4 +1,4 @@
-* [Home](Home)
+* [Home](Home) [[RU](Home-RU)]
 * [Natives](Natives)
   * [Settings](Natives-(Settings))
   * [Updates](Natives-(Updates))
