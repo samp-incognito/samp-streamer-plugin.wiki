@@ -1,11 +1,11 @@
 > Language: [English](Home), **Russian**.
 
 ## Содержание
-* [Функции](Функции)
-* [Авто вызываемые функции](Авто-вызываемые-функции)
-* [Определения](Определения)
+* [Функции](Definitions-RU)
+* [Авто вызываемые функции](Callbacks-RU)
+* [Определения](Definitions-RU)
 * [Enumerator](Enumerator-RU)
-* [Теги](Теги)
+* [Теги](Tags-RU)
 
 Больше информации можно найти в [теме на форуме SA-MP](http://forum.sa-mp.com/showthread.php?t=102865).
 
