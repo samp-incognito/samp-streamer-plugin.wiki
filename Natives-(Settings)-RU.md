@@ -220,8 +220,8 @@
 
 #### <a name="Streamer_ToggleItemAntiAreas">Streamer_ToggleItemAntiAreas`(type, id, toggle)`</a>
 >* **Параметры:**
->    * `type`: The [item type](Definitions#item-types).
->    * `id`: The item ID.
+>    * `type`: [Тип элемента](Определения#Типы-элементов).
+>    * `id`: ID элемента.
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Возвращаемые значения:**
 >    * `0` on failure, `1` on success.
@@ -233,7 +233,7 @@ Toggles whether the per-item area functionality (used via the `areaid` or `areas
 #### <a name="Streamer_IsToggleItemAntiAreas">Streamer_IsToggleItemAntiAreas`(type, id)`</a>
 >* **Параметры:**
 >    * `type`: The [item type](Определения#Типы-элементов).
->    * `id`: The item ID.
+>    * `id`: ID элемента.
 >* **Возвращаемые значения:**
 >    * `0` или `1`.
 
@@ -243,7 +243,7 @@ Returns whether [`Streamer_ToggleItemAntiAreas`](#Streamer_ToggleItemAntiAreas) 
 
 #### <a name="Streamer_IsToggleErrorCallback">Streamer_IsToggleErrorCallback`()`</a>
 >* **Параметры:**
->    * None.
+>    * Нет.
 >* **Возвращаемые значения:**
 >    * `0` или `1`.
 
