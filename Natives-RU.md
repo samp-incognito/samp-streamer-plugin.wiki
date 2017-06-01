@@ -1,4 +1,4 @@
-[Главная](Главная) ▸ **Функции**
+[Главная](Home-RU) ▸ **Функции**
 
 ## [Настройки](Natives-(Settings)-RU)
 
@@ -154,24 +154,24 @@
 * [AttachDynamicAreaToVehicle](Natives-(Areas)-RU#AttachDynamicAreaToVehicle)
 
 ## [Актёры](Natives-(Actors)-RU)
-* CreateDynamicActor
-* DestroyDynamicActor
-* IsValidDynamicActor
-* IsDynamicActorStreamedIn
-* GetDynamicActorVirtualWorld
-* SetDynamicActorVirtualWorld
-* ApplyDynamicActorAnimation
-* ClearDynamicActorAnimations
-* GetDynamicActorFacingAngle
-* SetDynamicActorFacingAngle
-* GetDynamicActorPos
-* SetDynamicActorPos
-* GetDynamicActorHealth
-* SetDynamicActorHealth
-* SetDynamicActorInvulnerable
-* IsDynamicActorInvulnerable
-* GetPlayerTargetDynamicActor
-* GetPlayerCameraTargetDynActor
+* [CreateDynamicActor](Natives-(Actors)-RU#CreateDynamicActor)
+* [DestroyDynamicActor](Natives-(Actors)-RU#DestroyDynamicActor)
+* [IsValidDynamicActor](Natives-(Actors)-RU#IsValidDynamicActor)
+* [IsDynamicActorStreamedIn](Natives-(Actors)-RU#IsDynamicActorStreamedIn)
+* [GetDynamicActorVirtualWorld](Natives-(Actors)-RU#GetDynamicActorVirtualWorld)
+* [SetDynamicActorVirtualWorld](Natives-(Actors)-RU#SetDynamicActorVirtualWorld)
+* [ApplyDynamicActorAnimation](Natives-(Actors)-RU#ApplyDynamicActorAnimation)
+* [ClearDynamicActorAnimations](Natives-(Actors)-RU#ClearDynamicActorAnimations)
+* [GetDynamicActorFacingAngle](Natives-(Actors)-RU#GetDynamicActorFacingAngle)
+* [SetDynamicActorFacingAngle](Natives-(Actors)-RU#SetDynamicActorFacingAngle)
+* [GetDynamicActorPos](Natives-(Actors)-RU#GetDynamicActorPos)
+* [SetDynamicActorPos](Natives-(Actors)-RU#SetDynamicActorPos)
+* [GetDynamicActorHealth](Natives-(Actors)-RU#GetDynamicActorHealth)
+* [SetDynamicActorHealth](Natives-(Actors)-RU#SetDynamicActorHealth)
+* [SetDynamicActorInvulnerable](Natives-(Actors)-RU#SetDynamicActorInvulnerable)
+* [IsDynamicActorInvulnerable](Natives-(Actors)-RU#IsDynamicActorInvulnerable)
+* [GetPlayerTargetDynamicActor](Natives-(Actors)-RU#GetPlayerTargetDynamicActor)
+* [GetPlayerCameraTargetDynActor](Natives-(Actors)-RU#GetPlayerCameraTargetDynActor)
 
 ## [Расширенные](Natives-(Extended)-RU)
 
