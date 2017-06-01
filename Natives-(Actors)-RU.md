@@ -1,6 +1,6 @@
 [Главная](Главная) ▸ [Функции](Функции) ▸ **Актёры**
 
-> Для получения более подробной информации посетите [SA-MP вики](http://wiki.sa-mp.com/wiki/Category:Scripting_Functions). Многие из данных функций были взяты оттуда.
+> Для получения более подробной информации посетите официальную [SA-MP вики](http://wiki.sa-mp.com/wiki/Category:Scripting_Functions). Многие из данных функций схожи со стандартными.
 
 * **CreateDynamicActor**`(modelid, Float:x, Float:y, Float:z, Float:r, invulnerable = 1, Float:health = 100.0, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_ACTOR_SD, areaid = STREAMER_TAG_AREA -1, priority = 0)`
 * **DestroyDynamicActor**`(actorid)`
