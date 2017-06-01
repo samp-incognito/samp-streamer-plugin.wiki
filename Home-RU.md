@@ -1,7 +1,7 @@
 > Language: [English](Home), **Russian**.
 
 ## Содержание
-* [Функции](Definitions-RU)
+* [Функции](Natives-RU)
 * [Авто вызываемые функции](Callbacks-RU)
 * [Определения](Definitions-RU)
 * [Enumerator](Enumerator-RU)
