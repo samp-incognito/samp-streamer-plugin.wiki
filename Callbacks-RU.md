@@ -1,4 +1,4 @@
-[Главная](Главная) ▸ **Авто-вызываемые функции**
+[Главная](Home-RU) ▸ **Авто-вызываемые функции**
 
 * **OnDynamicObjectMoved**`(objectid)`
 * **OnPlayerEditDynamicObject**`(playerid, objectid, response, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz)`
