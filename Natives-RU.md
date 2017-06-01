@@ -65,128 +65,133 @@
 
 ## [Объекты](Natives-(Objects)-RU)
 
-* [CreateDynamicObject](Natives-(Objects)-RU#CreateDynamicObject)
-* [DestroyDynamicObject](Natives-(Objects)-RU#DestroyDynamicObject)
-* [IsValidDynamicObject](Natives-(Objects)-RU#IsValidDynamicObject)
-* [SetDynamicObjectPos](Natives-(Objects)-RU#SetDynamicObjectPos)
-* [GetDynamicObjectPos](Natives-(Objects)-RU#GetDynamicObjectPos)
-* [SetDynamicObjectRot](Natives-(Objects)-RU#SetDynamicObjectRot)
-* [GetDynamicObjectRot](Natives-(Objects)-RU#GetDynamicObjectRot)
-* [MoveDynamicObject](Natives-(Objects)-RU#MoveDynamicObject)
-* [StopDynamicObject](Natives-(Objects)-RU#StopDynamicObject)
-* [IsDynamicObjectMoving](Natives-(Objects)-RU#IsDynamicObjectMoving)
-* [AttachCameraToDynamicObject](Natives-(Objects)-RU#AttachCameraToDynamicObject)
-* [AttachDynamicObjectToObject](Natives-(Objects)-RU#AttachDynamicObjectToObject)
-* [AttachDynamicObjectToPlayer](Natives-(Objects)-RU#AttachDynamicObjectToPlayer)
-* [AttachDynamicObjectToVehicle](Natives-(Objects)-RU#AttachDynamicObjectToVehicle)
-* [EditDynamicObject](Natives-(Objects)-RU#EditDynamicObject)
-* [IsDynamicObjectMaterialUsed](Natives-(Objects)-RU#IsDynamicObjectMaterialUsed)
-* [GetDynamicObjectMaterial](Natives-(Objects)-RU#GetDynamicObjectMaterial)
-* [SetDynamicObjectMaterial](Natives-(Objects)-RU#SetDynamicObjectMaterial)
-* [IsDynamicObjectMaterialTextUsed](Natives-(Objects)-RU#IsDynamicObjectMaterialTextUsed)
-* [GetDynamicObjectMaterialText](Natives-(Objects)-RU#GetDynamicObjectMaterialText)
-* [SetDynamicObjectMaterialText](Natives-(Objects)-RU#SetDynamicObjectMaterialText)
+* CreateDynamicObject
+* DestroyDynamicObject
+* IsValidDynamicObject
+* GetDynamicObjectPos
+* SetDynamicObjectPos
+* GetDynamicObjectRot
+* SetDynamicObjectRot
+* MoveDynamicObject
+* StopDynamicObject
+* IsDynamicObjectMoving
+* AttachCameraToDynamicObject
+* AttachDynamicObjectToObject
+* AttachDynamicObjectToPlayer
+* AttachDynamicObjectToVehicle
+* EditDynamicObject
+* IsDynamicObjectMaterialUsed
+* GetDynamicObjectMaterial
+* SetDynamicObjectMaterial
+* IsDynamicObjectMaterialTextUsed
+* GetDynamicObjectMaterialText
+* SetDynamicObjectMaterialText
+* GetPlayerCameraTargetDynObject
 
 ## [Пикапы](Natives-(Pickups)-RU)
 
-* [CreateDynamicPickup](Natives-(Pickups)-RU#CreateDynamicPickup)
-* [DestroyDynamicPickup](Natives-(Pickups)-RU#DestroyDynamicPickup)
-* [IsValidDynamicPickup](Natives-(Pickups)-RU#IsValidDynamicPickup)
+* CreateDynamicPickup
+* DestroyDynamicPickup
+* IsValidDynamicPickup
 
 ## [Чекпоинты](Natives-(Checkpoints)-RU)
 
-* [CreateDynamicCP](Natives-(Checkpoints)-RU#CreateDynamicCP)
-* [DestroyDynamicCP](Natives-(Checkpoints)-RU#DestroyDynamicCP)
-* [IsValidDynamicCP](Natives-(Checkpoints)-RU#IsValidDynamicCP)
-* [IsPlayerInDynamicCP](Natives-(Checkpoints)-RU#IsPlayerInDynamicCP)
-* [GetPlayerVisibleDynamicCP](Natives-(Checkpoints)-RU#GetPlayerVisibleDynamicCP)
+* CreateDynamicCP
+* DestroyDynamicCP
+* IsValidDynamicCP
+* IsPlayerInDynamicCP
+* GetPlayerVisibleDynamicCP
 
 ## [Гоночные чекпоинты](Natives-(Race-Checkpoints)-RU)
 
-* [CreateDynamicRaceCP](Natives-(Race-Checkpoints)-RU#CreateDynamicRaceCP)
-* [DestroyDynamicRaceCP](Natives-(Race-Checkpoints)-RU#DestroyDynamicRaceCP)
-* [IsValidDynamicRaceCP](Natives-(Race-Checkpoints)-RU#IsValidDynamicRaceCP)
-* [IsPlayerInDynamicRaceCP](Natives-(Race-Checkpoints)-RU#IsPlayerInDynamicRaceCP)
-* [GetPlayerVisibleDynamicRaceCP](Natives-(Race-Checkpoints)-RU#GetPlayerVisibleDynamicRaceCP)
+* CreateDynamicRaceCP
+* DestroyDynamicRaceCP
+* IsValidDynamicRaceCP
+* IsPlayerInDynamicRaceCP
+* GetPlayerVisibleDynamicRaceCP
 
 ## [Иконки на карте](Natives-(Map-Icons)-RU)
 
-* [CreateDynamicMapIcon](Natives-(Map-Icons)-RU#CreateDynamicMapIcon)
-* [DestroyDynamicMapIcon](Natives-(Map-Icons)-RU#DestroyDynamicMapIcon)
-* [IsValidDynamicMapIcon](Natives-(Map-Icons)-RU#IsValidDynamicMapIcon)
+* CreateDynamicMapIcon
+* DestroyDynamicMapIcon
+* IsValidDynamicMapIcon
 
 ## [Текстовые 3D лейблы](Natives-(3D-Text-Labels)-RU)
 
-* [CreateDynamic3DTextLabel](Natives-(3D-Text-Labels)-RU#CreateDynamic3DTextLabel)
-* [DestroyDynamic3DTextLabel](Natives-(3D-Text-Labels)-RU#DestroyDynamic3DTextLabel)
-* [IsValidDynamic3DTextLabel](Natives-(3D-Text-Labels)-RU#IsValidDynamic3DTextLabel)
-* [GetDynamic3DTextLabelText](Natives-(3D-Text-Labels)-RU#GetDynamic3DTextLabelText)
-* [UpdateDynamic3DTextLabelText](Natives-(3D-Text-Labels)-RU#UpdateDynamic3DTextLabelText)
+* CreateDynamic3DTextLabel
+* DestroyDynamic3DTextLabel
+* IsValidDynamic3DTextLabel
+* GetDynamic3DTextLabelText
+* UpdateDynamic3DTextLabelText
 
 ## [Зоны](Natives-(Areas)-RU)
 
-* [CreateDynamicCircle](Natives-(Areas)-RU#CreateDynamicCircle)
-* [CreateDynamicCylinder](Natives-(Areas)-RU#CreateDynamicCylinder)
-* [CreateDynamicSphere](Natives-(Areas)-RU#CreateDynamicSphere)
-* [CreateDynamicRectangle](Natives-(Areas)-RU#CreateDynamicRectangle)
-* [CreateDynamicCuboid](Natives-(Areas)-RU#CreateDynamicCuboid)
-* [CreateDynamicPolygon](Natives-(Areas)-RU#CreateDynamicPolygon)
-* [DestroyDynamicArea](Natives-(Areas)-RU#DestroyDynamicArea)
-* [IsValidDynamicArea](Natives-(Areas)-RU#IsValidDynamicArea)
-* [GetDynamicPolygonPoints](Natives-(Areas)-RU#GetDynamicPolygonPoints)
-* [GetDynamicPolygonNumberPoints](Natives-(Areas)-RU#GetDynamicPolygonNumberPoints)
-* [IsPlayerInDynamicArea](Natives-(Areas)-RU#IsPlayerInDynamicArea)
-* [IsPlayerInAnyDynamicArea](Natives-(Areas)-RU#IsPlayerInAnyDynamicArea)
-* [IsAnyPlayerInDynamicArea](Natives-(Areas)-RU#IsAnyPlayerInDynamicArea)
-* [IsAnyPlayerInAnyDynamicArea](Natives-(Areas)-RU#IsAnyPlayerInAnyDynamicArea)
-* [GetPlayerDynamicAreas](Natives-(Areas)-RU#GetPlayerDynamicAreas)
-* [GetPlayerNumberDynamicAreas](Natives-(Areas)-RU#GetPlayerNumberDynamicAreas)
-* [IsPointInDynamicArea](Natives-(Areas)-RU#IsPointInDynamicArea)
-* [IsPointInAnyDynamicArea](Natives-(Areas)-RU#IsPointInAnyDynamicArea)
-* [IsLineInDynamicArea](Natives-(Areas)-RU#IsLineInDynamicArea)
-* [IsLineInAnyDynamicArea](Natives-(Areas)-RU#IsLineInAnyDynamicArea)
-* [GetDynamicAreasForPoint](Natives-(Areas)-RU#GetDynamicAreasForPoint)
-* [GetNumberDynamicAreasForPoint](Natives-(Areas)-RU#GetNumberDynamicAreasForPoint)
-* [GetDynamicAreasForLine](Natives-(Areas)-RU#GetDynamicAreasForLine)
-* [GetNumberDynamicAreasForLine](Natives-(Areas)-RU#GetNumberDynamicAreasForLine)
-* [AttachDynamicAreaToObject](Natives-(Areas)-RU#AttachDynamicAreaToObject)
-* [AttachDynamicAreaToPlayer](Natives-(Areas)-RU#AttachDynamicAreaToPlayer)
-* [AttachDynamicAreaToVehicle](Natives-(Areas)-RU#AttachDynamicAreaToVehicle)
+* CreateDynamicCircle
+* CreateDynamicCylinder
+* CreateDynamicSphere
+* CreateDynamicRectangle
+* CreateDynamicCuboid
+* CreateDynamicPolygon
+* DestroyDynamicArea
+* IsValidDynamicArea
+* GetDynamicPolygonPoints
+* GetDynamicPolygonNumberPoints
+* IsPlayerInDynamicArea
+* IsPlayerInAnyDynamicArea
+* IsAnyPlayerInDynamicArea
+* IsAnyPlayerInAnyDynamicArea
+* GetPlayerDynamicAreas
+* GetPlayerNumberDynamicAreas
+* IsPointInDynamicArea
+* IsPointInAnyDynamicArea
+* IsLineInDynamicArea
+* IsLineInAnyDynamicArea
+* GetDynamicAreasForPoint
+* GetNumberDynamicAreasForPoint
+* GetDynamicAreasForLine
+* GetNumberDynamicAreasForLine
+* AttachDynamicAreaToObject
+* AttachDynamicAreaToPlayer
+* AttachDynamicAreaToVehicle
+* ToggleDynAreaSpectateMode
+* IsToggleDynAreaSpectateMode
 
 ## [Актёры](Natives-(Actors)-RU)
-* [CreateDynamicActor](Natives-(Actors)-RU#CreateDynamicActor)
-* [DestroyDynamicActor](Natives-(Actors)-RU#DestroyDynamicActor)
-* [IsValidDynamicActor](Natives-(Actors)-RU#IsValidDynamicActor)
-* [IsDynamicActorStreamedIn](Natives-(Actors)-RU#IsDynamicActorStreamedIn)
-* [GetDynamicActorVirtualWorld](Natives-(Actors)-RU#GetDynamicActorVirtualWorld)
-* [SetDynamicActorVirtualWorld](Natives-(Actors)-RU#SetDynamicActorVirtualWorld)
-* [ApplyDynamicActorAnimation](Natives-(Actors)-RU#ApplyDynamicActorAnimation)
-* [ClearDynamicActorAnimations](Natives-(Actors)-RU#ClearDynamicActorAnimations)
-* [GetDynamicActorFacingAngle](Natives-(Actors)-RU#GetDynamicActorFacingAngle)
-* [SetDynamicActorFacingAngle](Natives-(Actors)-RU#SetDynamicActorFacingAngle)
-* [GetDynamicActorPos](Natives-(Actors)-RU#GetDynamicActorPos)
-* [SetDynamicActorPos](Natives-(Actors)-RU#SetDynamicActorPos)
-* [GetDynamicActorHealth](Natives-(Actors)-RU#GetDynamicActorHealth)
-* [SetDynamicActorHealth](Natives-(Actors)-RU#SetDynamicActorHealth)
-* [SetDynamicActorInvulnerable](Natives-(Actors)-RU#SetDynamicActorInvulnerable)
-* [IsDynamicActorInvulnerable](Natives-(Actors)-RU#IsDynamicActorInvulnerable)
-* [GetPlayerTargetDynamicActor](Natives-(Actors)-RU#GetPlayerTargetDynamicActor)
-* [GetPlayerCameraTargetDynActor](Natives-(Actors)-RU#GetPlayerCameraTargetDynActor)
+
+* CreateDynamicActor
+* DestroyDynamicActor
+* IsValidDynamicActor
+* IsDynamicActorStreamedIn
+* GetDynamicActorVirtualWorld
+* SetDynamicActorVirtualWorld
+* ApplyDynamicActorAnimation
+* ClearDynamicActorAnimations
+* GetDynamicActorFacingAngle
+* SetDynamicActorFacingAngle
+* GetDynamicActorPos
+* SetDynamicActorPos
+* GetDynamicActorHealth
+* SetDynamicActorHealth
+* SetDynamicActorInvulnerable
+* IsDynamicActorInvulnerable
+* GetPlayerTargetDynamicActor
+* GetPlayerCameraTargetDynActor
 
 ## [Расширенные](Natives-(Extended)-RU)
 
-* [CreateDynamicObjectEx](Natives-(Extended)-RU#CreateDynamicObjectEx)
-* [CreateDynamicPickupEx](Natives-(Extended)-RU#CreateDynamicPickupEx)
-* [CreateDynamicCPEx](Natives-(Extended)-RU#CreateDynamicCPEx)
-* [CreateDynamicRaceCPEx](Natives-(Extended)-RU#CreateDynamicRaceCPEx)
-* [CreateDynamicMapIconEx](Natives-(Extended)-RU#CreateDynamicMapIconEx)
-* [CreateDynamic3DTextLabelEx](Natives-(Extended)-RU#CreateDynamic3DTextLabelEx)
-* [CreateDynamicCircleEx](Natives-(Extended)-RU#CreateDynamicCircleEx)
-* [CreateDynamicCylinderEx](Natives-(Extended)-RU#CreateDynamicCylinderEx)
-* [CreateDynamicSphereEx](Natives-(Extended)-RU#CreateDynamicSphereEx)
-* [CreateDynamicRectangleEx](Natives-(Extended)-RU#CreateDynamicRectangleEx)
-* [CreateDynamicCuboidEx](Natives-(Extended)-RU#CreateDynamicCuboidEx)
-* [CreateDynamicPolygonEx](Natives-(Extended)-RU#CreateDynamicPolygonEx)
+* CreateDynamicObjectEx
+* CreateDynamicPickupEx
+* CreateDynamicCPEx
+* CreateDynamicRaceCPEx
+* CreateDynamicMapIconEx
+* CreateDynamic3DTextLabelEx
+* CreateDynamicCircleEx
+* CreateDynamicCylinderEx
+* CreateDynamicSphereEx
+* CreateDynamicRectangleEx
+* CreateDynamicCuboidEx
+* CreateDynamicPolygonEx
+* CreateDynamicActorEx
 
 ## Примечания
 * Параметр `priority` может быть любым числом. По умолчанию он равен `0`. Элементы, имеющие больший приоритет, будут обработаны раньше тех элементов, которые имеют низший приоритет.
