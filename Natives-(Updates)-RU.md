@@ -1,10 +1,10 @@
-[Главная](Home-RU) ▸ [Функции](Natives-RU) ▸ **Обновления**
+[Главная](Home-RU) ▸ [Функции](Natives-RU) ▸ **Обновление**
 
 #### <a name="Streamer_ProcessActiveItems">Streamer_ProcessActiveItems`()`</a>
->* **Parameters:**
->    * None.
->* **Returns:**
->    * Always `1`.
+>* **Параметры:**
+>    * Нет.
+>* **Возвращаемые значения:**
+>    * Всегда `1`.
 
 Updates any item that is currently _active_ (that is, moving or attached), including:
 * Moving and attached objects.
