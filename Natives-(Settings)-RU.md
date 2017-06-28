@@ -180,19 +180,6 @@
 
 ***
 
-#### <a name="Streamer_ToggleErrorCallback">Streamer_ToggleErrorCallback`(toggle)`</a>
->* **Параметры:**
->    * `toggle`: `0` для выключения, `1` для отключения.
->* **Возвращаемые значения:**
->    * `0` в случае неудачи, `1` в случае успеха.
-
-Включает или отключает автовызываемую функцию (коллбэк), с помощью которой можно отловить ошибки плагина ([`Streamer_OnPluginError`](Авто-вызываемые-функции)).
-* Если коллбэк ошибок включён, ваш скрипт может обрабатывать сообщения об ошибках при их возникновении.
-* Данная функция особенно полезна в сочетании с функцией `PrintAmxBacktrace` плагина CrashDetect, так как станет возможно точное место, где возникла ошибка.
-* Когда коллбэк ошибок включён, плагин не будет выводить сообщения в консоль сервера, а вместо этого будет направлять сообщения в данный коллбэк.
-
-***
-
 #### <a name="Streamer_ToggleItemStatic">Streamer_ToggleItemStatic`(type, id, toggle)`</a>
 >* **Параметры:**
 >    * `type`: [Тип элемента](Определения#Типы-элементов).
@@ -238,6 +225,43 @@ Toggles whether the per-item area functionality (used via the `areaid` or `areas
 >    * `0` или `1`.
 
 Returns whether [`Streamer_ToggleItemAntiAreas`](#Streamer_ToggleItemAntiAreas) is turned on.
+
+***
+
+#### <a name="Streamer_ToggleItemCallbacks">Streamer_ToggleItemCallbacks`(type, id, toggle)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles the callbacks ([`Streamer_OnItemStreamIn`](Callbacks) and [`Streamer_OnItemStreamOut`](Callbacks)) for the specified item.
+* By default, this is turned off for each item.
+
+***
+
+#### <a name="Streamer_IsToggleItemCallbacks">Streamer_IsToggleItemCallbacks`(type, id)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether [`Streamer_ToggleItemCallbacks`](#Streamer_ToggleItemCallbacks) is enabled for the specified item.
+
+***
+
+#### <a name="Streamer_ToggleErrorCallback">Streamer_ToggleErrorCallback`(toggle)`</a>
+>* **Параметры:**
+>    * `toggle`: `0` для выключения, `1` для отключения.
+>* **Возвращаемые значения:**
+>    * `0` в случае неудачи, `1` в случае успеха.
+
+Включает или отключает автовызываемую функцию (коллбэк), с помощью которой можно отловить ошибки плагина ([`Streamer_OnPluginError`](Авто-вызываемые-функции)).
+* Если коллбэк ошибок включён, ваш скрипт может обрабатывать сообщения об ошибках при их возникновении.
+* Данная функция особенно полезна в сочетании с функцией `PrintAmxBacktrace` плагина CrashDetect, так как станет возможно точное место, где возникла ошибка.
+* Когда коллбэк ошибок включён, плагин не будет выводить сообщения в консоль сервера, а вместо этого будет направлять сообщения в данный коллбэк.
 
 ***
 
