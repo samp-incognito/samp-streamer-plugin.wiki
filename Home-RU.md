@@ -4,7 +4,7 @@
 * [Функции](Natives-RU)
 * [Авто вызываемые функции](Callbacks-RU)
 * [Определения](Definitions-RU)
-* [Enumerator](Enumerator-RU)
+* [Enum](Enum-RU)
 * [Теги](Tags-RU)
 
 Больше информации можно найти в [теме на форуме SA-MP](http://forum.sa-mp.com/showthread.php?t=102865).
