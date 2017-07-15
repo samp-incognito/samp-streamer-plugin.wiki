@@ -15,5 +15,5 @@
   * [Extended](Natives-(Extended))
 * [Callbacks](Callbacks)
 * [Definitions](Definitions)
-* [Enumerator](Enumerator)
+* [Enum](Enum)
 * [Tags](Tags)
