@@ -1,4 +1,4 @@
-[Главная](Home-RU) ▸ **Enumerator**
+[Главная](Home-RU) ▸ **Enum**
 
     enum
     {
