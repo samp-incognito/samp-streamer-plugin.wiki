@@ -150,7 +150,7 @@ Counts all created items of the specified item type.
 >    * `maxitems`: The size of the stored items (size of `items` by default).
 >    * `range`: The maximum distance from the given position to search for items (`300.0` by default).
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * Number of found items (not limited by the `maxitems` argument).
 
 Searches for items around a specific position, sorts them by distance, and stores the result.
 
@@ -163,7 +163,7 @@ Searches for items around a specific position, sorts them by distance, and store
 >    * `items`: The stored items.
 >    * `maxitems`: The size of the stored items (size of `items` by default).
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * Number of found items (not limited by the `maxitems` argument).
 
 Obtains all items currently visible to the player, sorts them by distance, and stores the result.
 * To get the currently visible checkpoint or race checkpoint, use [`GetPlayerVisibleDynamicCP`](Natives-(Checkpoints)) or [`GetPlayerVisibleDynamicRaceCP`](Natives-(Race-Checkpoints)).
