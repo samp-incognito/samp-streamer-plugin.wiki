@@ -48,7 +48,7 @@ Sets the current tick rate for the specified player.
 >* **Parameters:**
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Toggles chunk streaming for objects, map icons, and 3D text labels.
 * By default, this is disabled.
@@ -226,7 +226,7 @@ Sets the item type priority (order in which items will be streamed).
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Gets the current cell distance.
 
@@ -236,7 +236,7 @@ Gets the current cell distance.
 >* **Parameters:**
 >    * `distance`: The cell distance.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Sets the current cell distance.
 * Default: `600.0`.
@@ -252,7 +252,7 @@ Sets the current cell distance.
 >* **Parameters:**
 >    * `size`: The cell size.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Gets the current cell size.
 
@@ -262,7 +262,7 @@ Gets the current cell size.
 >* **Parameters:**
 >    * `size`: The cell size.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Sets the current cell size.
 * Default: `300.0`.
@@ -350,7 +350,7 @@ Returns whether [`Streamer_ToggleItemCallbacks`](#Streamer_ToggleItemCallbacks) 
 >* **Parameters:**
 >    * `toggle`: `0` to turn off, `1` to turn on.
 >* **Returns:**
->    * `0` on failure, `1` on success.
+>    * `1`.
 
 Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 * If the error callback is enabled, the script will be able to handle all error messages as soon as they occur.
