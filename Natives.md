@@ -6,6 +6,8 @@
 * [Streamer_SetTickRate](Natives-(Settings)#Streamer_SetTickRate)
 * [Streamer_GetPlayerTickRate](Natives-(Settings)#Streamer_GetPlayerTickRate)
 * [Streamer_SetPlayerTickRate](Natives-(Settings)#Streamer_SetPlayerTickRate)
+* [Streamer_ToggleChunkStream](Natives-(Settings)#Streamer_ToggleChunkStream)
+* [Streamer_IsToggleChunkStream](Natives-(Settings)#Streamer_IsToggleChunkStream)
 * [Streamer_GetChunkTickRate](Natives-(Settings)#Streamer_GetChunkTickRate)
 * [Streamer_SetChunkTickRate](Natives-(Settings)#Streamer_SetChunkTickRate)
 * [Streamer_GetChunkSize](Natives-(Settings)#Streamer_GetChunkSize)
@@ -173,6 +175,7 @@
 * IsDynamicActorStreamedIn
 * GetDynamicActorVirtualWorld
 * SetDynamicActorVirtualWorld
+* GetDynamicActorAnimation
 * ApplyDynamicActorAnimation
 * ClearDynamicActorAnimations
 * GetDynamicActorFacingAngle
