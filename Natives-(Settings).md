@@ -62,7 +62,7 @@ Toggles chunk streaming for objects, map icons, and 3D text labels.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_IsToggleChunkStream`](#Streamer_IsToggleChunkStream) is enabled.
+Returns whether [`Streamer_ToggleChunkStream`](#Streamer_ToggleChunkStream) is enabled.
 
 ***
 
