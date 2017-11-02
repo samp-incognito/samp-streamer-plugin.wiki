@@ -44,6 +44,28 @@ Sets the current tick rate for the specified player.
 
 ***
 
+#### <a name="Streamer_ToggleChunkStream">Streamer_ToggleChunkStream`(toggle)`</a>
+>* **Parameters:**
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles chunk streaming for objects, map icons, and 3D text labels.
+* By default, this is disabled.
+* Note that this feature is still experimental.
+
+***
+
+#### <a name="Streamer_IsToggleChunkStream">Streamer_IsToggleChunkStream`()`</a>
+>* **Parameters:**
+>    * None.
+>* **Returns:**
+>    * `0` or `1`.
+
+Returns whether [`Streamer_IsToggleChunkStream`](#Streamer_IsToggleChunkStream) is enabled.
+
+***
+
 #### <a name="Streamer_GetChunkTickRate">Streamer_GetChunkTickRate`(type, playerid = -1)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
