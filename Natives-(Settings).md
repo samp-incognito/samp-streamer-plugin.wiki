@@ -51,8 +51,8 @@ Sets the current tick rate for the specified player.
 >    * `1`.
 
 Toggles chunk streaming for objects, map icons, and 3D text labels.
-* By default, this is disabled.
-* Note that this feature is still experimental.
+* The aim of this feature is to limit the total number of packets sent at once. For example, rather than creating 500 objects simultaneously, this feature will instead create 100 objects over 5 server ticks under the default settings.
+* By default, this is disabled. Note that it is still experimental.
 
 ***
 
