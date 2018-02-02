@@ -1,4 +1,4 @@
-> Language: **English**, [Russian](Home-RU).
+> Language: **English**, [Russian](Home-RU)
 
 ## Reference
 * [Natives](Natives)
@@ -21,12 +21,20 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 > Note that the Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 ## Compilation
-#### Windows
-Open the solution file (`streamer.sln`) in Microsoft Visual Studio 2015 (or higher). Build the project.
+Download and install the following:
+* [Boost](http://www.boost.org/)
+* [Eigen](http://eigen.tuxfamily.org/)
+* [CMake](https://cmake.org/) (3.0+)
+* C++ Compiler
 
-To generate project files for a different version of Visual Studio, download Premake 5.x (or higher), and type `premake5 vs20xx` (where `xx` completes the version number, as in `vs2015`) in the top directory.
-
-#### Linux
-Install the GNU Compiler Collection and GNU Make. Type `make` in the top directory to compile the source code.
-
-To generate the GNU makefiles again, download Premake 5.x (or higher), and type `premake5 gmake` in the top directory.
+Once these are installed, clone this repository recursively. Navigate to the cloned repository and enter these commands:
+```
+mkdir build && cd build
+cmake ..
+cmake --build . --config Release
+```
+Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake (these would be altered depending on where they are actually located):
+```
+cmake .. -DBOOST_ROOT=C:/boost DEIGEN3_INCLUDE_DIRS=C:/eigen3
+```
+The compiled `streamer.dll` or `streamer.so` file should be placed in the `build/bin` directory when complete.
