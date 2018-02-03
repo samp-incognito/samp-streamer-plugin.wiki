@@ -9,6 +9,7 @@
   * The points need to be specified as a sequence of ordered pairs (x<sub>1</sub>, y<sub>1</sub>, x<sub>2</sub>, y<sub>2</sub>, ..., x<sub>n</sub>, y<sub>n</sub>). The number of elements in the array must be divisible by two for this reason.
 * **DestroyDynamicArea**`(areaid)`
 * **IsValidDynamicArea**`(areaid)`
+* **GetDynamicAreaType**`(areaid)`
 * **GetDynamicPolygonPoints**`(areaid, Float:points[], maxpoints = sizeof points)`
 * **GetDynamicPolygonNumberPoints**`(areaid)`
 * **IsPlayerInDynamicArea**`(playerid, areaid, recheck = 0)`
