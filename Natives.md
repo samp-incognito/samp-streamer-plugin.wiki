@@ -30,6 +30,7 @@
 * [Streamer_IsToggleItemCallbacks](Natives-(Settings)#Streamer_IsToggleItemCallbacks)
 * [Streamer_ToggleErrorCallback](Natives-(Settings)#Streamer_ToggleErrorCallback)
 * [Streamer_IsToggleErrorCallback](Natives-(Settings)#Streamer_IsToggleErrorCallback)
+* [Streamer_AmxUnloadDestroyItems](Natives-(Settings)#Streamer_AmxUnloadDestroyItems)
 
 ## [Updates](Natives-(Updates))
 
@@ -55,6 +56,7 @@
 * [Streamer_IsInArrayData](Natives-(Data-Manipulation)#Streamer_IsInArrayData)
 * [Streamer_AppendArrayData](Natives-(Data-Manipulation)#Streamer_AppendArrayData)
 * [Streamer_RemoveArrayData](Natives-(Data-Manipulation)#Streamer_RemoveArrayData)
+* [Streamer_GetArrayDataLength](Natives-(Data-Manipulation)#Streamer_GetArrayDataLength)
 * [Streamer_GetUpperBound](Natives-(Data-Manipulation)#Streamer_GetUpperBound)
 
 ## [Miscellaneous](Natives-(Miscellaneous))
@@ -72,6 +74,8 @@
 * [Streamer_CountItems](Natives-(Miscellaneous)#Streamer_CountItems)
 * [Streamer_GetNearbyItems](Natives-(Miscellaneous)#Streamer_GetNearbyItems)
 * [Streamer_GetAllVisibleItems](Natives-(Miscellaneous)#Streamer_GetAllVisibleItems)
+* [Streamer_GetItemPos](Natives-(Miscellaneous)#Streamer_GetItemPos)
+* [Streamer_SetItemPos](Natives-(Miscellaneous)#Streamer_SetItemPos)
 * [Streamer_GetItemOffset](Natives-(Miscellaneous)#Streamer_GetItemOffset)
 * [Streamer_SetItemOffset](Natives-(Miscellaneous)#Streamer_SetItemOffset)
 
@@ -146,6 +150,7 @@
 * CreateDynamicPolygon
 * DestroyDynamicArea
 * IsValidDynamicArea
+* GetDynamicAreaType
 * GetDynamicPolygonPoints
 * GetDynamicPolygonNumberPoints
 * IsPlayerInDynamicArea
