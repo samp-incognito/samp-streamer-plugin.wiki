@@ -118,6 +118,18 @@ Removes a value from an array for an item.
 
 ***
 
+#### <a name="Streamer_GetArrayDataLength">Streamer_GetArrayDataLength`(type, id, data)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `data`: The item data (from the [enumerator](Enum)).
+>* **Returns:**
+>    * The length of the array data.
+
+Gets length of array data for an item.
+
+***
+
 #### <a name="Streamer_GetUpperBound">Streamer_GetUpperBound`(type)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
