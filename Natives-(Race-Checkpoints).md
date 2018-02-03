@@ -9,3 +9,6 @@
 * **TogglePlayerAllDynamicRaceCPs**`(playerid, toggle)`
 * **IsPlayerInDynamicRaceCP**`(playerid, checkpointid)`
 * **GetPlayerVisibleDynamicRaceCP**`(playerid)`
+
+## Notes
+* `SetPlayerRaceCheckpoint` and `DisablePlayerRaceCheckpoint` should **not** be used with these natives.
