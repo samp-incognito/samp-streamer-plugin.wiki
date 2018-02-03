@@ -140,7 +140,7 @@ Counts all created items of the specified item type.
 
 ***
 
-#### <a name="Streamer_GetNearbyItems">Streamer_GetNearbyItems`(Float:x, Float:y, Float:z, type, items[], maxitems = sizeof items, Float:range = 300.0)`</a>
+#### <a name="Streamer_GetNearbyItems">Streamer_GetNearbyItems`(Float:x, Float:y, Float:z, type, items[], maxitems = sizeof items, Float:range = 300.0, worldid = -1)`</a>
 >* **Parameters:**
 >    * `x`: The game world X coordinate.
 >    * `y`: The game world Y coordinate.
@@ -149,6 +149,7 @@ Counts all created items of the specified item type.
 >    * `items`: The stored items.
 >    * `maxitems`: The size of the stored items (size of `items` by default).
 >    * `range`: The maximum distance from the given position to search for items (`300.0` by default).
+>    * `worldid`: The virtual world ID.
 >* **Returns:**
 >    * Number of found items (not limited by the `maxitems` argument).
 
