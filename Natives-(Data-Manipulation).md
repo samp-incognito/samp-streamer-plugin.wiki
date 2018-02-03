@@ -126,7 +126,7 @@ Removes a value from an array for an item.
 >* **Returns:**
 >    * The length of the array data.
 
-Gets the length of array data for an item.
+Gets the length of an array for an item.
 
 ***
 
