@@ -9,3 +9,6 @@
 * **TogglePlayerAllDynamicCPs**`(playerid, toggle)`
 * **IsPlayerInDynamicCP**`(playerid, checkpointid)`
 * **GetPlayerVisibleDynamicCP**`(playerid)`
+
+## Notes
+* `SetPlayerCheckpoint` and `DisablePlayerCheckpoint` should **not** be used with these natives.
