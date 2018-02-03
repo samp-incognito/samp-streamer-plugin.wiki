@@ -366,3 +366,14 @@ Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 >    * `0` or `1`.
 
 Returns whether [`Streamer_ToggleErrorCallback`](#Streamer_ToggleErrorCallback) is enabled.
+
+***
+
+#### <a name="Streamer_AmxUnloadDestroyItems">Streamer_AmxUnloadDestroyItems`(toggle)`</a>
+>* **Parameters:**
+>    * `toggle`: `0` to turn off, `1` to turn on.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Toggles whether items are destroyed from the script this native is called from automatically.
+* By default, this is turned on for every script.
