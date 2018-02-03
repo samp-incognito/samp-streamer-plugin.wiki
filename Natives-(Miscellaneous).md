@@ -171,6 +171,34 @@ Obtains all items currently visible to the player, sorts them by distance, and s
 
 ***
 
+#### <a name="Streamer_GetItemPos">Streamer_GetItemPos`(type, id, &Float:x, &Float:y, &Float:z)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `x`: The X offset.
+>    * `y`: The Y offset.
+>    * `z`: The Z offset.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Gets position for the specified item.
+
+***
+
+#### <a name="Streamer_SetItemPos">Streamer_SetItemPos`(type, id, Float:x, Float:y, Float:z)`</a>
+>* **Parameters:**
+>    * `type`: The [item type](Definitions#item-types).
+>    * `id`: The item ID.
+>    * `x`: The X offset.
+>    * `y`: The Y offset.
+>    * `z`: The Z offset.
+>* **Returns:**
+>    * `0` on failure, `1` on success.
+
+Sets position for the specified item.
+
+***
+
 #### <a name="Streamer_GetItemOffset">Streamer_GetItemOffset`(type, id, &Float:x, &Float:y, &Float:z)`</a>
 >* **Parameters:**
 >    * `type`: The [item type](Definitions#item-types).
