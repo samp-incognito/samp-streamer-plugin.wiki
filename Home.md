@@ -31,9 +31,9 @@ Once these are installed, clone this repository recursively. Navigate to the clo
 ```
 mkdir build && cd build
 cmake ..
-cmake --build . --config Release
+cmake --build . --config Release --target streamer_unity
 ```
-Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake (these would be altered depending on where they are actually located):
+Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake:
 ```
 cmake .. -DBOOST_ROOT=C:\boost DEIGEN3_INCLUDE_DIRS=C:\eigen3
 ```
