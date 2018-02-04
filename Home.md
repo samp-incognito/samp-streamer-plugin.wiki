@@ -19,7 +19,7 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 * Add the following line to any of the scripts the server is running:
   * `#include <streamer>`
 
-Note that the Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
+The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 ## Compilation
 Download and install the following:
@@ -34,7 +34,7 @@ mkdir build && cd build
 cmake ..
 cmake --build . --config Release --target streamer_unity
 ```
-Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake:
+Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake:
 ```
 cmake .. -DBOOST_ROOT=C:\boost -DEIGEN3_INCLUDE_DIRS=C:\eigen3
 ```
