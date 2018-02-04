@@ -35,6 +35,10 @@ cmake --build . --config Release
 ```
 Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with the `BOOST_ROOT` and `EIGEN3_INCLUDE_DIRS` options. For example, entering this command would provide both of these paths to CMake (these would be altered depending on where they are actually located):
 ```
-cmake .. -DBOOST_ROOT=C:/boost DEIGEN3_INCLUDE_DIRS=C:/eigen3
+cmake .. -DBOOST_ROOT=C:\boost DEIGEN3_INCLUDE_DIRS=C:\eigen3
 ```
-The compiled `streamer.dll` or `streamer.so` file should be placed in the `build/bin` directory when complete.
+The compiled `streamer.dll` or `streamer.so` file should be placed in the `build\bin` directory when complete.
+
+## [sampgdk](https://github.com/Zeex/sampgdk) Support
+
+[samp-streamer-plugin-sampgdk-invoke](https://github.com/IstuntmanI/samp-streamer-plugin-sampgdk-invoke) can be used to invoke this plugin's natives as well as hook its callbacks from within another plugin that uses sampgdk.
