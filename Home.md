@@ -34,7 +34,7 @@ mkdir build && cd build
 cmake ..
 cmake --build . --config Release --target streamer_unity
 ```
-Note that CMake will attempt to find Boost and Eigen automatically. If they cannot be located, then their paths will need to be specified manually with `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` prior to building. For example, entering this command would provide both of these paths to CMake:
+Note that CMake will attempt to find Boost and Eigen automatically. If one or both cannot be located, then the correct path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` option(s) to CMake prior to building. For example, entering this command would provide both of these paths to CMake:
 ```
 cmake .. -DBOOST_ROOT=C:\boost -DEIGEN3_INCLUDE_DIRS=C:\eigen3
 ```
