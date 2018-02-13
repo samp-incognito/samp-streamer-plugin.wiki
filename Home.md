@@ -23,8 +23,8 @@ The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Pack
 
 ## Compilation
 Download and install the following:
-* [Boost](http://www.boost.org/)
-* [Eigen](http://eigen.tuxfamily.org/)
+* [Boost](http://www.boost.org/) (1.63.0+)
+* [Eigen](http://eigen.tuxfamily.org/) (3.3.4+)
 * [CMake](https://cmake.org/) (3.0+)
 * C++ Compiler
 
