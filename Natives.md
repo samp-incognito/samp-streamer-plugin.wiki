@@ -12,6 +12,8 @@
 * [Streamer_SetChunkTickRate](Natives-(Settings)#Streamer_SetChunkTickRate)
 * [Streamer_GetChunkSize](Natives-(Settings)#Streamer_GetChunkSize)
 * [Streamer_SetChunkSize](Natives-(Settings)#Streamer_SetChunkSize)
+* [Streamer_GetMaxItems](Natives-(Settings)#Streamer_GetMaxItems)
+* [Streamer_SetMaxItems](Natives-(Settings)#Streamer_SetMaxItems)
 * [Streamer_GetVisibleItems](Natives-(Settings)#Streamer_GetVisibleItems)
 * [Streamer_SetVisibleItems](Natives-(Settings)#Streamer_SetVisibleItems)
 * [Streamer_GetRadiusMultiplier](Natives-(Settings)#Streamer_GetRadiusMultiplier)
