@@ -17,7 +17,7 @@
 * **OnDynamicActorStreamOut**`(actorid, forplayerid)`
 * **Streamer_OnItemStreamIn**`(type, id)`
 * **Streamer_OnItemStreamOut**`(type, id)`
-* **Streamer_OnPluginError**`(error[])`
+* **Streamer_OnPluginError**`(const error[])`
 
 ## Notes
 * `OnPlayerEnterDynamicArea` and `OnPlayerLeaveDynamicArea` are also called when the player is not spawned (example: spectating).
