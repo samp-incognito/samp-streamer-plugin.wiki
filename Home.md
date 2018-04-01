@@ -22,23 +22,53 @@ More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com
 The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=48145).
 
 ## Compilation
-Download and install the following:
-* [Boost](http://www.boost.org/) (1.63.0+)
-* [Eigen](http://eigen.tuxfamily.org/) (3.3.4+)
-* [CMake](https://cmake.org/) (3.0+)
-* C++ Compiler
+### Initial Setup
+* Download and install the following:
+  * [CMake](https://cmake.org/) (3.0+)
+  * C++ Compiler
+* Optionally, download and install the following, or, as explained below, download the latest versions automatically from GitHub:
+  * [Boost](https://boost.org/) (1.65.1+)
+  * [Eigen](https://eigen.tuxfamily.org/) (3.3.4+)
+* Clone the repository:
+  ```
+  git clone https://github.com/samp-incognito/samp-streamer-plugin.git
+  ```
+* Navigate to the cloned respository (`cd samp-streamer-plugin`).
+* Update the submodules:
+  ```
+  git submodule update --init --recursive
+  ```
+  * Note that Boost will take quite a while to initially download. If Boost is already installed elsewhere, this process can be skipped by entering the following command instead:
+    ```
+    git submodule update --init --recursive . ":(exclude)lib/boost"
+    ```
+* Proceed to install Boost if it is not already installed elsewhere. Otherwise, skip the following section.
 
-Once these are installed, clone this repository recursively. Navigate to the cloned repository and enter these commands:
-```
-mkdir build && cd build
-cmake ..
-cmake --build . --config Release --target streamer_unity
-```
-Note that CMake will attempt to find Boost and Eigen automatically. If one or both cannot be located, then the correct path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` option(s) to CMake prior to building. For example, entering this command would provide both of these paths to CMake:
-```
-cmake .. -DBOOST_ROOT=C:\boost -DEIGEN3_INCLUDE_DIRS=C:\eigen3
-```
-The compiled `streamer.dll` or `streamer.so` file should be placed in the `build\bin` directory when complete.
+### Boost Installation
+
+* Navigate to the Boost directory (`cd lib/boost`).
+* Run `./bootstrap.sh` if on Linux or `bootstrap.bat` if on Windows.
+* Run `./b2 --with-system` if on Linux or `b2 --with-system` if on Windows to build the Boost.System library.
+* For more information, read the [Getting Started](https://www.boost.org/doc/libs/release/more/getting_started/index.html) guide on the Boost website. Navigate back to the repository (`cd ../..`) when done.
+
+### Plugin Compilation
+* Enter the following commands:
+  ```
+  mkdir build && cd build
+  cmake ..
+  cmake --build . --config Release --target streamer_unity
+  ```
+  * Note that CMake will attempt to find Boost and Eigen automatically. If one or both cannot be located, then the correct 
+path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` option(s) to CMake 
+prior to building. For example, entering this command (rather than just `cmake ..`) would provide both of these paths to CMake:
+    ```
+    cmake .. -DBOOST_ROOT=/path/to/boost -DEIGEN3_INCLUDE_DIRS=/path/to/eigen
+    ```
+* The compiled `streamer.dll` or `streamer.so` file should be placed in the `build/bin` directory when complete.
+
+## Development Builds
+
+The latest development builds are automatically deployed to [Bintray](https://dl.bintray.com/incognito/streamer-plugin/).
 
 ## [sampgdk](https://github.com/Zeex/sampgdk) Support
 
