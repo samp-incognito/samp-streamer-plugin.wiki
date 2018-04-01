@@ -47,8 +47,8 @@ The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Pack
 ### Boost Installation
 
 * Navigate to the Boost directory (`cd lib/boost`).
-* Run `./bootstrap.sh` if on Linux or `bootstrap.bat` if on Windows.
-* Run `./b2 --with-system` if on Linux or `b2 --with-system` if on Windows to build the Boost.System library.
+* Run `./bootstrap.sh` if on Linux, or `bootstrap` if on Windows, to prepare the Boost.Build system. 
+* Run `./b2 --with-system` if on Linux, or `b2 --with-system` if on Windows, to build the Boost.System library.
 * For more information, read the [Getting Started](https://www.boost.org/doc/libs/release/more/getting_started/index.html) guide on the Boost website. Navigate back to the repository (`cd ../..`) when done.
 
 ### Plugin Compilation
