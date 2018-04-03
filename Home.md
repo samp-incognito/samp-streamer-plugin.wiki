@@ -42,7 +42,7 @@ The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Pack
     ```
     git submodule update --init --recursive . ":(exclude)lib/boost"
     ```
-* Proceed to install Boost if it is not already installed elsewhere. Otherwise, skip the following section.
+* If Boost is already installed elsewhere, skip the next section. Otherwise, proceed to build the Boost.System library.
 
 ### Boost Installation
 
