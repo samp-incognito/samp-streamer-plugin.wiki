@@ -42,7 +42,7 @@ The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Pack
     ```
     git submodule update --init --recursive . ":(exclude)lib/boost"
     ```
-* If Boost is already installed elsewhere, skip the next section. Otherwise, proceed to build the Boost.System library.
+* Proceed to build the Boost.System library if Boost is not already installed somewhere else. Otherwise, skip the next section.
 
 ### Boost Installation
 
@@ -66,7 +66,7 @@ prior to building. For example, entering this command (rather than just `cmake .
     ```
     cmake .. -DBOOST_ROOT=/path/to/boost -DEIGEN3_INCLUDE_DIRS=/path/to/eigen
     ```
-* The compiled `streamer.dll` or `streamer.so` file should be placed in the `build/bin` directory when complete.
+* Navigate to the `bin` directory (`cd bin`). The `streamer.dll` or `streamer.so` file should be placed here when the plugin has finished compiling.
 
 ## Development Builds
 
