@@ -26,7 +26,7 @@ The Windows version requires the [Microsoft Visual C++ 2015 Redistributable Pack
 * Download and install the following:
   * [CMake](https://cmake.org/) (3.0+)
   * C++ Compiler
-* Optionally, download and install the following, or, as explained below, download the latest versions automatically from GitHub:
+* Optionally, download and install the following (or, as explained below, download the latest versions automatically from GitHub):
   * [Boost](https://boost.org/) (1.65.1+)
   * [Eigen](https://eigen.tuxfamily.org/) (3.3.4+)
 * Clone the repository:
