@@ -51,7 +51,7 @@
 * Введите `./b2 --with-system` на Linux или `b2 --with-system` на Windows для сборки библиотеки Boost.System.
 * Вернитесь в папку с репозиторием (`cd ../..`), когда всё будет готово.
 
-Для дополнительной информации, читайте руководство "[Getting Started](https://www.boost.org/doc/libs/release/more/getting_started/index.html)" на веб-сайте библиотеки Boost.
+Для дополнительной информации, читайте руководство [Getting Started](https://www.boost.org/doc/libs/release/more/getting_started/index.html) на веб-сайте библиотеки Boost.
 
 ### Компиляция плагина
 * Введите следующие команды:
