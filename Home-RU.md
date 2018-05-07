@@ -26,7 +26,6 @@
 * Скачайте и установите следующее:
   * [CMake](https://cmake.org/) (3.0+)
   * Компилятор C++
-* Optionally, download and install the following (or, as explained below, download the latest versions automatically from GitHub):
 * По желанию, скачайте и установите следующее (или, как описано ниже, скачайте последние версии автоматически через GitHub):
   * [Boost](https://boost.org/) (1.65.1+)
   * [Eigen](https://eigen.tuxfamily.org/) (3.3.4+)
