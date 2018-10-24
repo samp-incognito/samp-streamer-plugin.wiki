@@ -64,7 +64,7 @@ For more information, read the [Getting Started](https://www.boost.org/doc/libs/
 path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIRS` option(s) to CMake 
 prior to building. For example, entering this command (rather than just `cmake ..`) would provide both of these paths to CMake:
     ```
-    cmake .. -DBOOST_ROOT=/path/to/boost -DEIGEN3_INCLUDE_DIRS=/path/to/eigen
+    cmake .. -DBOOST_ROOT=/path/to/boost -DEIGEN3_INCLUDE_DIR=/path/to/eigen
     ```
 * Navigate to the `bin` directory (`cd bin`). The `streamer.dll` or `streamer.so` file should be placed here when the plugin has finished compiling.
 
