@@ -226,4 +226,3 @@ Gets offset for the specified item.
 
 Sets offset for the specified item.
 * This offset will be applied to the item's position when distances are being checked during the streaming process. It will not affect the item's actual position after it has been streamed.
-* MapIcons, Objects, and 3DTextLabels can only be offsetted with a [Chunk Streaming](https://github.com/samp-incognito/samp-streamer-plugin/wiki/Natives-(Settings)#streamer_togglechunkstreamtoggle) enabled
