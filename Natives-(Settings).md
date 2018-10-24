@@ -62,7 +62,7 @@ Toggles chunk streaming for objects, map icons, and 3D text labels.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleChunkStream`](#Streamer_ToggleChunkStream) is enabled.
+Returns whether [`Streamer_ToggleChunkStream`](#user-content-Streamer_ToggleChunkStream) is enabled.
 
 ***
 
@@ -91,7 +91,7 @@ Sets the current chunk tick rate for the specified item type and player.
     * Map Icons: `1`
     * 3D Text Labels: `1`
 * This controls the frequency of all items streamed in chunks (objects, map icons, and 3D text labels).
-* Use [Streamer_SetChunkSize](Natives-(Settings)#Streamer_SetChunkSize) to set the chunk size.
+* Use [`Streamer_SetChunkSize`](Natives-(Settings)#user-content-Streamer_SetChunkSize) to set the chunk size.
 
 ***
 
@@ -118,7 +118,7 @@ Sets the current chunk size for the specified item type.
     * Map Icons: `100`
     * 3D Text Labels: `100`
 * This controls how many items are processed on each chunk tick for all items streamed in chunks (objects, map icons, and 3D text labels).
-* Use [Streamer_SetChunkTickRate](Natives-(Settings)#Streamer_SetChunkTickRate) to set the chunk tick rate.
+* Use [`Streamer_SetChunkTickRate`](Natives-(Settings)#user-content-Streamer_SetChunkTickRate) to set the chunk tick rate.
 
 ***
 
@@ -243,7 +243,7 @@ Sets the current cell distance.
 * This value is used to determine whether or not an item needs to be put in a cell for spatial indexing purposes. If an item's streaming distance (or, in the case of areas, an item's size) exceeds that of the cell distance, it will be streamed from any point on the map.
 * For example, if a map icon's streaming distance is set to `100.0`, it will only be visible if the player is in the same cell as the map icon or in an adjacent cell (assuming the default cell distance of `600.0` has not been changed). However, if the map icon's streaming distance is set to `1000.0`, it will be visible no matter where the player is.
 * In most cases, this value should not be changed. A reason to increase the cell distance would be if there are large numbers of items with streaming distances that exceed `600.0`, but the scripter still desires to keep them within cells to benefit from spatial indexing.
-* The cell size might need to be adjusted as well. See the documentation for [`Streamer_SetCellSize`](#Streamer_SetCellSize).
+* The cell size might need to be adjusted as well. See the documentation for [`Streamer_SetCellSize`](#user-content-Streamer_SetCellSize).
 * This native rebuilds the grid, so use it only when necessary.
 
 ***
@@ -267,7 +267,7 @@ Gets the current cell size.
 Sets the current cell size.
 * Default: `300.0`.
 * This value determines the size of each cell in the grid.
-* In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed. See the documentation for [`Streamer_SetCellDistance`](#Streamer_SetCellDistance).
+* In most cases, this value should not be changed. A reason to increase the cell size would be if the cell distance has changed. See the documentation for [`Streamer_SetCellDistance`](#user-content-Streamer_SetCellDistance).
 * A good cell size is approximately half of the cell distance.
 * The larger the cell size is, the less efficient the grid will become at spatial indexing.
 * This native rebuilds the grid, so use it only when necessary.
@@ -295,7 +295,7 @@ Toggles whether an item is _static_.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemStatic`](#Streamer_ToggleItemStatic) is turned on.
+Returns whether [`Streamer_ToggleItemStatic`](#user-content-Streamer_ToggleItemStatic) is turned on.
 
 ***
 
@@ -318,7 +318,7 @@ Toggles whether the per-item area functionality (used via the `areaid` or `areas
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemInvAreas`](#Streamer_ToggleItemInvAreas) is turned on.
+Returns whether [`Streamer_ToggleItemInvAreas`](#user-content-Streamer_ToggleItemInvAreas) is turned on.
 
 ***
 
@@ -342,7 +342,7 @@ Toggles the callbacks ([`Streamer_OnItemStreamIn`](Callbacks) and [`Streamer_OnI
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemCallbacks`](#Streamer_ToggleItemCallbacks) is enabled for the specified item.
+Returns whether [`Streamer_ToggleItemCallbacks`](#user-content-Streamer_ToggleItemCallbacks) is enabled for the specified item.
 
 ***
 
@@ -365,7 +365,7 @@ Toggles the error callback ([`Streamer_OnPluginError`](Callbacks)).
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleErrorCallback`](#Streamer_ToggleErrorCallback) is enabled.
+Returns whether [`Streamer_ToggleErrorCallback`](#user-content-Streamer_ToggleErrorCallback) is enabled.
 
 ***
 
