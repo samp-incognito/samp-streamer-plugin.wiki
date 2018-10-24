@@ -58,12 +58,12 @@
   ```
   mkdir build && cd build
   ```
-  Windows:
+  на Windows:
   ```
   cmake ..
   cmake --build . --config Release --target streamer_unity
   ```
-  Linux:
+  на Linux:
   ```
   cmake .. -DCMAKE_BUILD_TYPE=Release
   make streamer_unity
