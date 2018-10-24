@@ -70,7 +70,7 @@ For more information, read the [Getting Started](https://www.boost.org/doc/libs/
   ```
   * Note that CMake will attempt to find Boost and Eigen automatically. If one or both cannot be located, then the correct 
 path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIR` option(s) to CMake 
-prior to building. For example, entering this command would provide both of these paths to CMake:
+prior to building. For example, entering this command (rather than just `cmake ..`) would provide both of these paths to CMake:
     ```
     cmake .. -DBOOST_ROOT=/path/to/boost -DEIGEN3_INCLUDE_DIR=/path/to/eigen
     ```
