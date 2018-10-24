@@ -57,8 +57,16 @@ For more information, read the [Getting Started](https://www.boost.org/doc/libs/
 * Enter the following commands:
   ```
   mkdir build && cd build
-  cmake .. -DCMAKE_BUILD_TYPE=Release
+  ```
+  If on Windows:
+  ```
+  cmake ..
   cmake --build . --config Release --target streamer_unity
+  ```
+  If on Linux:
+  ```
+  cmake .. -DCMAKE_BUILD_TYPE=Release
+  make streamer_unity
   ```
   * Note that CMake will attempt to find Boost and Eigen automatically. If one or both cannot be located, then the correct 
 path(s) will need to be specified manually by passing the `BOOST_ROOT` and/or `EIGEN3_INCLUDE_DIR` option(s) to CMake 
