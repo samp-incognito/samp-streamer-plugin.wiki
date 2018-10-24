@@ -30,7 +30,7 @@ Toggles whether updates are issued while the player is idle.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleIdleUpdate`](#Streamer_ToggleIdleUpdate) is enabled for the player.
+Returns whether [`Streamer_ToggleIdleUpdate`](#user-content-Streamer_ToggleIdleUpdate) is enabled for the player.
 
 ***
 
@@ -52,7 +52,7 @@ Toggles whether updates are based on the player's current camera position rather
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleCameraUpdate`](#Streamer_ToggleCameraUpdate) is enabled for the player.
+Returns whether [`Streamer_ToggleCameraUpdate`](#user-content-Streamer_ToggleCameraUpdate) is enabled for the player.
 
 ***
 
@@ -76,7 +76,7 @@ Toggles whether updates are issued for the specified player and item type.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItemUpdate`](#Streamer_ToggleItemUpdate) is enabled for the specified player and item type.
+Returns whether [`Streamer_ToggleItemUpdate`](#user-content-Streamer_ToggleItemUpdate) is enabled for the specified player and item type.
 
 ***
 
