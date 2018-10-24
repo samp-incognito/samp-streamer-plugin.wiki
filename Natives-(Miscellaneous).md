@@ -37,7 +37,7 @@ Toggles an item for the specified player and item type.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether [`Streamer_ToggleItem`](#Streamer_ToggleItem) is turned on for the specified player and item.
+Returns whether [`Streamer_ToggleItem`](#user-content-Streamer_ToggleItem) is turned on for the specified player and item.
 
 ***
 
@@ -136,7 +136,7 @@ Destroys all created items of the specified item type.
 >    * Number of created items.
 
 Counts all created items of the specified item type.
-* This differs from [`Streamer_GetUpperBound`](Natives-(Data-Manipulation)#Streamer_GetUpperBound) in that it returns the the number of items that have been created and not the highest ID. It should not be used for iteration purposes.
+* This differs from [`Streamer_GetUpperBound`](Natives-(Data-Manipulation)#user-content-Streamer_GetUpperBound) in that it returns the the number of items that have been created and not the highest ID. It should not be used for iteration purposes.
 
 ***
 
