@@ -57,8 +57,16 @@
 * Введите следующие команды:
   ```
   mkdir build && cd build
+  ```
+  Windows:
+  ```
   cmake ..
   cmake --build . --config Release --target streamer_unity
+  ```
+  Linux:
+  ```
+  cmake .. -DCMAKE_BUILD_TYPE=Release
+  make streamer_unity
   ```
   * Обратите внимание на то что CMake попытается найти Boost и Eigen автоматически. Если обе или одна из этих библиотек не будут найдены, то нужно будет указать путь к ним вручную через опции `BOOST_ROOT` и\или `EIGEN3_INCLUDE_DIR` до начала сборки. Например, ввод следующей команды (вместо `cmake ..`) передаст CMake пути к обеим библиотекам:
     ```
