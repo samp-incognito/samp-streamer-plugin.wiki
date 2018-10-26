@@ -65,7 +65,7 @@ Returns whether [`Streamer_ToggleCameraUpdate`](#user-content-Streamer_ToggleCam
 >    * `0` on failure, `1` on success.
 
 Toggles whether updates are issued for the specified player and item type.
-* By default, every item type is turned on.
+* By default, every item type is turned on, except for NPCs.
 
 ***
 
