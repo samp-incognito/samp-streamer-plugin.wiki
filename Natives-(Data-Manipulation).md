@@ -137,4 +137,4 @@ Gets the length of an array for an item.
 >    * The upper bound.
 
 Gets the upper bound (highest ID) for an item type.
-* This differs from [`Streamer_CountItems`](Natives-(Miscellaneous)#user-content-Streamer_CountItems) in that it returns the highest ID and not just the number of items that have been created. This makes it useful for iteration purposes.
+* This differs from [`Streamer_CountItems`](Natives-(Miscellaneous)#Streamer_CountItems) in that it returns the highest ID and not just the number of items that have been created. This makes it useful for iteration purposes.
