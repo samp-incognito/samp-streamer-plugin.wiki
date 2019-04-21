@@ -22,4 +22,4 @@
 * **GetPlayerCameraTargetDynActor**`(playerid)`
 
 ## Notes
-* Because per-player actors do not exist, an actor that has been streamed in will be visible to every player. However, the actor will remain streamed out until every constraint (`worldid`, `interiorid`, `playerid`, and `areaid`) is fulfilled.
+* Because per-player actors do not exist, an actor that has been streamed in will be visible to every player. However, the actor will remain streamed out until every possible constraint (`worldid`, `interiorid`, `playerid`, and `areaid`) is satisfied.
