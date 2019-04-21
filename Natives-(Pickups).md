@@ -7,5 +7,5 @@
 * **IsValidDynamicPickup**`(pickupid)`
 
 ## Notes
-* Because per-player pickups do not exist, a pickup that has been streamed in will be visible to every player. However, the pickup will remain streamed out until every constraint (`worldid`, `interiorid`, `playerid`, and `areaid`) is fulfilled.
+* Because per-player pickups do not exist, a pickup that has been streamed in will be visible to every player. However, the pickup will remain streamed out until every possible constraint (`worldid`, `interiorid`, `playerid`, and `areaid`) is satisfied.
 * While pickups cannot be bound to players, they can be bound to virtual worlds. A pickup that has been set to a specific virtual world will not be visible to players in other virtual worlds.
