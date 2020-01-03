@@ -61,7 +61,7 @@ Sets integer data for an item.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Gets array data for an item.
+Gets array data for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
@@ -75,7 +75,7 @@ Gets array data for an item.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Sets array data for an item.
+Sets array data for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
@@ -88,7 +88,7 @@ Sets array data for an item.
 >* **Returns:**
 >    * `0` or `1`.
 
-Returns whether a value is in an array for an item.
+Returns whether a value is in an array for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
@@ -101,7 +101,7 @@ Returns whether a value is in an array for an item.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Appends a value to an array for an item.
+Appends a value to an array for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
@@ -114,7 +114,7 @@ Appends a value to an array for an item.
 >* **Returns:**
 >    * `0` on failure, `1` on success.
 
-Removes a value from an array for an item.
+Removes a value from an array for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
@@ -126,7 +126,7 @@ Removes a value from an array for an item.
 >* **Returns:**
 >    * The length of the array data.
 
-Gets the length of an array for an item.
+Gets the length of an array for an item. Only works for `E_STREAMER_AREA_ID`, `E_STREAMER_EXTRA_ID`, `E_STREAMER_INTERIOR_ID`, `E_STREAMER_PLAYER_ID` and `E_STREAMER_WORLD_ID`.
 
 ***
 
