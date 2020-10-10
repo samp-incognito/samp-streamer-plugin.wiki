@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Objects**
 
-> Refer to the [SA-MP wiki](http://wiki.sa-mp.com/wiki/Category:Scripting_Functions) for more information. Many of these natives are derived from the default SA-MP natives.
+> Refer to the [SA-MP wiki](https://wiki.open.mp/) for more information. Many of these natives are derived from the default SA-MP natives.
 
 * **CreateDynamicObject**`(modelid, Float:x, Float:y, Float:z, Float:rx, Float:ry, Float:rz, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_OBJECT_SD, Float:drawdistance = STREAMER_OBJECT_DD, areaid = -1, priority = 0)`
   * The streaming distance (`streamdistance`) refers to how close the player needs to be to the object before it is streamed in by the plugin.
