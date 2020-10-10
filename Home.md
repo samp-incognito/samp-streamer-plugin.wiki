@@ -7,8 +7,6 @@
 * [Enum](Enum)
 * [Tags](Tags)
 
-More information can be found in the [SA-MP forum thread](http://forum.sa-mp.com/showthread.php?t=102865).
-
 ## Instructions
 * Create a directory called `plugins` inside of the server directory if one does not already exist.
 * Place the plugin file (`streamer.dll` or `streamer.so`) inside of the directory that was just created.
