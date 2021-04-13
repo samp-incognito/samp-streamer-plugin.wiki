@@ -74,10 +74,6 @@
     ```
 * Перейдите в папку `bin` (`cd bin`). После завершения компиляции файл `streamer.dll` или `streamer.so` должен появится в этой папке.
 
-## Сборки для разработчиков
-
-Последние версии сборок для разработчиков загружаются на [Bintray](https://dl.bintray.com/incognito/streamer-plugin/).
-
 ## Поддержка [sampgdk](https://github.com/Zeex/sampgdk)
 
 Можно использовать [samp-streamer-plugin-sampgdk-invoke](https://github.com/IstuntmanI/samp-streamer-plugin-sampgdk-invoke) для вызова функций плагина, а также перехватывать вызовы из других плагинов, использующих sampgdk.
