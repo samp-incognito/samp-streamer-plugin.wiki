@@ -74,10 +74,6 @@ prior to building. For example, entering this command (rather than just `cmake .
     ```
 * Navigate to the `bin` directory (`cd bin`). The `streamer.dll` or `streamer.so` file should be placed here when the plugin has finished compiling.
 
-## Development Builds
-
-The latest development builds are automatically deployed to [Bintray](https://dl.bintray.com/incognito/streamer-plugin/).
-
 ## [sampgdk](https://github.com/Zeex/sampgdk) Support
 
 [samp-streamer-plugin-sampgdk-invoke](https://github.com/IstuntmanI/samp-streamer-plugin-sampgdk-invoke) can be used to invoke this plugin's natives as well as hook its callbacks from within another plugin that uses sampgdk.
