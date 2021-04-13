@@ -57,9 +57,10 @@
     }
 
 ## Notes
-- These values are intended to be used with the [Data Manipulation](Natives-(Data-Manipulation)) natives.
+- These values are intended to be used with the [Data Manipulation](Natives-(Data-Manipulation)) natives (some examples are on that page).
 - `E_STREAMER_CUSTOM(x)` (where `x` is the unique ID) can also be be used to store multiple "extra IDs" (and can be used as an alternative to `E_STREAMER_EXTRA_ID`). Here is an example:
   ```pawn
   Streamer_SetIntData(STREAMER_TYPE_OBJECT, objectid, E_STREAMER_CUSTOM(100), 55);
   ```
   - Note that the ID (`100`) must be unique. This can be checked beforehand with `Streamer_HasIntData`.
+- Both `E_STREAMER_CUSTOM_ID(x)` and `E_STREAMER_EXTRA_ID` can be used with either integers or arrays, meaning that either a single value or multiple values can be stored.
