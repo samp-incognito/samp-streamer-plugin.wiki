@@ -138,3 +138,14 @@ Gets the length of an array for an item. Only works for `E_STREAMER_AREA_ID`, `E
 
 Gets the upper bound (highest ID) for an item type.
 * This differs from [`Streamer_CountItems`](Natives-(Miscellaneous)#Streamer_CountItems) in that it returns the highest ID and not just the number of items that have been created. This makes it useful for iteration purposes.
+
+## Examples
+- Change a pickup's model ID:
+  ```pawn
+  Streamer_SetIntData(STREAMER_TYPE_PICKUP, pickupid, E_STREAMER_MODEL_ID, 1212);
+  ```
+- Store extra IDs for an object:
+  ```pawn
+  new extraIDs[3] = { 1, 2, 3 };
+  Streamer_SetArrayData(STREAMER_TYPE_OBJECT, objectid, E_STREAMER_EXTRA_ID, extraIDs);
+  ```
