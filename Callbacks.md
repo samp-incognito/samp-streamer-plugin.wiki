@@ -15,8 +15,8 @@
 * **OnPlayerGiveDamageDynamicActor**`(playerid, actorid, Float:amount, weaponid, bodypart)`
 * **OnDynamicActorStreamIn**`(actorid, forplayerid)`
 * **OnDynamicActorStreamOut**`(actorid, forplayerid)`
-* **Streamer_OnItemStreamIn**`(type, id)`
-* **Streamer_OnItemStreamOut**`(type, id)`
+* **Streamer_OnItemStreamIn**`(type, id, forplayerid)`
+* **Streamer_OnItemStreamOut**`(type, id, forplayerid)`
 * **Streamer_OnPluginError**`(const error[])`
 
 ## Notes
