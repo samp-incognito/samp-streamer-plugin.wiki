@@ -1,6 +1,6 @@
 [Home](Home) ▸ [Natives](Natives) ▸ **Actors**
 
-> Refer to the [SA-MP wiki](https://wiki.open.mp/) for more information. Many of these natives are derived from the default SA-MP natives.
+> Refer to the [SA-MP wiki](https://www.open.mp/docs) for more information. Many of these natives are derived from the default SA-MP natives.
 
 * **CreateDynamicActor**`(modelid, Float:x, Float:y, Float:z, Float:r, invulnerable = 1, Float:health = 100.0, worldid = -1, interiorid = -1, playerid = -1, Float:streamdistance = STREAMER_ACTOR_SD, areaid = -1, priority = 0)`
 * **DestroyDynamicActor**`(actorid)`
